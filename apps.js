@@ -1,5 +1,5 @@
 /* Flondy – gemeinsame App-Daten für Flondy Store und Flondy.Dev
-   Stand: 27.11.2026 · Quelle: Google-Play-Entwicklerprofil, App-Store-Einträge, Projektordner.
+   Stand: 01.12.2026 · Quelle: Google-Play-Appseiten und Entwicklerprofil, Microsoft Store, App-Store-Einträge.
    Nur bestätigte Store-Links eintragen. Neue App = neuer Eintrag in dieser Liste. */
 window.FLONDY = {
   dev: {
@@ -69,6 +69,43 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.Basketball',
       landing: 'https://flondy.github.io/Basketball-Pro/',
       updated: '2026-10-15'
+    },
+    {
+      id: 'ai-trade-lab', name: 'AI Trade Lab', full: 'AI Trade Lab: Paper Trading',
+      type: 'app', category: 'Finanzen', status: 'live', color: '#28a8a0',
+      icon: 'https://play-lh.googleusercontent.com/24Cvk9jHxxZ7hftFngB17ELJUqcTSP8sjrEOdn-IzF7zqR8fsQiKXPJg-UmzkpZPt4_j54Zgg41OA3myGm9fMA=s0-br30',
+      tagline: 'Trading-Bot-Simulator mit Spielgeld: Stop-Loss, Break-even und Backtests lernen.',
+      about: 'Eine Lern- und Simulations-App für Trading-Strategien. Alle Trades laufen mit Spielgeld auf Übungsmärkten; es werden keine echten Transaktionen ausgeführt.',
+      features: ['Trading-Bot-Simulation mit Spielgeld', 'Strategien auf historischen Übungsdaten testen', 'Risikomanagement mit Stop-Loss und Verlustlimits', 'Keine Verbindung zu Brokern oder Börsen'],
+      note: 'Keine Anlageberatung. Ausschließlich Simulation mit Spielgeld.',
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.aitradelab'
+    },
+    {
+      id: 'diskatlas', name: 'DiskAtlas', full: 'DiskAtlas – Datenrettung',
+      type: 'app', category: 'Tools', status: 'live', color: '#168caa',
+      icon: 'https://play-lh.googleusercontent.com/SlgHXdRoeY-0qfN81xiji7PHsldqOTiGAis7jRysbiWnGGrFrdLdnNwZ6GDABE-e-_mn8F8b07e1n2xIdjuHyA=s0-br30',
+      tagline: 'Datenrettung für Android – ohne Root und ohne die Quelle zu verändern.',
+      about: 'DiskAtlas findet Medien, die Android noch aufbewahrt. Die Quelle wird nur gelesen und nie verändert.',
+      features: ['Fotos, Videos und Audios freigegebener Ordner durchsuchen', 'Android-Papierkorb, Vorschaubild-Caches und versteckte Medien prüfen', 'Speicherabbilder nach Dateiinhalten durchsuchen', 'Kopien zurücklesen und per SHA-256 prüfen'],
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.diskatlas'
+    },
+    {
+      id: 'flondy-coloring-book', name: 'Flondy Coloring Book', full: 'Flondy Coloring Book',
+      type: 'app', category: 'Kreativität', status: 'live', color: '#d975c6',
+      icon: 'https://play-lh.googleusercontent.com/tG6VpB3We7xWGb5xvutRmLszvGA4Jo2CSyGMGQS-pNaDIz4N-wV3GZuv99ezIiPHjnr44DrgwNhImUcx9vgu=s0-br30',
+      tagline: 'Ausmalbilder nach Zahlen, Mandalas und eigene Fotos mit einem Tipp ausmalen.',
+      about: 'Ein Ausmalbuch für Smartphone und Tablet mit Bildern nach Zahlen, Mandalas und Vorlagen aus eigenen Fotos.',
+      features: ['Bilder und Mandalas nach Zahlen ausmalen', 'Eigene Fotos in Ausmalvorlagen umwandeln', 'Mit Tippen, Pinsel und Farbwahl ausmalen', 'Rückgängig und Wiederholen'],
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.malbuch'
+    },
+    {
+      id: 'christmas-magic', name: 'Christmas Magic', full: 'Christmas Magic: Snow Village',
+      type: 'game', category: 'Casual', status: 'live', color: '#4d9bce',
+      icon: 'https://play-lh.googleusercontent.com/hlajdtcdEtJtJwRT3VHJ4N2KkE1yH3POFIN62JAJj50mOUiAqtF9NRYERwO1m1GtBos714_fwdscaxZRUZ-aU1g=s0-br30',
+      tagline: 'Adventskalender-Dorf mit 24 Türen, 12 Minispielen, Santa und Schnee.',
+      about: 'Ein winterliches Adventskalender-Spiel: Hinter 24 Türen warten 12 Minispiele, Sammelobjekte und tägliche Überraschungen.',
+      features: ['24 Türen und 12 Minispiele', 'Sterne, Sticker und Erfolge sammeln', 'Für Smartphone und Tablet', 'Offline spielbar, ohne Werbung und Konto'],
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.weihnachtszauber'
     },
     {
       id: 'metro-dash', name: 'Metro Dash', full: 'Metro Dash – Endless Runner',
@@ -159,10 +196,19 @@ window.FLONDY = {
       about: 'Lingo Pro gibt es für Android bei Google Play und für Windows im Microsoft Store. Eine Sprachübung zum Ausprobieren gibt es weiterhin im Browser.',
       features: ['Kurze Lektionen und Quiz', 'Lernpfad mit Ergebnissen', 'Auch für Windows im Microsoft Store', 'Zusätzlich: Übung im Browser'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.lingo.pro',
-      ms: 'https://apps.microsoft.com/detail/9nw23nj6s3w8',
+      ms: 'https://apps.microsoft.com/detail/9nw23nj6s3w8?hl=de-DE&gl=DE',
       web: 'https://lingo-basic.vercel.app/',
       landing: 'https://marcel-2025.github.io/Lingo-Pro/',
       privacy: 'https://flondy.github.io/Lingo-Pro-privacy/'
+    },
+    {
+      id: 'live-wallpaper-studio', name: 'Live Wallpaper Studio', full: 'Live Wallpaper Studio',
+      type: 'app', category: 'Personalisierung', status: 'live', color: '#7658d6',
+      icon: 'https://store-images.s-microsoft.com/image/apps.14712.13714568961523106.07c2de41-6fa9-42eb-bdcc-0377bda37d3c.86316906-be29-4228-aa68-25ae4bb9b3fa',
+      tagline: 'Fantasy-Hintergründe und animierte Live-Wallpaper für den Windows-Desktop.',
+      about: 'Live Wallpaper Studio bringt Fantasy-Hintergründe und animierte Live-Wallpaper auf den Windows-Desktop.',
+      features: ['Fantasy-Hintergründe für den Desktop', 'Animierte Live-Wallpaper', 'Für Windows verfügbar'],
+      ms: 'https://apps.microsoft.com/detail/9nl454v88vhw?hl=de-DE&gl=DE'
     },
     {
       id: 'music', name: 'EHHM.S Music', full: 'EHHM.S Music',
@@ -310,41 +356,46 @@ window.FLONDY = {
     },
     {
       id: 'hexora', name: 'Hexora', full: 'Hexora – Reverse Engineering lernen',
-      type: 'app', category: 'Lernen', status: 'dev', color: '#3ee08f',
+      type: 'app', category: 'Lernen', status: 'live', color: '#3ee08f',
       icon: 'https://marcel-2025.github.io/Hexora/assets/icon.png',
       tagline: 'Reverse Engineering verstehen.',
       about: 'Lies deinen ersten Hex-Dump, erkenne Dateiformate und entdecke, wie Android-Apps aufgebaut sind – Schritt für Schritt mit echten Werkzeugen. Die Android-Version ist in Vorbereitung.',
       features: ['36 Lektionen', '16 Werkzeuge, darunter ein lokaler Hex-Viewer', '20 Rätsel im CTF-Stil', 'Grundkurs kostenlos'],
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.hexora',
       landing: 'https://marcel-2025.github.io/Hexora/',
       privacy: 'https://marcel-2025.github.io/Hexora/datenschutz.html'
     },
     {
       id: 'riff', name: 'Riff', full: 'Riff – Musik lernen',
-      type: 'app', category: 'Lernen', status: 'dev', color: '#ff7a2f',
+      type: 'app', category: 'Lernen', status: 'live', color: '#ff7a2f',
       icon: 'https://marcel-2025.github.io/Riff/media/icon.webp',
       tagline: 'Du spielst. Riff hört zu.',
       about: 'Spiele Songs auf Gitarre, Bass, Klavier oder Ukulele. Riff zeigt dir beim Spielen, ob du den richtigen Ton zur richtigen Zeit triffst. In Entwicklung für Windows und Android.',
       features: ['4 Instrumente', '29 Songs und Übungen', '22 Lektionen', '5 Arcade-Spiele', 'Stimmgerät und Metronom'],
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.riff',
       landing: 'https://marcel-2025.github.io/Riff/',
       privacy: 'https://marcel-2025.github.io/Riff/datenschutz.html'
     },
     {
       id: 'snap-chronik', name: 'Snap Chronik', full: 'Snap Chronik – Deine Fotos als Zeitreise',
-      type: 'app', category: 'Foto', status: 'dev', color: '#f5e400',
+      type: 'app', category: 'Foto', status: 'live', color: '#f5e400',
       icon: 'https://marcel-2025.github.io/Snap-Chronik/assets/icon.png',
       tagline: 'Deine Fotos als Zeitreise.',
       about: 'Blättere durch deine Fotos, Videos und Snapchat-Memories – Tag für Tag, direkt auf deinem Gerät. Für Android und Windows.',
       features: ['Fotokalender und Feed', '„Damals & heute“-Rückblicke', 'Tablet als Bilderrahmen', 'Duplikate finden und Daten korrigieren'],
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.snap',
+      ms: 'https://apps.microsoft.com/detail/9p41qxnd4dgm?hl=de-DE&gl=DE',
       landing: 'https://marcel-2025.github.io/Snap-Chronik/',
       privacy: 'https://marcel-2025.github.io/Snap-Chronik/datenschutz.html'
     },
     {
       id: 'velvet-hearts', name: 'Velvet Hearts', full: 'Velvet Hearts – Relationship & Adventure',
-      type: 'game', category: 'Simulation', status: 'dev', color: '#e9a3b8',
+      type: 'game', category: 'Simulation', status: 'live', color: '#e9a3b8',
       icon: 'https://marcel-2025.github.io/Velvet-Hearts/assets/logo.svg',
       tagline: 'Dein Leben. Deine Geschichte.',
       about: 'Liebe, Reisen, Fashion und Luxus: Gestalte dein Zuhause, lerne fiktive Charaktere kennen und entdecke 220 Reiseziele. Für Erwachsene, in Entwicklung für PC und Android.',
       features: ['Beziehungen und Storys', 'Fashion und Garderobe', '220 Reiseziele', '76 Immobilien zum Einrichten', 'Offline spielbar'],
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.velvethearts',
       landing: 'https://marcel-2025.github.io/Velvet-Hearts/',
       privacy: 'https://marcel-2025.github.io/Velvet-Hearts/datenschutz.html'
     }
@@ -358,6 +409,10 @@ window.FLONDY = {
     'app-vault': {tagline:'Your apps. Your lists. Always with you.', about:'App Vault sorts your app collection into your own lists, remembers uninstalled apps and guides you step by step through reinstalling when you switch phones.', features:['Search, sort and filter apps','Your own lists with emoji and colour','Uninstalled apps stay on the list','Phone-switch assistant','Notes per app, share lists as text','Export and import as JSON']},
     'drop-it': {tagline:'Drop it perfectly and build the tallest tower.', about:'A stacking game with one goal: let go at the right moment. Perfect drops give bonus effects, the tower grows and the camera follows.', features:['Neon design and 27 block skins','Daily tower challenge','45 achievements and daily missions','Player level and daily bonus','Free gift every 4 hours']},
     'basketball-pro': {tagline:'Hit the perfect moment and sink spectacular shots.', about:'A one-tap timing game: the shot meter runs, you tap at the right moment. Every miss counts, so every shot matters.', features:['One-tap controls with shot meter','Dynamic shot line','Several ball designs','Sound and hit feedback','Made for short rounds']},
+    'ai-trade-lab': {tagline:'Trading bot simulator with play money: learn stop-loss, break-even and backtests.', about:'A learning and simulation app for trading strategies. All trades use play money on practice markets; no real transactions are executed.', features:['Trading bot simulation with play money','Test strategies on historical practice data','Risk management with stop-loss and loss limits','No connection to brokers or exchanges'], note:'Not investment advice. Simulation with play money only.'},
+    'diskatlas': {tagline:'Android data recovery – without root and without changing the source.', about:'DiskAtlas finds media that Android still preserves. The source is read-only and never changed.', features:['Browse photos, videos and audio in shared folders','Check the Android trash, thumbnail caches and hidden media','Search disk images by file content','Read back copies and verify them with SHA-256']},
+    'flondy-coloring-book': {tagline:'Colour by number, mandalas and your own photos with a tap.', about:'A colouring book for phones and tablets with colour-by-number pictures, mandalas and templates made from your own photos.', features:['Colour pictures and mandalas by number','Turn your own photos into colouring pages','Colour with a tap, brush and picker','Undo and redo']},
+    'christmas-magic': {tagline:'An advent calendar village with 24 doors, 12 mini-games, Santa and snow.', about:'A winter advent calendar game: 24 doors hide 12 mini-games, collectables and daily surprises.', features:['24 doors and 12 mini-games','Collect stars, stickers and achievements','For phones and tablets','Playable offline, without ads or an account']},
     'metro-dash': {tagline:'Run through the city, collect coins and beat your high score.', about:'A fast 3D endless runner through stations and tunnels. Swipe to switch lanes, jump and roll. The longer you run, the faster it gets.', features:['Swipe: switch lanes, jump, roll','Collect coins and power-ups','Rising speed','Unlockable content and upgrades','Colourful city worlds']},
     'wembi': {tagline:'Help Wembi survive and beat your friends.', about:'A fast one-tap game for in between. Easy to learn, hard to master, and it gets harder every second.', features:['Fast gameplay for short rounds','Difficulty rises over time','High scores against friends','Easy to learn, hard to master']},
     'my-lamp': {tagline:'The modern flashlight: bright, fast, straight to the point.', about:'Bright light with one tap, a minimalist interface and no access to photos or contacts. A one-time purchase removes the ads.', features:['Bright LED light with one tap','Full-screen light','Minimalist interface','No access to photos or contacts','One-time purchase removes ads']},
@@ -366,6 +421,7 @@ window.FLONDY = {
     'ema-mind': {tagline:'Understand your mood. Spot patterns.', about:'Short check-ins up to three times a day. Trends over 7, 30 and 90 days show you patterns. Your data stays on your device.', features:['Up to 3 short check-ins per day','Trends over 7, 30 and 90 days','Reminders','Data stays local','Export as CSV or JSON'], note:'A self-observation tool, not a diagnosis.'},
     'lumina-ai': {tagline:'Your imagination, illuminated. AI photo editing and videos in one studio.', about:'Lumina AI combines creative photo editing and AI video generation in one studio: edit photos with text prompts, turn images into moving scenes and combine looks in the Creative Studio. Free images every day; credit packs, Lumina Pro and Pro Lifetime are available as in-app purchases.', features:['Create images and videos from text','Edit and restyle photos with AI','Creative Studio: outfits, filters, backgrounds, light and poses','Free local filters with before/after view','Free images every day, standard and HQ up to 2K']},
     'lingo': {tagline:'Learn languages in short lessons.', about:'Lingo Pro is available for Android on Google Play and for Windows in the Microsoft Store.', features:['Short lessons and quizzes','Learning path with results','Also for Windows in the Microsoft Store','Plus: exercise in the browser']},
+    'live-wallpaper-studio': {tagline:'Fantasy backgrounds and animated live wallpapers for the Windows desktop.', about:'Live Wallpaper Studio brings fantasy backgrounds and animated live wallpapers to the Windows desktop.', features:['Fantasy backgrounds for your desktop','Animated live wallpapers','Available for Windows']},
     'music': {tagline:'Music releases as a web app.', about:'The music web app shows new releases right in the browser.', features:['Runs in the browser','No installation']},
     'live-wallpapers': {tagline:'A little magic. For your screen.', about:'Fantasy art and animated live wallpapers by ArtIsFantasy: castles, forests and worlds of light in collections that change with the seasons.', features:['Fantasy motifs in themed collections','Animated live wallpapers for Android','Seasonal designs from Halloween to Christmas','Favourites and library','Premium collections with credits']},
     'winter-arcade': {tagline:'Five winter games. One adventure.', about:'Five mini games in a frosty arcade: Rolling Snowball, Penguin Slide, Frostbound Survivors, Penguin Push and Echo Run. Made with Unity 6 for Android and iPhone.', features:['Five standalone mini games','Action, puzzle, survival and party','Short rounds with touch controls','Star rating per round','Planned for Android and iPhone']},

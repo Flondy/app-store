@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flondy Store – Apps & Games von Flondy Dev.</title>
-<meta name="description" content="Alle Apps und Spiele von Flondy Dev. an einem Ort: Check your Love, App Vault, Drop It, Basketball Pro, Metro Dash, Wembi und mehr – für Android, iPhone und im Browser.">
+<meta name="description" content="Alle Apps und Spiele von Flondy Dev. an einem Ort – mit Links zu Google Play, Apple App Store, Microsoft Store und Web-Apps.">
 <link rel="canonical" href="https://flondy.github.io/app-store/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Flondy Store – Apps & Games von Flondy Dev.">
-<meta property="og:description" content="17 Projekte, 11 Apps bei Google Play, 5 davon auch fürs iPhone.">
+<meta property="og:description" content="Apps und Spiele für Android, Apple-Geräte, Windows und den Browser.">
 <meta property="og:url" content="https://flondy.github.io/app-store/">
 <meta property="og:image" content="https://flondy.github.io/app-store/icons/flondy-logo.webp">
 <meta name="theme-color" content="#f2f5f1">
@@ -144,7 +144,7 @@ button{font:inherit;color:inherit}
 .empty button{border:0;background:none;color:var(--brand-ink);font-weight:700;cursor:pointer;text-decoration:underline;padding:0}
 
 /* platform band */
-.band{margin:40px 0 0;border-radius:var(--r-xl);background:var(--surface);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(3,1fr);overflow:hidden}
+.band{margin:40px 0 0;border-radius:var(--r-xl);background:var(--surface);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
 .band a{padding:26px;text-decoration:none;display:flex;flex-direction:column;gap:6px;border-right:1px solid var(--line)}
 .band a:last-child{border-right:0}
 .band a:hover h3{color:var(--brand-ink)}
@@ -250,9 +250,10 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
   <div id="shelves"></div>
 
   <section class="band" aria-label="Flondy auf allen Plattformen">
-    <a href="https://play.google.com/store/apps/dev?id=6892475632884505831" target="_blank" rel="noopener"><strong id="n-play">10</strong><h3 data-i18n="bPlay">Apps bei Google Play</h3><p data-i18n="bPlayP">Zum Entwicklerprofil Flondy Dev.</p></a>
-    <a href="https://apps.apple.com/de/developer/marcel-single/id6823302676" target="_blank" rel="noopener"><strong id="n-ios">5</strong><h3 data-i18n="bIos">Apps fürs iPhone</h3><p data-i18n="bIosP">Zum Entwicklerprofil im App Store</p></a>
-    <a href="#" data-tab="web"><strong id="n-web">3</strong><h3 data-i18n="bWeb">Apps im Browser</h3><p data-i18n="bWebP">Ohne Installation ausprobieren</p></a>
+    <a href="https://play.google.com/store/apps/dev?id=6892475632884505831" target="_blank" rel="noopener"><strong id="n-play">30</strong><h3 data-i18n="bPlay">Apps bei Google Play</h3><p data-i18n="bPlayP">Zum Entwicklerprofil Flondy Dev.</p></a>
+    <a href="https://apps.apple.com/de/developer/marcel-single/id6823302676" target="_blank" rel="noopener"><strong id="n-ios">5</strong><h3 data-i18n="bIos">Apps für Apple-Geräte</h3><p data-i18n="bIosP">Zum Entwicklerprofil im App Store</p></a>
+    <a href="https://apps.microsoft.com/search/publisher?name=Flondy+Dev.&amp;hl=de-DE&amp;gl=DE" target="_blank" rel="noopener"><strong id="n-ms">3</strong><h3 data-i18n="bMs">Apps für Windows</h3><p data-i18n="bMsP">Zum Publisher im Microsoft Store</p></a>
+    <a href="#" data-tab="web"><strong id="n-web">2</strong><h3 data-i18n="bWeb">Apps im Browser</h3><p data-i18n="bWebP">Ohne Installation ausprobieren</p></a>
   </section>
 
   <section class="support" id="unterstuetzen" aria-labelledby="h-sup">
@@ -298,23 +299,23 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
   const L = UI ? UI.lang() : 'de';
   const T = {
     de:{skin:'Design wählen',mode:'Hell oder dunkel',brandSub:'Apps & Games von Flondy Dev.',searchLbl:'Apps durchsuchen',searchPh:'Apps und Spiele durchsuchen',
-      todayH:'Jetzt auch auf dem iPhone.',todayP:'Check your Love, App Vault, Drop It, MedTracker Pro und EMA Mind gibt es jetzt bei Google Play und im App Store.',
+      todayH:'Apps für Android, iPhone und Windows.',todayP:'Die passenden Apps findest du bei Google Play, im Apple App Store und im Microsoft Store.',
       prev:'Zurück',next:'Weiter',vList:'Liste',vTiles:'Kacheln',
-      bPlay:'Apps bei Google Play',bPlayP:'Zum Entwicklerprofil Flondy Dev.',bIos:'Apps fürs iPhone',bIosP:'Zum Entwicklerprofil im App Store',bWeb:'Apps im Browser',bWebP:'Ohne Installation ausprobieren',
+      bPlay:'Apps bei Google Play',bPlayP:'Zum Entwicklerprofil Flondy Dev.',bIos:'Apps für Apple-Geräte',bIosP:'Zum Entwicklerprofil im App Store',bMs:'Apps für Windows',bMsP:'Zum Publisher im Microsoft Store',bWeb:'Apps im Browser',bWebP:'Ohne Installation ausprobieren',
       supH:'Entwickler unterstützen',supP:'Flondy Dev. ist eine Person. Alle Apps entstehen in der Freizeit. Ein Danke-Kaffee hilft, dass es weitergeht – in den Apps selbst geht das über den jeweiligen Store.',supPay:'Danke-Kaffee (PayPal)',
       contact:'Kontakt',fDonate:'Spenden (PayPal)',fDl:'Downloads (Wix)',fImp:'Impressum',fTerms:'Nutzungsbedingungen',fPriv:'Datenschutz',
-      game:'Spiel',app:'App',web:'Web-App',tDisc:'Entdecken',tGames:'Spiele',tApps:'Apps',tIos:'iPhone',tWeb:'Im Browser',tDev:'Demnächst',
+      game:'Spiel',app:'App',web:'Web-App',tDisc:'Entdecken',tGames:'Spiele',tApps:'Apps',tAndroid:'Android',tWindows:'Windows',tIos:'Apple-Geräte',tWeb:'Im Browser',tDev:'Demnächst',
       sGames:'Kurze Runden, hohe Scores',sApps:'Für Alltag, Ordnung und Gesundheit',sWeb:'Sofort ausprobieren, ohne Installation',sDev:'Im Test, noch nicht im Store',
       inDev:'In Entwicklung',look:'Ansehen',open:'Öffnen',get:'Laden',details:'Details',results:'Ergebnisse für',found:'gefunden',noHit:'Keine App passt zu',reset:'Suche zurücksetzen',entry:'Eintrag',entries:'Einträge',
       nowAt:'Jetzt bei',loadIn:'Laden im',noInst:'Ohne Installation',inBrowser:'Im Browser öffnen',allAbout:'Alles über die App',site:'Website ansehen',
       canGame:'Das kann das Spiel',canApp:'Das kann die App',privacy:'Datenschutz',support:'Support',copy:'Link kopieren',copied:'Link kopiert',close:'Schließen',icon:'App-Icon'},
     en:{skin:'Choose a design',mode:'Light or dark',brandSub:'Apps & games by Flondy Dev.',searchLbl:'Search apps',searchPh:'Search apps and games',
-      todayH:'Now on iPhone too.',todayP:'Check your Love, App Vault, Drop It, MedTracker Pro and EMA Mind are now on Google Play and the App Store.',
+      todayH:'Apps for Android, iPhone and Windows.',todayP:'Find the right apps on Google Play, the Apple App Store and the Microsoft Store.',
       prev:'Back',next:'Next',vList:'List',vTiles:'Tiles',
-      bPlay:'apps on Google Play',bPlayP:'Developer page Flondy Dev.',bIos:'apps for iPhone',bIosP:'Developer page on the App Store',bWeb:'apps in the browser',bWebP:'Try without installing',
+      bPlay:'apps on Google Play',bPlayP:'Developer page Flondy Dev.',bIos:'apps for Apple devices',bIosP:'Developer page on the App Store',bMs:'apps for Windows',bMsP:'Publisher page in Microsoft Store',bWeb:'apps in the browser',bWebP:'Try without installing',
       supH:'Support the developer',supP:'Flondy Dev. is one person. All apps are made in spare time. A thank-you coffee helps keep it going – inside the apps this works through the app store.',supPay:'Thank-you coffee (PayPal)',
       contact:'Contact',fDonate:'Donate (PayPal)',fDl:'Downloads (Wix)',fImp:'Imprint',fTerms:'Terms of use',fPriv:'Privacy',
-      game:'Game',app:'App',web:'Web app',tDisc:'Discover',tGames:'Games',tApps:'Apps',tIos:'iPhone',tWeb:'In the browser',tDev:'Coming soon',
+      game:'Game',app:'App',web:'Web app',tDisc:'Discover',tGames:'Games',tApps:'Apps',tAndroid:'Android',tWindows:'Windows',tIos:'Apple devices',tWeb:'In the browser',tDev:'Coming soon',
       sGames:'Quick rounds, high scores',sApps:'For everyday life, order and health',sWeb:'Try right away, no install',sDev:'In testing, not in the store yet',
       inDev:'In development',look:'View',open:'Open',get:'Get',details:'details',results:'Results for',found:'found',noHit:'No app matches',reset:'Clear search',entry:'entry',entries:'entries',
       nowAt:'Get it on',loadIn:'Download on the',noInst:'No install',inBrowser:'Open in browser',allAbout:'All about the app',site:'Visit website',
@@ -343,8 +344,10 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
     {id:'all', label:T.tDisc},
     {id:'game', label:T.tGames, f:a=>a.type==='game'},
     {id:'app', label:T.tApps, f:a=>a.type==='app' && a.status==='live'},
+    {id:'android', label:T.tAndroid, f:a=>!!a.play},
+    {id:'windows', label:T.tWindows, f:a=>!!a.ms},
     {id:'ios', label:T.tIos, f:a=>!!a.ios},
-    {id:'web', label:T.tWeb, f:a=>a.status==='web'},
+    {id:'web', label:T.tWeb, f:a=>!!a.web},
     {id:'dev', label:T.tDev, f:a=>a.status==='dev'}
   ];
   const shelves = [
@@ -353,7 +356,9 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
     {id:'web', title:T.tWeb, sub:T.sWeb},
     {id:'dev', title:T.tDev, sub:T.sDev}
   ];
-  let tab = 'all';
+  const platformTabs = {android:'android', windows:'windows', games:'game', web:'web', apple:'ios'};
+  const requestedPlatform = new URLSearchParams(location.search).get('platform');
+  let tab = platformTabs[requestedPlatform] || 'all';
   let view = 'list'; try { view = localStorage.getItem('flondy-store-view') || 'list'; } catch (e) {}
   function setView(v){ view = v; document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v))); document.querySelectorAll('#shelves .rows').forEach(r => r.classList.toggle('tiles', v === 'tiles')); try { localStorage.setItem('flondy-store-view', v); } catch (e) {} }
   document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
@@ -365,7 +370,8 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
 
   $('#n-play').textContent = apps.filter(a => a.play).length;
   $('#n-ios').textContent = apps.filter(a => a.ios).length;
-  $('#n-web').textContent = apps.filter(a => a.status === 'web').length;
+  $('#n-ms').textContent = apps.filter(a => a.ms).length;
+  $('#n-web').textContent = apps.filter(a => a.web).length;
 
   function tags(a){
     const t = [];
@@ -394,7 +400,7 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
         <img class="big" src="${iconOf(a)}" alt="" width="230" height="230">
         <span class="kick"><i>${a.type==='game'?T.game:T.app} · ${esc(cat(a))}</i></span>
         <span><span class="h">${esc(a.name)}</span><span class="p">${esc(tx(a,'tagline'))}</span>
-        <span class="plats"><span class="chip">${ico.play}Google Play</span><span class="chip">${ico.phone}iPhone</span></span></span>
+        <span class="plats">${a.play?`<span class="chip">${ico.play}Google Play</span>`:''}${a.ios?`<span class="chip">${ico.phone}Apple</span>`:''}${a.ms?`<span class="chip">${ico.win}Windows</span>`:''}${a.web?`<span class="chip">${ico.web}Browser</span>`:''}</span></span>
       </button>`).join('');
   }
   function renderShelves(){

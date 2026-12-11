@@ -202,15 +202,6 @@ window.FLONDY = {
       privacy: 'https://flondy.github.io/Lingo-Pro-privacy/'
     },
     {
-      id: 'live-wallpaper-studio', name: 'Live Wallpaper Studio', full: 'Live Wallpaper Studio',
-      type: 'app', category: 'Personalisierung', status: 'live', color: '#7658d6',
-      icon: 'https://store-images.s-microsoft.com/image/apps.14712.13714568961523106.07c2de41-6fa9-42eb-bdcc-0377bda37d3c.86316906-be29-4228-aa68-25ae4bb9b3fa',
-      tagline: 'Fantasy-Hintergründe und animierte Live-Wallpaper für den Windows-Desktop.',
-      about: 'Live Wallpaper Studio bringt Fantasy-Hintergründe und animierte Live-Wallpaper auf den Windows-Desktop.',
-      features: ['Fantasy-Hintergründe für den Desktop', 'Animierte Live-Wallpaper', 'Für Windows verfügbar'],
-      ms: 'https://apps.microsoft.com/detail/9nl454v88vhw?hl=de-DE&gl=DE'
-    },
-    {
       id: 'music', name: 'EHHM.S Music', full: 'EHHM.S Music',
       type: 'web', category: 'Musik', status: 'web', color: '#8b5cf6',
       tagline: 'Musik-Releases als Web-App.',
@@ -224,8 +215,9 @@ window.FLONDY = {
       icon: 'https://marcel-2025.github.io/Live-Wallpapers/assets/store-icon.webp',
       tagline: 'Ein bisschen Magie. Für deinen Bildschirm.',
       about: 'Fantasy-Kunst und animierte Live-Wallpaper von ArtIsFantasy: Schlösser, Wälder und Lichtwelten in Kollektionen, die sich mit den Jahreszeiten verändern.',
-      features: ['Fantasy-Motive in thematischen Kollektionen', 'Animierte Live-Wallpaper für Android', 'Saisonale Designs von Halloween bis Weihnachten', 'Favoriten und Bibliothek', 'Premium-Kollektionen per Credits'],
+      features: ['Fantasy-Motive in thematischen Kollektionen', 'Animierte Live-Wallpaper für Android und Windows (Live Wallpaper Studio)', 'Saisonale Designs von Halloween bis Weihnachten', 'Favoriten und Bibliothek', 'Premium-Kollektionen per Credits'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.wallpapers',
+      ms: 'https://apps.microsoft.com/detail/9nl454v88vhw?hl=de-DE&gl=DE',
       landing: 'https://marcel-2025.github.io/Live-Wallpapers/',
       privacy: 'https://marcel-2025.github.io/Live-Wallpapers/datenschutz.html'
     },
@@ -421,9 +413,8 @@ window.FLONDY = {
     'ema-mind': {tagline:'Understand your mood. Spot patterns.', about:'Short check-ins up to three times a day. Trends over 7, 30 and 90 days show you patterns. Your data stays on your device.', features:['Up to 3 short check-ins per day','Trends over 7, 30 and 90 days','Reminders','Data stays local','Export as CSV or JSON'], note:'A self-observation tool, not a diagnosis.'},
     'lumina-ai': {tagline:'Your imagination, illuminated. AI photo editing and videos in one studio.', about:'Lumina AI combines creative photo editing and AI video generation in one studio: edit photos with text prompts, turn images into moving scenes and combine looks in the Creative Studio. Free images every day; credit packs, Lumina Pro and Pro Lifetime are available as in-app purchases.', features:['Create images and videos from text','Edit and restyle photos with AI','Creative Studio: outfits, filters, backgrounds, light and poses','Free local filters with before/after view','Free images every day, standard and HQ up to 2K']},
     'lingo': {tagline:'Learn languages in short lessons.', about:'Lingo Pro is available for Android on Google Play and for Windows in the Microsoft Store.', features:['Short lessons and quizzes','Learning path with results','Also for Windows in the Microsoft Store','Plus: exercise in the browser']},
-    'live-wallpaper-studio': {tagline:'Fantasy backgrounds and animated live wallpapers for the Windows desktop.', about:'Live Wallpaper Studio brings fantasy backgrounds and animated live wallpapers to the Windows desktop.', features:['Fantasy backgrounds for your desktop','Animated live wallpapers','Available for Windows']},
     'music': {tagline:'Music releases as a web app.', about:'The music web app shows new releases right in the browser.', features:['Runs in the browser','No installation']},
-    'live-wallpapers': {tagline:'A little magic. For your screen.', about:'Fantasy art and animated live wallpapers by ArtIsFantasy: castles, forests and worlds of light in collections that change with the seasons.', features:['Fantasy motifs in themed collections','Animated live wallpapers for Android','Seasonal designs from Halloween to Christmas','Favourites and library','Premium collections with credits']},
+    'live-wallpapers': {tagline:'A little magic. For your screen.', about:'Fantasy art and animated live wallpapers by ArtIsFantasy: castles, forests and worlds of light in collections that change with the seasons.', features:['Fantasy motifs in themed collections','Animated live wallpapers for Android and Windows (Live Wallpaper Studio)','Seasonal designs from Halloween to Christmas','Favourites and library','Premium collections with credits']},
     'winter-arcade': {tagline:'Five winter games. One adventure.', about:'Five mini games in a frosty arcade: Rolling Snowball, Penguin Slide, Frostbound Survivors, Penguin Push and Echo Run. Made with Unity 6 for Android and iPhone.', features:['Five standalone mini games','Action, puzzle, survival and party','Short rounds with touch controls','Star rating per round','Planned for Android and iPhone']},
     'spukwerkstatt': {tagline:'Five games. One magical workshop.', about:'Cast spells, smash, catch ghosts, crack puzzles and survive 90 seconds of chaos: Witchstorm Lite, Smash O\'Lantern, Ghost Wrangler, Crypt Shuffle and Reaper\'s Deadline in a Halloween world. Made with Unity for Android and iPhone.', features:['Five Halloween game modes','Element spells and fusions','Pumpkin physics and crypt puzzles','90-second challenges with random rules','Planned for Android and iPhone']},
     'screenshot-sorting-pro': {tagline:'Sort screenshots into folders automatically.', about:'Screenshot Sorting Pro automatically sorts your screenshots into folders, on phone and tablet.', features:['Sorts automatically','Phone and tablet']},

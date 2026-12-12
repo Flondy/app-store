@@ -1,5 +1,5 @@
 /* Flondy – gemeinsame App-Daten für Flondy Store und Flondy.Dev
-   Stand: 01.12.2026 · Quelle: Google-Play-Appseiten und Entwicklerprofil, Microsoft Store, App-Store-Einträge.
+   Stand: 12.12.2026 · Quelle: Google-Play-Appseiten und Entwicklerprofil, Microsoft Store, App-Store-Einträge.
    Nur bestätigte Store-Links eintragen. Neue App = neuer Eintrag in dieser Liste. */
 window.FLONDY = {
   dev: {
@@ -47,7 +47,8 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.AV',
       ios: 'https://apps.apple.com/de/app/app-vault-apps-nutzung/id6823302674',
       landing: 'https://marcel-2025.github.io/App-Vault-Landingpage/',
-      updated: '2026-10-18'
+      updated: '2026-10-18',
+      ms: 'https://apps.microsoft.com/detail/9n8dngsw357l?hl=de-DE&gl=DE'
     },
     {
       id: 'drop-it', name: 'Drop It', full: 'Drop It – Stack Game',
@@ -87,7 +88,8 @@ window.FLONDY = {
       tagline: 'Datenrettung für Android – ohne Root und ohne die Quelle zu verändern.',
       about: 'DiskAtlas findet Medien, die Android noch aufbewahrt. Die Quelle wird nur gelesen und nie verändert.',
       features: ['Fotos, Videos und Audios freigegebener Ordner durchsuchen', 'Android-Papierkorb, Vorschaubild-Caches und versteckte Medien prüfen', 'Speicherabbilder nach Dateiinhalten durchsuchen', 'Kopien zurücklesen und per SHA-256 prüfen'],
-      play: 'https://play.google.com/store/apps/details?id=dev.flondy.diskatlas'
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.diskatlas',
+      ms: 'https://apps.microsoft.com/detail/9p677pxf0bl2?hl=de-DE&gl=DE'
     },
     {
       id: 'flondy-coloring-book', name: 'Flondy Coloring Book', full: 'Flondy Coloring Book',
@@ -149,7 +151,8 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.mynotes',
       landing: 'https://marcel-2025.github.io/My-Notes-Premium/',
       privacy: 'https://marcel-2025.github.io/My-Notes-Premium/datenschutz.html',
-      updated: '2026-01-17'
+      updated: '2026-01-17',
+      ms: 'https://apps.microsoft.com/detail/9phgvpzmm3hd?hl=de-DE&gl=DE'
     },
     {
       id: 'medtracker-pro', name: 'MedTracker Pro', full: 'MedTracker Pro',
@@ -176,7 +179,8 @@ window.FLONDY = {
       ios: 'https://apps.apple.com/de/app/ema-mind-stimmung-gedanken/id6824652243',
       landing: 'https://marcel-2025.github.io/EMA-Mind/',
       privacy: 'https://marcel-2025.github.io/EMA-Mind/datenschutz.html',
-      updated: '2026-09-27'
+      updated: '2026-09-27',
+      ms: 'https://apps.microsoft.com/detail/9pp8xzmqgzqn?hl=de-DE&gl=DE'
     },
     {
       id: 'lumina-ai', name: 'Lumina AI', full: 'Lumina Studio AI',
@@ -187,7 +191,8 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.lumina',
       landing: 'https://marcel-2025.github.io/Lumina-Studio-AI/',
       updated: '2026-10-26',
-      privacy: 'https://marcel-2025.github.io/Lumina-Studio-AI/app-datenschutz.html'
+      privacy: 'https://marcel-2025.github.io/Lumina-Studio-AI/app-datenschutz.html',
+      ms: 'https://apps.microsoft.com/detail/9p23stsg6p72?hl=de-DE&gl=DE'
     },
     {
       id: 'lingo', name: 'Lingo Pro', full: 'Lingo Pro – Sprachen lernen',
@@ -200,6 +205,24 @@ window.FLONDY = {
       web: 'https://lingo-basic.vercel.app/',
       landing: 'https://marcel-2025.github.io/Lingo-Pro/',
       privacy: 'https://flondy.github.io/Lingo-Pro-privacy/'
+    },
+    {
+      id: 'fachkunde', name: 'Fachkunde Pro', full: 'Fachkunde Pro – Metall & Elektro',
+      type: 'app', category: 'Bildung', status: 'live', color: '#1f6feb',
+      icon: 'https://store-images.s-microsoft.com/image/apps.63499.13946123151708215.0b0b42bb-0c54-497d-bcb8-7cd82647c854.d3693756-a635-4a6b-936f-8d6675e5fb34?w=300',
+      tagline: 'Metall- und Elektro-Ausbildung in kleinen Lektionen, die Spaß machen.',
+      about: 'Fachkunde Pro bringt die Berufsausbildung Metall und Elektrotechnik auf den PC – mit Lernpfad in 5 Stufen. Jetzt im Microsoft Store.',
+      features: ['Lernpfad mit 5 Stufen', 'Kleine Lektionen und Quiz', 'Metall und Elektrotechnik', 'Für Windows im Microsoft Store'],
+      ms: 'https://apps.microsoft.com/detail/9n3184kslr5g?hl=de-DE&gl=DE'
+    },
+    {
+      id: 'trainora', name: 'Trainora', full: 'Trainora – Training & Workouts',
+      type: 'app', category: 'Gesundheit & Fitness', status: 'live', color: '#ff6a3d',
+      icon: 'https://store-images.s-microsoft.com/image/apps.44116.14084588222815372.8fc8b401-63a0-47c5-b8ae-55295fb20143.dd208f6e-c10e-485f-8e4c-4a44ccaee069?w=300',
+      tagline: 'Dein Training auf dem großen Bildschirm.',
+      about: 'Trainora bringt dein Training auf den PC: Trainingsplan wählen, mit einem Klick starten und Sätze, Wiederholungen und Gewichte eintragen. Jetzt im Microsoft Store.',
+      features: ['11 kostenlose Trainingspläne', 'Training mit einem Klick starten', 'Sätze, Wiederholungen und Gewichte eintragen', 'Für Windows im Microsoft Store'],
+      ms: 'https://apps.microsoft.com/detail/9p8n2rsk0x5p?hl=de-DE&gl=DE'
     },
     {
       id: 'music', name: 'EHHM.S Music', full: 'EHHM.S Music',
@@ -260,7 +283,8 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.russisch',
       landing: 'https://marcel-2025.github.io/Wortreise-Sprachatlas/',
       privacy: 'https://marcel-2025.github.io/Wortreise-Sprachatlas/datenschutz.html',
-      updated: '2026-11-12'
+      updated: '2026-11-12',
+      ms: 'https://apps.microsoft.com/detail/9nlbswxwl9wv?hl=de-DE&gl=DE'
     },
     {
       id: 'pumpkin-hollow', name: 'Pumpkin Hollow', full: 'Pumpkin Hollow – Herbstabenteuer',
@@ -284,7 +308,8 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.alltagskompass',
       landing: 'https://marcel-2025.github.io/Alltags-Kompass-Landingpage/',
       privacy: 'https://marcel-2025.github.io/Alltags-Kompass-Landingpage/datenschutz.html',
-      updated: '2026-11-13'
+      updated: '2026-11-13',
+      ms: 'https://apps.microsoft.com/detail/9p48h4s1t8b1?hl=de-DE&gl=DE'
     },
     {
       id: 'sound-wave', name: 'Sound Wave', full: 'Sound Wave – Music Player',
@@ -308,7 +333,8 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.gxlauncher',
       landing: 'https://marcel-2025.github.io/GX-Landingpage/',
       privacy: 'https://marcel-2025.github.io/GX-Landingpage/datenschutz.html',
-      updated: '2026-11-15'
+      updated: '2026-11-15',
+      ms: 'https://apps.microsoft.com/detail/9mz1w8nwj3hd?hl=de-DE&gl=DE'
     },
     {
       id: 'dayora', name: 'Licht Rhythmus', full: 'Licht Rhythmus – Licht & Schlaf (Dayora)',
@@ -320,7 +346,8 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.dayora',
       landing: 'https://marcel-2025.github.io/Dayora-Landingpage/',
       privacy: 'https://marcel-2025.github.io/Dayora-Landingpage/datenschutz.html',
-      updated: '2026-11-14'
+      updated: '2026-11-14',
+      ms: 'https://apps.microsoft.com/detail/9nkjdkxjzt6w?hl=de-DE&gl=DE'
     },
     {
       id: 'geburtstage', name: 'Geburtstage', full: 'Geburtstage: Kalender & Timer',
@@ -332,7 +359,8 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.geburtstage',
       landing: 'https://marcel-2025.github.io/Geburtstage/',
       privacy: 'https://marcel-2025.github.io/Geburtstage/datenschutz.html',
-      updated: '2026-11-18'
+      updated: '2026-11-18',
+      ms: 'https://apps.microsoft.com/detail/9nvk1mkpn93h?hl=de-DE&gl=DE'
     },
     {
       id: 'cinewave', name: 'CineWave', full: 'CineWave – Filme & Videos',
@@ -344,7 +372,8 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.cinewave',
       landing: 'https://marcel-2025.github.io/Cine-Wave-Landingpage/',
       privacy: 'https://marcel-2025.github.io/Cine-Wave-Landingpage/datenschutz.html',
-      updated: '2026-11-20'
+      updated: '2026-11-20',
+      ms: 'https://apps.microsoft.com/detail/9nphzt4d98jr?hl=de-DE&gl=DE'
     },
     {
       id: 'hexora', name: 'Hexora', full: 'Hexora – Reverse Engineering lernen',
@@ -389,7 +418,8 @@ window.FLONDY = {
       features: ['Beziehungen und Storys', 'Fashion und Garderobe', '220 Reiseziele', '76 Immobilien zum Einrichten', 'Offline spielbar'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.velvethearts',
       landing: 'https://marcel-2025.github.io/Velvet-Hearts/',
-      privacy: 'https://marcel-2025.github.io/Velvet-Hearts/datenschutz.html'
+      privacy: 'https://marcel-2025.github.io/Velvet-Hearts/datenschutz.html',
+      ms: 'https://apps.microsoft.com/detail/9n24knv3443j?hl=de-DE&gl=DE'
     }
   ]
 };
@@ -402,6 +432,8 @@ window.FLONDY = {
     'drop-it': {tagline:'Drop it perfectly and build the tallest tower.', about:'A stacking game with one goal: let go at the right moment. Perfect drops give bonus effects, the tower grows and the camera follows.', features:['Neon design and 27 block skins','Daily tower challenge','45 achievements and daily missions','Player level and daily bonus','Free gift every 4 hours']},
     'basketball-pro': {tagline:'Hit the perfect moment and sink spectacular shots.', about:'A one-tap timing game: the shot meter runs, you tap at the right moment. Every miss counts, so every shot matters.', features:['One-tap controls with shot meter','Dynamic shot line','Several ball designs','Sound and hit feedback','Made for short rounds']},
     'ai-trade-lab': {tagline:'Trading bot simulator with play money: learn stop-loss, break-even and backtests.', about:'A learning and simulation app for trading strategies. All trades use play money on practice markets; no real transactions are executed.', features:['Trading bot simulation with play money','Test strategies on historical practice data','Risk management with stop-loss and loss limits','No connection to brokers or exchanges'], note:'Not investment advice. Simulation with play money only.'},
+    'fachkunde': {tagline:'Metal and electrical training in small, fun lessons.', about:'Fachkunde Pro brings vocational training in metal and electrical engineering to your PC – with a 5-level learning path. Now in the Microsoft Store.', features:['5-level learning path','Small lessons and quizzes','Metal and electrical engineering','For Windows in the Microsoft Store']},
+    'trainora': {tagline:'Your training on the big screen.', about:'Trainora brings your training to your PC: pick a plan, start with one click and log sets, reps and weights. Now in the Microsoft Store.', features:['11 free training plans','Start training with one click','Log sets, reps and weights','For Windows in the Microsoft Store']},
     'diskatlas': {tagline:'Android data recovery – without root and without changing the source.', about:'DiskAtlas finds media that Android still preserves. The source is read-only and never changed.', features:['Browse photos, videos and audio in shared folders','Check the Android trash, thumbnail caches and hidden media','Search disk images by file content','Read back copies and verify them with SHA-256']},
     'flondy-coloring-book': {tagline:'Colour by number, mandalas and your own photos with a tap.', about:'A colouring book for phones and tablets with colour-by-number pictures, mandalas and templates made from your own photos.', features:['Colour pictures and mandalas by number','Turn your own photos into colouring pages','Colour with a tap, brush and picker','Undo and redo']},
     'christmas-magic': {tagline:'An advent calendar village with 24 doors, 12 mini-games, Santa and snow.', about:'A winter advent calendar game: 24 doors hide 12 mini-games, collectables and daily surprises.', features:['24 doors and 12 mini-games','Collect stars, stickers and achievements','For phones and tablets','Playable offline, without ads or an account']},

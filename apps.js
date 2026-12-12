@@ -163,6 +163,7 @@ window.FLONDY = {
       features: ['Kalender: genommen, verpasst, offen', 'Medikamentenliste mit Vorschlägen', 'Tägliches Abhaken', 'Zeiträume nachtragen'],
       note: 'Ersetzt keine ärztliche Beratung.',
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.medtracker',
+      ms: 'https://apps.microsoft.com/detail/9p0dzhn4mld0?hl=de-DE&gl=DE',
       ios: 'https://apps.apple.com/de/app/medtracker-pro-medikamente/id6824628419',
       landing: 'https://marcel-2025.github.io/MedTracker-Pro/',
       privacy: 'https://flondy.github.io/MedTracker-privacy/',

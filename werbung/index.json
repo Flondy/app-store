@@ -1,5 +1,5 @@
 {
-"version": 2,
+"version": 3,
 "updated": "2026-12-18",
 "base": "https://flondy.github.io/app-store/",
 "items": [
@@ -2566,17 +2566,6 @@
 "app": "live-wallpapers",
 "type": "video",
 "lang": "de",
-"url": "werbung/mimi/mimi-live-wallpapers-6ba9719a.mp4",
-"thumb": "werbung/mimi/mimi-live-wallpapers-6ba9719a.jpg",
-"w": 720,
-"h": 1280,
-"dur": 10.0,
-"bytes": 1859617
-},
-{
-"app": "live-wallpapers",
-"type": "video",
-"lang": "de",
 "url": "werbung/mimi/mimi-live-wallpapers-d19b65e9.mp4",
 "thumb": "werbung/mimi/mimi-live-wallpapers-d19b65e9.jpg",
 "w": 720,
@@ -2640,17 +2629,6 @@
 "bytes": 1591239
 },
 {
-"app": "app-vault",
-"type": "video",
-"lang": "de",
-"url": "werbung/mimi/mimi-app-vault-c6c22ec1.mp4",
-"thumb": "werbung/mimi/mimi-app-vault-c6c22ec1.jpg",
-"w": 720,
-"h": 1280,
-"dur": 10.0,
-"bytes": 3571358
-},
-{
 "app": "snap-chronik",
 "type": "video",
 "lang": "de",
@@ -2671,28 +2649,6 @@
 "h": 1280,
 "dur": 10.0,
 "bytes": 2838217
-},
-{
-"app": "gx-launcher",
-"type": "video",
-"lang": "de",
-"url": "werbung/mimi/mimi-gx-launcher-6d64c610.mp4",
-"thumb": "werbung/mimi/mimi-gx-launcher-6d64c610.jpg",
-"w": 720,
-"h": 1280,
-"dur": 10.0,
-"bytes": 3533307
-},
-{
-"app": "gx-launcher",
-"type": "video",
-"lang": "de",
-"url": "werbung/mimi/mimi-gx-launcher-783b09f6.mp4",
-"thumb": "werbung/mimi/mimi-gx-launcher-783b09f6.jpg",
-"w": 720,
-"h": 1280,
-"dur": 10.0,
-"bytes": 1736463
 },
 {
 "app": "flondy",

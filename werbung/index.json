@@ -1,5 +1,5 @@
 {
-"version": 3,
+"version": 4,
 "updated": "2026-12-18",
 "base": "https://flondy.github.io/app-store/",
 "items": [
@@ -2660,6 +2660,347 @@
 "h": 1080,
 "dur": 0,
 "bytes": 292374
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "de",
+"url": "werbung/lumina-ai/01_uebersicht_de_1080x1350-f3ae57ef.jpg",
+"thumb": "werbung/lumina-ai/01_uebersicht_de_1080x1350-f3ae57ef_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 234431
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "en",
+"url": "werbung/lumina-ai/01_uebersicht_en_1080x1350-14b81f6f.jpg",
+"thumb": "werbung/lumina-ai/01_uebersicht_en_1080x1350-14b81f6f_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 231731
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "de",
+"url": "werbung/lumina-ai/02_themen_events_de_1080x1350-559ececd.jpg",
+"thumb": "werbung/lumina-ai/02_themen_events_de_1080x1350-559ececd_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 218869
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "en",
+"url": "werbung/lumina-ai/02_themen_events_en_1080x1350-843b9666.jpg",
+"thumb": "werbung/lumina-ai/02_themen_events_en_1080x1350-843b9666_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 215774
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "de",
+"url": "werbung/lumina-ai/03_themenwelten_de_1080x1350-ff5a6757.jpg",
+"thumb": "werbung/lumina-ai/03_themenwelten_de_1080x1350-ff5a6757_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 217085
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "en",
+"url": "werbung/lumina-ai/03_themenwelten_en_1080x1350-884a8b09.jpg",
+"thumb": "werbung/lumina-ai/03_themenwelten_en_1080x1350-884a8b09_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 215021
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "de",
+"url": "werbung/lumina-ai/04_creative_studio_de_1080x1350-b8f00789.jpg",
+"thumb": "werbung/lumina-ai/04_creative_studio_de_1080x1350-b8f00789_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 204714
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "en",
+"url": "werbung/lumina-ai/04_creative_studio_en_1080x1350-5ff3e1b3.jpg",
+"thumb": "werbung/lumina-ai/04_creative_studio_en_1080x1350-5ff3e1b3_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 202345
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "de",
+"url": "werbung/lumina-ai/05_kostenlos_starten_de_1080x1350-31b2cc91.jpg",
+"thumb": "werbung/lumina-ai/05_kostenlos_starten_de_1080x1350-31b2cc91_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 189531
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "en",
+"url": "werbung/lumina-ai/05_kostenlos_starten_en_1080x1350-10c164db.jpg",
+"thumb": "werbung/lumina-ai/05_kostenlos_starten_en_1080x1350-10c164db_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 180168
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "de",
+"url": "werbung/lumina-ai/06_flondy_apps_de_1080x1350-baa437a6.jpg",
+"thumb": "werbung/lumina-ai/06_flondy_apps_de_1080x1350-baa437a6_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 216924
+},
+{
+"app": "lumina-ai",
+"type": "feed",
+"lang": "en",
+"url": "werbung/lumina-ai/06_flondy_apps_en_1080x1350-2222a809.jpg",
+"thumb": "werbung/lumina-ai/06_flondy_apps_en_1080x1350-2222a809_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 215691
+},
+{
+"app": "lumina-ai",
+"type": "feature",
+"lang": "de",
+"url": "werbung/lumina-ai/play_vorstellungsgrafik_de_1024x500-3e085a96.jpg",
+"thumb": "werbung/lumina-ai/play_vorstellungsgrafik_de_1024x500-3e085a96_t.jpg",
+"w": 1024,
+"h": 500,
+"bytes": 84551
+},
+{
+"app": "lumina-ai",
+"type": "feature",
+"lang": "en",
+"url": "werbung/lumina-ai/play_vorstellungsgrafik_en_1024x500-f05d6b22.jpg",
+"thumb": "werbung/lumina-ai/play_vorstellungsgrafik_en_1024x500-f05d6b22_t.jpg",
+"w": 1024,
+"h": 500,
+"bytes": 85096
+},
+{
+"app": "lumina-ai",
+"type": "story",
+"lang": "de",
+"url": "werbung/lumina-ai/story_de_1080x1920-bdc3205b.jpg",
+"thumb": "werbung/lumina-ai/story_de_1080x1920-bdc3205b_t.jpg",
+"w": 1080,
+"h": 1920,
+"bytes": 233458
+},
+{
+"app": "lumina-ai",
+"type": "story",
+"lang": "en",
+"url": "werbung/lumina-ai/story_en_1080x1920-69f183f2.jpg",
+"thumb": "werbung/lumina-ai/story_en_1080x1920-69f183f2_t.jpg",
+"w": 1080,
+"h": 1920,
+"bytes": 230682
+},
+{
+"app": "lumina-ai",
+"type": "video",
+"lang": "de",
+"url": "werbung/lumina-ai/lumina_themen_events_werbevideo-07a9d3df.mp4",
+"thumb": "werbung/lumina-ai/lumina_themen_events_werbevideo-07a9d3df.jpg",
+"w": 1080,
+"h": 1920,
+"dur": 76.1,
+"bytes": 8238298
+},
+{
+"app": "christmas-magic",
+"type": "feature",
+"lang": "de",
+"url": "werbung/christmas-magic/feature-4afbe69e.jpg",
+"thumb": "werbung/christmas-magic/feature-4afbe69e_t.jpg",
+"w": 1024,
+"h": 500,
+"bytes": 93965
+},
+{
+"app": "christmas-magic",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/christmas-magic/phone_01_village_mid-44916e56.jpg",
+"thumb": "werbung/christmas-magic/phone_01_village_mid-44916e56_t.jpg",
+"w": 1080,
+"h": 1920,
+"bytes": 284406
+},
+{
+"app": "christmas-magic",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/christmas-magic/phone_02_overview-404a7567.jpg",
+"thumb": "werbung/christmas-magic/phone_02_overview-404a7567_t.jpg",
+"w": 1080,
+"h": 1920,
+"bytes": 243630
+},
+{
+"app": "christmas-magic",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/christmas-magic/phone_03_giftcatch_play-02d794a4.jpg",
+"thumb": "werbung/christmas-magic/phone_03_giftcatch_play-02d794a4_t.jpg",
+"w": 1080,
+"h": 1920,
+"bytes": 147253
+},
+{
+"app": "christmas-magic",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/christmas-magic/phone_04_sleigh_play-c70ea042.jpg",
+"thumb": "werbung/christmas-magic/phone_04_sleigh_play-c70ea042_t.jpg",
+"w": 1080,
+"h": 1920,
+"bytes": 154800
+},
+{
+"app": "christmas-magic",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/christmas-magic/phone_07_market-70e4e1de.jpg",
+"thumb": "werbung/christmas-magic/phone_07_market-70e4e1de_t.jpg",
+"w": 1080,
+"h": 1920,
+"bytes": 238021
+},
+{
+"app": "flondy-coloring-book",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/flondy-coloring-book/de_phone_1-cb840a96.jpg",
+"thumb": "werbung/flondy-coloring-book/de_phone_1-cb840a96_t.jpg",
+"w": 1233,
+"h": 2193,
+"bytes": 263485
+},
+{
+"app": "flondy-coloring-book",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/flondy-coloring-book/de_phone_2-bf21c99f.jpg",
+"thumb": "werbung/flondy-coloring-book/de_phone_2-bf21c99f_t.jpg",
+"w": 1233,
+"h": 2193,
+"bytes": 355255
+},
+{
+"app": "flondy-coloring-book",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/flondy-coloring-book/de_phone_3-2d351249.jpg",
+"thumb": "werbung/flondy-coloring-book/de_phone_3-2d351249_t.jpg",
+"w": 1233,
+"h": 2193,
+"bytes": 268219
+},
+{
+"app": "flondy-coloring-book",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/flondy-coloring-book/de_phone_4-99797cd1.jpg",
+"thumb": "werbung/flondy-coloring-book/de_phone_4-99797cd1_t.jpg",
+"w": 1233,
+"h": 2193,
+"bytes": 257628
+},
+{
+"app": "flondy-coloring-book",
+"type": "feature",
+"lang": "de",
+"url": "werbung/flondy-coloring-book/feature_de-56d411bc.jpg",
+"thumb": "werbung/flondy-coloring-book/feature_de-56d411bc_t.jpg",
+"w": 1024,
+"h": 500,
+"bytes": 86810
+},
+{
+"app": "trainora",
+"type": "feature",
+"lang": "de",
+"url": "werbung/trainora/vorstellungsgrafik-de-fdddd0e0.jpg",
+"thumb": "werbung/trainora/vorstellungsgrafik-de-fdddd0e0_t.jpg",
+"w": 1024,
+"h": 500,
+"bytes": 56174
+},
+{
+"app": "trainora",
+"type": "feature",
+"lang": "en",
+"url": "werbung/trainora/vorstellungsgrafik-en-ee41a0c7.jpg",
+"thumb": "werbung/trainora/vorstellungsgrafik-en-ee41a0c7_t.jpg",
+"w": 1024,
+"h": 500,
+"bytes": 54876
+},
+{
+"app": "trainora",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/trainora/01_today_1920x1080-62db9e82.jpg",
+"thumb": "werbung/trainora/01_today_1920x1080-62db9e82_t.jpg",
+"w": 1920,
+"h": 1080,
+"bytes": 148898
+},
+{
+"app": "trainora",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/trainora/02_training_1920x1080-626c14ea.jpg",
+"thumb": "werbung/trainora/02_training_1920x1080-626c14ea_t.jpg",
+"w": 1920,
+"h": 1080,
+"bytes": 215519
+},
+{
+"app": "trainora",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/trainora/06_progress_1920x1080-45962af6.jpg",
+"thumb": "werbung/trainora/06_progress_1920x1080-45962af6_t.jpg",
+"w": 1920,
+"h": 1080,
+"bytes": 174516
+},
+{
+"app": "trainora",
+"type": "screenshot",
+"lang": "de",
+"url": "werbung/trainora/07_achievements_1920x1080-dfeb6271.jpg",
+"thumb": "werbung/trainora/07_achievements_1920x1080-dfeb6271_t.jpg",
+"w": 1920,
+"h": 1080,
+"bytes": 143536
 }
 ]
 }

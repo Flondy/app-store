@@ -1,0 +1,147 @@
+{
+"stand": "19.12.2026, 00:30 (aus den Chroniken der App-Chats)",
+"apps": [
+{
+"n": "AI Trade Lab",
+"p": "dev.flondy.aitradelab",
+"v": "1.4.0",
+"vc": 7,
+"x": "enthält 1.3.0 · AAB noch nicht signiert"
+},
+{
+"n": "App Vault",
+"p": "dev.flondy.AV",
+"v": "2.7.0",
+"vc": 18,
+"x": "Tests grün · signiertes AAB bauen, dann hochladen"
+},
+{
+"n": "Check your Love",
+"p": "dev.flondy.checkyourlove",
+"v": "2.9",
+"vc": 15,
+"x": "enthält 2.6–2.8 · AAB unsigniert in Release Builds\\V2.9"
+},
+{
+"n": "EMA Mind",
+"p": "dev.flondy.emamind",
+"v": "1.7.0",
+"vc": 11,
+"x": "Teilen & Belohnungen, Entdecken, Werkzeugkasten"
+},
+{
+"n": "Hexora",
+"p": "dev.flondy.hexora",
+"v": "1.6.0",
+"vc": 11,
+"x": "enthält 1.5.0 · „Release-AAB bauen.bat“ auf dem PC"
+},
+{
+"n": "Lumina Studio AI",
+"p": "dev.flondy.lumina",
+"v": "1.8.0",
+"vc": 14,
+"x": "bisher nur Debug-APK"
+},
+{
+"n": "MedTracker Pro",
+"p": "dev.flondy.medtracker",
+"v": "2.4.0",
+"vc": 11,
+"x": "Code fertig · signiertes Bundle fehlt"
+},
+{
+"n": "Lingo Pro",
+"p": "dev.flondy.lingo.pro",
+"v": "1.12.0",
+"vc": 23,
+"x": "Patch Notes vom 18.12."
+},
+{
+"n": "Flondy Coloring Book",
+"p": "dev.flondy.malbuch",
+"v": "(Anleitung-Update)",
+"vc": 6,
+"x": "Signieren blockiert: PC-Speicher voll"
+},
+{
+"n": "Screenshot Sorting Pro",
+"p": "dev.flondy.screenshotsortingpro",
+"v": "2.9.0",
+"vc": 13,
+"x": "Tests 147/147 · bisher Debug-APK"
+},
+{
+"n": "Live Wallpapers",
+"p": "dev.flondy.wallpapers",
+"v": "1.8.1 / 1.8.2",
+"vc": 0,
+"x": "neu bauen und hochladen (Teilen-Quest)"
+},
+{
+"n": "Sound Wave",
+"p": "dev.flondy.SW",
+"v": "2.10.0",
+"vc": 21,
+"x": "liegt im internen Test → Produktion freigeben",
+"prod": 1
+},
+{
+"n": "CineWave",
+"p": "dev.flondy.cinewave",
+"v": "1.1.0",
+"vc": 21,
+"x": "liegt im internen Test · Produktions-Entwurf 0.9.3 ersetzen",
+"prod": 1
+},
+{
+"n": "Flondy Werbe-Studio",
+"p": "dev.flondy.werbestudio.mobile",
+"v": "1.3.0",
+"vc": 4,
+"x": "Automatischer Upload abgelehnt (403) · AAB selbst in den internen Test ziehen"
+},
+{
+"n": "Trainora (FitTrack)",
+"p": "dev.flondy.fittrack",
+"v": "0.7.0",
+"vc": 10,
+"x": "Release-AAB noch nicht gebaut"
+},
+{
+"n": "DeskForge",
+"p": "",
+"v": "1.4.1",
+"vc": 8,
+"x": "signiert, Upload offen"
+},
+{
+"n": "Social Media Studio Trends",
+"p": "dev.flondy.socialstudio",
+"v": "0.7.0",
+"vc": 7,
+"x": "signiertes AAB in Release Builds\\V0.7.0"
+},
+{
+"n": "Chat Archiv",
+"p": "",
+"v": "1.2.0",
+"vc": 3,
+"x": "wartet auf „App erstellen“ in der Play Console"
+},
+{
+"n": "Malware Wächter",
+"p": "",
+"v": "1.1.0",
+"vc": 0,
+"x": "„Release-AAB bauen.bat“ auf dem PC"
+},
+{
+"n": "WoW Retail Companion",
+"p": "",
+"v": "1.3.0+",
+"vc": 5,
+"x": "Status im Chat prüfen"
+}
+]
+}

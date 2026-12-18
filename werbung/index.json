@@ -1,5 +1,5 @@
 {
-"version": 4,
+"version": 5,
 "updated": "2026-12-18",
 "base": "https://flondy.github.io/app-store/",
 "items": [
@@ -3001,6 +3001,86 @@
 "w": 1920,
 "h": 1080,
 "bytes": 143536
+},
+{
+"app": "flondy-coloring-book",
+"type": "feed",
+"lang": "de",
+"url": "werbung/flondy-coloring-book/feed-malen-nach-zahlen-de-1080x1350-5df1e09e.jpg",
+"thumb": "werbung/flondy-coloring-book/feed-malen-nach-zahlen-de-1080x1350-5df1e09e_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 126303
+},
+{
+"app": "flondy-coloring-book",
+"type": "feed",
+"lang": "en",
+"url": "werbung/flondy-coloring-book/feed-malen-nach-zahlen-en-1080x1350-c504e320.jpg",
+"thumb": "werbung/flondy-coloring-book/feed-malen-nach-zahlen-en-1080x1350-c504e320_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 123959
+},
+{
+"app": "flondy-coloring-book",
+"type": "feed",
+"lang": "de",
+"url": "werbung/flondy-coloring-book/feed-mandalas-de-1080x1350-034ab345.jpg",
+"thumb": "werbung/flondy-coloring-book/feed-mandalas-de-1080x1350-034ab345_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 128241
+},
+{
+"app": "flondy-coloring-book",
+"type": "feed",
+"lang": "en",
+"url": "werbung/flondy-coloring-book/feed-mandalas-en-1080x1350-443c3484.jpg",
+"thumb": "werbung/flondy-coloring-book/feed-mandalas-en-1080x1350-443c3484_t.jpg",
+"w": 1080,
+"h": 1350,
+"bytes": 123790
+},
+{
+"app": "flondy-coloring-book",
+"type": "story",
+"lang": "de",
+"url": "werbung/flondy-coloring-book/story-eigenes-foto-de-1080x1920-354a2202.jpg",
+"thumb": "werbung/flondy-coloring-book/story-eigenes-foto-de-1080x1920-354a2202_t.jpg",
+"w": 1080,
+"h": 1920,
+"bytes": 204896
+},
+{
+"app": "flondy-coloring-book",
+"type": "story",
+"lang": "en",
+"url": "werbung/flondy-coloring-book/story-eigenes-foto-en-1080x1920-a1c2a02d.jpg",
+"thumb": "werbung/flondy-coloring-book/story-eigenes-foto-en-1080x1920-a1c2a02d_t.jpg",
+"w": 1080,
+"h": 1920,
+"bytes": 212659
+},
+{
+"app": "flondy-coloring-book",
+"type": "story",
+"lang": "de",
+"url": "werbung/flondy-coloring-book/story-fest-mandalas-de-1080x1920-25399bd8.jpg",
+"thumb": "werbung/flondy-coloring-book/story-fest-mandalas-de-1080x1920-25399bd8_t.jpg",
+"w": 1080,
+"h": 1920,
+"bytes": 191682
+},
+{
+"app": "flondy-coloring-book",
+"type": "story",
+"lang": "en",
+"url": "werbung/flondy-coloring-book/story-fest-mandalas-en-1080x1920-b1165b81.jpg",
+"thumb": "werbung/flondy-coloring-book/story-fest-mandalas-en-1080x1920-b1165b81_t.jpg",
+"w": 1080,
+"h": 1920,
+"bytes": 178515
 }
 ]
 }

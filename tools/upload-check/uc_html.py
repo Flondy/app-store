@@ -26,7 +26,7 @@ page=f'''<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="
 <style>:root{{color-scheme:light dark;--bg:light-dark(#f3f5f8,#0f141b);--sf:light-dark(#fff,#171e28);--fg:light-dark(#17202b,#e7edf5);--mu:light-dark(#5d6b7c,#93a1b3);--ln:light-dark(#dbe1e9,#283342);--ac:light-dark(#2f6fe4,#7aa6ff)}}
 :root[data-theme=light]{{color-scheme:light}}:root[data-theme=dark]{{color-scheme:dark}}
 *{{box-sizing:border-box;min-width:0}}body{{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}}
-.wrap{{max-width:900px;margin:0 auto;padding:26px 16px 56px;display:flex;flex-direction:column;gap:22px}}h1{{margin:0;font-size:2rem}}.stand{{color:var(--mu);font-size:.85rem}}
+.wrap{{max-width:none;margin:0;padding:26px clamp(16px,2vw,32px) 56px;display:flex;flex-direction:column;gap:22px}}h1{{margin:0;font-size:2rem}}.stand{{color:var(--mu);font-size:.85rem}}
 .sum{{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}}.sum div{{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:12px}}.sum b{{display:block;font-size:1.6rem}}.sum span{{font-size:.8rem;color:var(--mu)}}
 h2{{display:flex;align-items:center;gap:10px;font-size:1.15rem;margin:0 0 8px}}.dot{{width:10px;height:10px;border-radius:50%}}.cnt{{color:var(--mu);font-weight:400}}
 .list{{background:var(--sf);border:1px solid var(--ln);border-radius:12px;overflow:hidden}}.row{{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:8px 16px;padding:13px 15px;border-top:1px solid var(--ln)}}.row:first-child{{border-top:0}}

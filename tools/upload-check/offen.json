@@ -142,7 +142,7 @@
    "p": "dev.flondy.werbestudio.mobile",
    "v": "1.5.0",
    "vc": 6,
-   "x": "1.4.0 seit 23.12. im internen Test · 1.5.0 mit Mimi-Bereichen gebaut · WerbeStudio_Release-AAB_bauen.bat starten, AAB in den internen Test ziehen"
+   "x": "1.4.0 seit 23.12. im internen Test · 1.5.0 mit Mimi-Bereichen gebaut · signiertes AAB liegt seit 23.12. abends in Release Builds\\Android V1.5.0\\Flondy-Werbe-Studio-1.5.0-code6.aab (aab_check OK: Ziel-API 36, keine Billing-Bibliothek) · nur noch in den internen Test ziehen"
   },
   {
    "n": "CineWave",
@@ -189,7 +189,7 @@
    "p": "dev.flondy.socialstudio",
    "v": "0.7.1",
    "vc": 8,
-   "x": "0.7.0 von Play abgelehnt (API 35, Billing 7) · 0.7.1 mit API 36 und Billing 8 gebaut · Release_0.7.1_bauen.bat starten, AAB in den internen Test ziehen"
+   "x": "0.7.0 von Play abgelehnt (API 35, Billing 7) · 0.7.1 mit API 36 und Billing 8 gebaut · signiertes AAB liegt seit 23.12. abends in Release Builds\\V0.7.1\\SocialMediaStudioTrends-0.7.1-release.aab (aab_check OK: Ziel-API 36, Billing 8.0.0) · nur noch in den internen Test ziehen"
   },
   {
    "n": "Trainora (FitTrack)",

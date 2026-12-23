@@ -1,5 +1,5 @@
 {
- "stand": "23.12.2026, 20:20 (Play Console direkt geprüft, Ideen-Werkstatt eingerechnet)",
+ "stand": "23.12.2026, 22:00 (Play Console direkt geprüft, Pflichtprüfung API 36 und Billing 8 eingerechnet)",
  "apps": [
   {
    "n": "AI Trade Lab",
@@ -140,9 +140,9 @@
   {
    "n": "Flondy Werbe-Studio",
    "p": "dev.flondy.werbestudio.mobile",
-   "v": "1.4.0",
-   "vc": 5,
-   "x": "seit 23.12. im internen Test (bleibt zuerst intern)"
+   "v": "1.5.0",
+   "vc": 6,
+   "x": "1.4.0 seit 23.12. im internen Test · 1.5.0 mit Mimi-Bereichen gebaut · WerbeStudio_Release-AAB_bauen.bat starten, AAB in den internen Test ziehen"
   },
   {
    "n": "CineWave",
@@ -187,9 +187,9 @@
   {
    "n": "Social Media Studio Trends",
    "p": "dev.flondy.socialstudio",
-   "v": "0.7.0",
-   "vc": 7,
-   "x": "Release-Seite ist offen · signiertes AAB in den internen Test ziehen"
+   "v": "0.7.1",
+   "vc": 8,
+   "x": "0.7.0 von Play abgelehnt (API 35, Billing 7) · 0.7.1 mit API 36 und Billing 8 gebaut · Release_0.7.1_bauen.bat starten, AAB in den internen Test ziehen"
   },
   {
    "n": "Trainora (FitTrack)",

@@ -118,21 +118,24 @@
    "p": "dev.flondy.SW",
    "v": "2.12.0",
    "vc": 23,
-   "x": "seit 23.12. im internen Test · Produktion noch freigeben · 2.13.0 als Test-APK"
+   "x": "seit 23.12. im internen Test · Produktion noch freigeben · 2.13.0 als Test-APK",
+   "prod": true
   },
   {
    "n": "Flondy Coloring Book",
    "p": "dev.flondy.malbuch",
    "v": "1.3.0",
    "vc": 6,
-   "x": "seit 23.12. im internen Test · Produktion noch freigeben"
+   "x": "seit 23.12. im internen Test · Produktion noch freigeben",
+   "prod": true
   },
   {
    "n": "Pumpkin Hollow",
    "p": "dev.flondy.pumpkinhollow",
    "v": "0.4.0",
    "vc": 3,
-   "x": "seit 23.12. im internen Test · Produktion noch freigeben"
+   "x": "seit 23.12. im internen Test · Produktion noch freigeben",
+   "prod": true
   },
   {
    "n": "Flondy Werbe-Studio",
@@ -146,35 +149,40 @@
    "p": "dev.flondy.cinewave",
    "v": "1.2.0",
    "vc": 22,
-   "x": "im internen Test · Produktion prüfen"
+   "x": "im internen Test · Produktion prüfen",
+   "prod": true
   },
   {
    "n": "Snap Chronik",
    "p": "dev.flondy.snap",
    "v": "1.5.0",
    "vc": 16,
-   "x": "im internen Test · Produktion prüfen"
+   "x": "im internen Test · Produktion prüfen",
+   "prod": true
   },
   {
    "n": "DeskForge",
    "p": "dev.flondy.deskforge",
    "v": "1.4.1",
    "vc": 8,
-   "x": "im internen Test · Produktion prüfen"
+   "x": "im internen Test · Produktion prüfen",
+   "prod": true
   },
   {
    "n": "Identity Studio",
    "p": "dev.flondy.identitystudio",
    "v": "3.2.0",
    "vc": 3,
-   "x": "im internen Test · Produktion prüfen"
+   "x": "im internen Test · Produktion prüfen",
+   "prod": true
   },
   {
    "n": "Basketball Pro",
    "p": "dev.flondy.Basketball",
    "v": "1.3.0",
    "vc": 7,
-   "x": "im internen Test · Produktion prüfen"
+   "x": "im internen Test · Produktion prüfen",
+   "prod": true
   },
   {
    "n": "Social Media Studio Trends",

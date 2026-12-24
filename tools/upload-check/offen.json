@@ -1,5 +1,5 @@
 {
- "stand": "23.12.2026, 22:00 (Play Console direkt geprüft, Pflichtprüfung API 36 und Billing 8 eingerechnet)",
+ "stand": "24.12.2026, 18:25 (Play Console direkt geprüft)",
  "apps": [
   {
    "n": "AI Trade Lab",
@@ -140,9 +140,9 @@
   {
    "n": "Flondy Werbe-Studio",
    "p": "dev.flondy.werbestudio.mobile",
-   "v": "1.5.0",
-   "vc": 6,
-   "x": "1.4.0 seit 23.12. im internen Test · 1.5.0 mit Mimi-Bereichen gebaut · signiertes AAB liegt seit 23.12. abends in Release Builds\\Android V1.5.0\\Flondy-Werbe-Studio-1.5.0-code6.aab (aab_check OK: Ziel-API 36, keine Billing-Bibliothek) · nur noch in den internen Test ziehen"
+   "v": "1.5.1",
+   "vc": 7,
+   "x": "seit 24.12. im internen Test (bleibt zuerst intern)"
   },
   {
    "n": "CineWave",

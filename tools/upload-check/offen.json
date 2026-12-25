@@ -1,12 +1,12 @@
 {
- "stand": "24.12.2026, 18:25 (Play Console direkt geprüft)",
+ "stand": "25.12.2026, 10:00 (Projektstände geprüft, Play Console zuletzt am 24.12.)",
  "apps": [
   {
    "n": "AI Trade Lab",
    "p": "dev.flondy.aitradelab",
-   "v": "1.5.0",
-   "vc": 8,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen"
+   "v": "1.6.0",
+   "vc": 9,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen · Mimi"
   },
   {
    "n": "App Vault",
@@ -18,37 +18,37 @@
   {
    "n": "Check your Love",
    "p": "dev.flondy.checkyourlove",
-   "v": "2.10",
-   "vc": 16,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen"
+   "v": "2.11",
+   "vc": 17,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen"
   },
   {
    "n": "EMA Mind",
    "p": "dev.flondy.emamind",
-   "v": "1.8.0",
-   "vc": 12,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen"
+   "v": "1.9.0",
+   "vc": 13,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen"
   },
   {
    "n": "Hexora",
    "p": "dev.flondy.hexora",
-   "v": "1.6.0",
-   "vc": 11,
-   "x": "enthält 1.5.0 · „Release-AAB bauen.bat“ auf dem PC"
+   "v": "1.7.0",
+   "vc": 12,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen · Mimi"
   },
   {
    "n": "Lumina Studio AI",
    "p": "dev.flondy.lumina",
-   "v": "1.9.0",
-   "vc": 15,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen"
+   "v": "1.10.0",
+   "vc": 16,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen · Mimi"
   },
   {
    "n": "MedTracker Pro",
    "p": "dev.flondy.medtracker",
-   "v": "2.4.0",
-   "vc": 12,
-   "x": "Test-APK vom 23.12. · vorher mit dem Stand 2.4.0 aus dem MedTracker-Chat abgleichen"
+   "v": "2.5.0",
+   "vc": 13,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen"
   },
   {
    "n": "Lingo Pro",
@@ -60,65 +60,65 @@
   {
    "n": "Screenshot Sorting Pro",
    "p": "dev.flondy.screenshotsortingpro",
-   "v": "2.10.0",
-   "vc": 14,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen"
+   "v": "2.11.0",
+   "vc": 15,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen"
   },
   {
    "n": "Live Wallpapers",
    "p": "dev.flondy.wallpapers",
-   "v": "1.9.0",
-   "vc": 26,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen"
+   "v": "1.10.0",
+   "vc": 27,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen · Mimi, vorher ganzen Testlauf auf dem PC"
   },
   {
    "n": "My Lamp",
    "p": "dev.flondy.mylamp",
-   "v": "2.4",
-   "vc": 8,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen (2.3 liegt im internen Test)"
+   "v": "2.5",
+   "vc": 9,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen"
   },
   {
    "n": "Notizen & Listen",
    "p": "dev.flondy.mynotes",
-   "v": "2.10.0",
-   "vc": 14,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen"
+   "v": "2.11.0",
+   "vc": 15,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen"
   },
   {
    "n": "Geburtstage",
    "p": "dev.flondy.geburtstage",
-   "v": "2.10",
-   "vc": 14,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen"
+   "v": "2.11",
+   "vc": 15,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen"
   },
   {
    "n": "Licht Rhythmus (Dayora)",
    "p": "dev.flondy.dayora",
-   "v": "1.9.0",
-   "vc": 15,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen · neue Berechtigung Vollbild-Anzeige erklären"
+   "v": "1.10.0",
+   "vc": 16,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen · neue Berechtigung Vollbild-Anzeige erklären"
   },
   {
    "n": "Riff",
    "p": "dev.flondy.riff",
-   "v": "1.10.0",
-   "vc": 16,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen"
+   "v": "1.11.0",
+   "vc": 17,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen · Mimi, auch Windows-Pakete bauen"
   },
   {
    "n": "Fachkunde Pro",
    "p": "dev.flondy.fachkunde",
-   "v": "1.6.0",
-   "vc": 10,
-   "x": "Test-APK vom 23.12. (Ideen-Werkstatt) · signiertes AAB bauen, dann hochladen · Quelltext liegt neben der APK"
+   "v": "1.7.0",
+   "vc": 11,
+   "x": "derzeit nur im Microsoft Store · nicht bei Google Play hochladen"
   },
   {
    "n": "Sound Wave",
    "p": "dev.flondy.SW",
    "v": "2.12.0",
    "vc": 23,
-   "x": "seit 23.12. im internen Test · Produktion noch freigeben · 2.13.0 als Test-APK",
+   "x": "2.12.0 seit 23.12. im internen Test · Produktion noch freigeben · 2.14.0 (25) mit Mimi liegt als Quellcode-Zip bereit",
    "prod": true
   },
   {
@@ -140,16 +140,16 @@
   {
    "n": "Flondy Werbe-Studio",
    "p": "dev.flondy.werbestudio.mobile",
-   "v": "1.5.1",
-   "vc": 7,
-   "x": "seit 24.12. im internen Test (bleibt zuerst intern)"
+   "v": "1.5.3",
+   "vc": 9,
+   "x": "1.5.2 (8) seit 24.12. im internen Test · Produktion wartet auf Store-Grafiken · 1.5.3 signiert bauen"
   },
   {
    "n": "CineWave",
    "p": "dev.flondy.cinewave",
-   "v": "1.2.0",
-   "vc": 22,
-   "x": "im internen Test · Produktion prüfen",
+   "v": "1.3.0",
+   "vc": 23,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen · Mimi",
    "prod": true
   },
   {
@@ -218,6 +218,20 @@
    "v": "1.3.0+",
    "vc": 5,
    "x": "Status im Chat prüfen"
+  },
+  {
+   "n": "Tresor Pro",
+   "p": "dev.flondy.tresor",
+   "v": "1.3.0",
+   "vc": 5,
+   "x": "mit Releases_bauen.bat signiert bauen, dann hochladen"
+  },
+  {
+   "n": "Alltags Kompass",
+   "p": "dev.flondy.alltagskompass",
+   "v": "1.9.0",
+   "vc": 13,
+   "x": "zuerst Quellcode-Zip entpacken, dann signiert bauen · Mimi"
   }
  ]
 }

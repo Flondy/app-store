@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 22:20",
+ "stand": "27.12.2026, 23:15",
  "quelle": "Partner Center und Google Play direkt geprüft, Pakete auf dem PC gezählt",
  "zuerst": [
   {
@@ -153,14 +153,14 @@
    }
   },
   {
-   "n": "DeskForge",
+   "n": "Desk Forge",
    "i": "deskforge",
    "ms": {
     "id": "9NW0CJGS0V7D",
     "st": "abgelehnt",
-    "pc": "1.6.1",
-    "tun": "Microsoft lehnt die Berechtigung „unvirtualizedResources“ ab (21.12.). Entweder ohne sie bauen oder die Fragen aus dem Bericht einzeln beantworten.",
-    "pfad": "Google Play Console\\Desk Forge\\Microsoft Store\\Desk Forge 1.6.1 Store.msix"
+    "pc": "1.7.0",
+    "tun": "Microsoft lehnt die Berechtigung „unvirtualizedResources“ ab (21.12.). Entweder ohne sie bauen oder die Fragen aus dem Bericht einzeln beantworten. 1.7.0 mit den Design-Sets liegt als Setup und Portable bereit, ein Store-Paket folgt nach dieser Entscheidung.",
+    "pfad": "Google Play Console\\Desk Forge\\Release Builds\\V1.7.0\\Desk Forge 1.7.0 Setup.exe"
    },
    "gp": {
     "p": "dev.flondy.deskforge",

@@ -192,6 +192,216 @@
    "type": "video",
    "lang": "de",
    "url": "werbung/mimi/mimi-snap-chronik-abf4c8ac.mp4"
+  },
+  {
+   "app": "cinewave",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/cinewave/04-cw-story-a-de-3bd6ad29.jpg",
+   "grund": "fremde Filmplakate"
+  },
+  {
+   "app": "cinewave",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/cinewave/04-cw-story-b-de-531ad005.jpg",
+   "grund": "fremde Filmplakate"
+  },
+  {
+   "app": "cinewave",
+   "type": "story",
+   "lang": "",
+   "url": "werbung/cinewave/06-feed-1f58f1b1.jpg",
+   "grund": "abgeschnittener Bildschirm"
+  },
+  {
+   "app": "cinewave",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/cinewave/04-cw-story-video-de-f348dd4b.mp4",
+   "grund": "fremde Filmplakate"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/00-uebersicht-windows-apps-de-06355786.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/00b-neue-desktop-apps-de-d804a8fa.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/01-gx-story-a-de-91e77092.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/01-gx-story-b-de-1c1a091b.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/02-lw-story-a-de-f7c01a78.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/02-lw-story-b-de-cf6e67fc.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/03-sc-story-a-de-bf01960f.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/03-sc-story-b-de-54ebc787.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/04-cw-story-a-de-35cd5dfc.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/04-cw-story-b-de-2981ebc3.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/05-sw-story-a-de-65f93a6d.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/flondy/05-sw-story-b-de-6ac1178e.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "",
+   "url": "werbung/flondy/story-flondy-dev-app-collection-1-echte--9233e7de.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "",
+   "url": "werbung/flondy/story-flondy-dev-app-collection-2-echte--938bb4b6.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "",
+   "url": "werbung/flondy/story-flondy-dev-neon-app-galerie-in-den-be0c1193.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "story",
+   "lang": "",
+   "url": "werbung/flondy/story-flondy-dev-neon-app-kollektion-ech-9cd6764e.jpg",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/flondy/00-uebersicht-windows-apps-de-29a02446.mp4",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "video",
+   "lang": "",
+   "url": "werbung/flondy/story-video-app-collection-1-51f77edd.mp4",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "video",
+   "lang": "",
+   "url": "werbung/flondy/story-video-app-collection-2-827dd09d.mp4",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "video",
+   "lang": "",
+   "url": "werbung/flondy/story-video-neon-app-galerie-in-den-berg-c26ecf92.mp4",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "flondy",
+   "type": "video",
+   "lang": "",
+   "url": "werbung/flondy/story-video-neon-app-kollektion-5cc2de51.mp4",
+   "grund": "alte App-Icons oder fremde Cover in den Vorschauen"
+  },
+  {
+   "app": "gx-launcher",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/gx-launcher/01-gx-story-a-de-66467a0a.jpg",
+   "grund": "fremde Spiele-Cover"
+  },
+  {
+   "app": "gx-launcher",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/gx-launcher/01-gx-story-b-de-6ddf67ec.jpg",
+   "grund": "fremde Spiele-Cover"
+  },
+  {
+   "app": "gx-launcher",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/gx-launcher/01-gx-story-video-de-d731aed7.mp4",
+   "grund": "fremde Spiele-Cover"
+  },
+  {
+   "app": "sound-wave",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/sound-wave/05-sw-story-b-de-be7ccf0f.jpg",
+   "grund": "fremde Album-Cover"
+  },
+  {
+   "app": "sound-wave",
+   "type": "feature",
+   "lang": "",
+   "url": "werbung/sound-wave/00-vorstellungsgrafik-1024x500-6f2d8e6e.jpg",
+   "grund": "altes Logo"
   }
  ],
  "stand": "2026-12-27"

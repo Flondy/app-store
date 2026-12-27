@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "app": "flondy-hub",
+  "version": "2.0.0",
+  "datum": "2026-12-27",
+  "seite": "https://flondy.github.io/app-store/flondy-hub/",
+  "store": "",
+  "hinweise": {
+    "de": [
+      "Zehn Ansichten: Raster, Bogen, Cover Flow, Karussell, Regal, Kanäle, Posterwand, Symbole, Liste und Tabelle.",
+      "Flondy Store fest eingebaut, eigene Abteilungen für Bilder, Werbegrafiken und Videos, dazu Promo mit Post-Texten.",
+      "Teilen überall, Bildschirmfoto, Aufnahme und Ordner-Knopf.",
+      "Mein Windows findet die Flondy-Apps aus dem Microsoft Store und startet sie."
+    ],
+    "en": [
+      "Ten views: grid, arc, cover flow, carousel, shelf, channels, poster wall, icons, list and table.",
+      "Built-in Flondy Store, separate departments for images, ad graphics and videos, plus Promo with post texts.",
+      "Share everywhere, screenshots, recordings and a folder button.",
+      "My Windows finds the Flondy apps from the Microsoft Store and starts them."
+    ]
+  }
+}

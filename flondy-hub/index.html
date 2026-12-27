@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flondy Hub für Windows · Alle Apps und Spiele von Flondy Dev.</title>
+<meta name="description" content="Flondy Hub für Windows: alle Apps und Spiele von Flondy Dev. in zehn Ansichten, mit Bildern, Videos und Post-Texten. Kostenlos, ohne Konto.">
+<link rel="canonical" href="https://flondy.github.io/app-store/flondy-hub/">
+<meta property="og:title" content="Flondy Hub für Windows">
+<meta property="og:description" content="Alle Apps und Spiele von Flondy Dev. an einem Ort. Zehn Ansichten, Bilder, Videos, Teilen.">
+<meta property="og:image" content="https://flondy.github.io/app-store/flondy-hub/bilder/03_apps_bogen_de.webp">
+<meta name="theme-color" content="#060b08">
+<link rel="icon" href="bilder/icon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060b08;--flaeche:#0e1611;--linie:#1f3326;--text:#eef7f0;--leise:#9db3a3;--neon:#39ff14;--neon2:#19d66b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:dark;overflow-x:clip}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}a{color:var(--neon)}h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.05;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.wrap{width:min(1560px,100% - clamp(32px,6vw,120px));margin-inline:auto}
+header{display:flex;align-items:center;gap:14px;padding:18px 0}header .name{display:flex;align-items:center;gap:12px;font-weight:700;text-decoration:none;color:inherit}header img{width:42px;height:42px;border-radius:12px;box-shadow:0 0 22px #39ff1455}header nav{margin-left:auto;display:flex;gap:8px;align-items:center}header nav a{color:var(--leise);text-decoration:none;padding:8px 12px;border-radius:10px}header nav a:hover{color:var(--text);background:var(--flaeche)}
+button{font:inherit;cursor:pointer}.sprache{background:var(--flaeche);border:1px solid var(--linie);color:var(--text);border-radius:10px;padding:7px 13px;font-weight:600}
+.held{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(20px,3vw,56px);align-items:center;padding:clamp(26px,4vw,64px) 0 clamp(40px,5vw,84px);position:relative}
+.held::before{content:"";position:absolute;inset:-20% -10% 0 35%;background:radial-gradient(closest-side,#39ff1426,transparent);z-index:-1}
+h1{font-size:clamp(46px,4.7vw,88px);font-weight:800}h1 b{color:var(--neon);font-weight:800;text-shadow:0 0 44px #39ff1455}.held p{font-size:clamp(18px,1.35vw,22px);color:var(--leise);max-width:34em;margin:22px 0 28px}
+.fenster{border:1px solid #2c4a37;border-radius:18px;overflow:hidden;box-shadow:0 40px 120px #000,0 0 90px #39ff1420;background:#000}
+.laden{display:flex;flex-wrap:wrap;gap:12px}.knopf{display:inline-flex;flex-direction:column;background:var(--neon);color:#041006;border-radius:16px;padding:13px 24px;text-decoration:none;font-weight:700;border:none;line-height:1.25}.knopf small{font-weight:500;opacity:.78}.knopf.zwei{background:var(--flaeche);color:var(--text);border:1px solid var(--linie)}.knopf:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.warten{border:1px dashed #2f5a3e;border-radius:16px;padding:14px 18px;color:var(--leise);max-width:36em}.warten b{color:var(--text)}
+.fakten{display:flex;flex-wrap:wrap;gap:8px 26px;margin:24px 0 0;padding:0;list-style:none;color:var(--leise);font-size:15px}.fakten b{color:var(--text);font-size:20px;margin-right:6px;font-variant-numeric:tabular-nums}
+section{padding:clamp(40px,5vw,84px) 0;border-top:1px solid var(--linie)}h2{font-size:clamp(32px,3.6vw,60px);font-weight:800;max-width:18em}section>p{color:var(--leise);max-width:44em;margin:16px 0 30px}
+.ansichten{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:start}.wahl{display:flex;flex-direction:column;gap:6px;min-width:230px}.wahl button{text-align:left;background:none;border:1px solid transparent;color:var(--leise);border-radius:12px;padding:12px 16px;font-weight:600}.wahl button[aria-pressed=true]{background:var(--flaeche);border-color:var(--neon2);color:var(--text)}
+.reihe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,26px)}.karte{background:var(--flaeche);border:1px solid var(--linie);border-radius:20px;overflow:hidden}.karte div{padding:20px 22px 24px}.karte h3{font-size:23px;margin-bottom:8px}.karte p{margin:0;color:var(--leise)}.karte img{border-bottom:1px solid var(--linie);aspect-ratio:16/9;object-fit:cover;object-position:top}
+.hol{display:grid;grid-template-columns:minmax(240px,420px) 1fr;gap:clamp(20px,4vw,70px);align-items:center}.pruef{overflow-wrap:anywhere;font:13px/1.6 ui-monospace,Consolas,monospace;color:var(--leise);margin-top:18px}details{margin-top:18px;color:var(--leise)}summary{cursor:pointer;color:var(--text);font-weight:600}
+footer{border-top:1px solid var(--linie);padding:26px 0 46px;color:var(--leise);display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}footer a{color:inherit}
+:focus-visible{outline:3px solid var(--neon);outline-offset:3px;border-radius:8px}[lang=en] .de,[lang=de] .en{display:none!important}
+@media(max-width:1000px){.held,.hol{grid-template-columns:1fr}.reihe{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}.ansichten{grid-template-columns:1fr}.wahl{flex-direction:row;flex-wrap:wrap;order:-1}.hol img{max-width:320px}}
+@media(max-width:560px){header nav a{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="name" href="../"><img src="bilder/icon.webp" alt="" width="42" height="42">Flondy Hub</a><nav><a href="#ansichten"><span class="de">Ansichten</span><span class="en">Views</span></a><a href="#laden">Download</a><a href="../">Flondy Store</a><button class="sprache" id="sprache" type="button">English</button></nav></header>
+<main>
+<div class="held">
+  <div>
+    <h1><span class="de">Alles von Flondy.<br><b>Auf deinem PC.</b></span><span class="en">All of Flondy.<br><b>On your PC.</b></span></h1>
+    <p class="de">Der Flondy Hub zeigt dir alle Apps und Spiele von Flondy Dev. in zehn Ansichten. Dazu Bilder, Videos und fertige Texte zum Teilen. Installierte Apps startest du direkt daraus.</p>
+    <p class="en">Flondy Hub shows every app and game by Flondy Dev. in ten views, with images, videos and ready-made texts to share. Start your installed apps right from it.</p>
+    <div class="laden" data-laden></div>
+    <ul class="fakten"><li><b>10</b><span class="de">Ansichten</span><span class="en">views</span></li><li><b id="zApps">38</b><span class="de">Apps und Spiele</span><span class="en">apps and games</span></li><li><b id="zMedien">820</b><span class="de">Bilder und Videos</span><span class="en">images and videos</span></li><li><span class="de">Kostenlos, ohne Konto, ohne Werbebanner</span><span class="en">Free, no account, no ad banners</span></li></ul>
+  </div>
+  <div class="fenster"><img data-b="03_apps_bogen" alt="Flondy Hub, Ansicht Bogen" width="1920" height="1080" fetchpriority="high"></div>
+</div>
+<section id="ansichten">
+  <h2 class="de">Such dir aus, wie es aussehen soll</h2><h2 class="en">Pick the look you like</h2>
+  <p class="de">Raster, Bogen, Cover Flow, Karussell, Regal, Kanäle, Posterwand, Symbole, Liste und Tabelle. Größe und Cover stellst du je Ansicht ein, der Hub merkt sich das.</p>
+  <p class="en">Grid, arc, cover flow, carousel, shelf, channels, poster wall, icons, list and table. Set size and covers per view, and the Hub remembers.</p>
+  <div class="ansichten"><div class="fenster"><img id="gross" data-b="08_spiele_karussell" alt="" width="1920" height="1080" loading="lazy"></div>
+  <div class="wahl" id="wahl"></div></div>
+</section>
+<section>
+  <h2 class="de">Mehr als eine Liste</h2><h2 class="en">More than a list</h2><p></p>
+  <div class="reihe">
+    <article class="karte"><img data-b="02_store" alt="" loading="lazy" width="1920" height="1080"><div><h3>Flondy Store</h3><p class="de">Fest eingebaut, mit dem richtigen Knopf für Microsoft Store, Google Play oder App Store. Webseiten öffnen sich als Link im Browser.</p><p class="en">Built in, with the right button for the Microsoft Store, Google Play or the App Store. Websites open as a link in your browser.</p></div></article>
+    <article class="karte"><img data-b="06_videos" alt="" loading="lazy" width="1920" height="1080"><div><h3 class="de">Bilder, Werbegrafiken, Videos</h3><h3 class="en">Images, graphics, videos</h3><p class="de">Drei eigene Abteilungen mit Filtern für Format, Sprache und App. Speichern, kopieren, teilen.</p><p class="en">Three departments with filters for format, language and app. Save, copy, share.</p></div></article>
+    <article class="karte"><img data-b="07_promo" alt="" loading="lazy" width="1920" height="1080"><div><h3>Promo</h3><p class="de">Zu jeder App Plakate, fertige Post-Texte, eine Vorschau und ein Steckbrief.</p><p class="en">Posters, ready-made post texts, a preview and a fact sheet for every app.</p></div></article>
+    <article class="karte"><img data-b="05_detail" alt="" loading="lazy" width="1920" height="1080"><div><h3 class="de">Jede App in ihren Farben</h3><h3 class="en">Every app in its colours</h3><p class="de">Die Detailseite zeigt Funktionen, Bilder und Videos und schickt den Store-Link per QR-Code aufs Handy.</p><p class="en">The detail page shows features, images and videos and sends the store link to your phone by QR code.</p></div></article>
+    <article class="karte"><img data-b="09_regal" alt="" loading="lazy" width="1920" height="1080"><div><h3 class="de">Das Regal</h3><h3 class="en">The shelf</h3><p class="de">Alle Apps und Spiele als Software-Boxen, die sich zur Maus drehen.</p><p class="en">Every app and game as a software box that turns towards your mouse.</p></div></article>
+    <article class="karte"><img data-b="01_start" alt="" loading="lazy" width="1920" height="1080"><div><h3 class="de">Foto und Aufnahme</h3><h3 class="en">Screenshots and recordings</h3><p class="de">F2 macht ein Bildschirmfoto, F3 nimmt ein Video auf. Beides bleibt in deinen Ordnern auf dem PC.</p><p class="en">F2 takes a screenshot, F3 records a video. Both stay in your folders on your PC.</p></div></article>
+  </div>
+</section>
+<section id="laden"><div class="hol"><img data-b="box" alt="Flondy Hub" width="1080" height="1080" loading="lazy"><div>
+  <h2 class="de">Flondy Hub 2.0.0 holen</h2><h2 class="en">Get Flondy Hub 2.0.0</h2><p class="de" style="color:var(--leise)">Für Windows 10 und 11, 64 Bit.</p><p class="en" style="color:var(--leise)">For Windows 10 and 11, 64-bit.</p>
+  <div class="laden" data-laden></div>
+  <details id="mehr" hidden><summary><span class="de">Setup oder Portable? Und die Windows-Nachfrage</span><span class="en">Setup or portable? And the Windows prompt</span></summary><p class="de">Setup richtet den Hub mit Startmenü-Eintrag ein. Portable startet direkt, ohne Installation. Die Dateien sind nicht mit einem Zertifikat signiert, deshalb kann Windows beim ersten Start nachfragen. Mit der Prüfsumme (SHA-256) kannst du die Datei vergleichen.</p><p class="en">Setup installs the Hub with a Start menu entry. Portable runs directly without installation. The files are not code-signed, so Windows may ask before the first start. You can compare the file with its checksum (SHA-256).</p><div class="pruef" id="pruef"></div></details>
+</div></div></section>
+</main>
+<footer><span>© 2026 Flondy Dev.</span><a href="https://flondy.github.io/Flondy.Dev/datenschutz-hub.html"><span class="de">Datenschutz</span><span class="en">Privacy</span></a><a href="../impressum.html"><span class="de">Impressum</span><span class="en">Imprint</span></a><a href="mailto:flondy.dev@gmail.com">flondy.dev@gmail.com</a></footer>
+</div>
+<script>
+const $$=(s)=>[...document.querySelectorAll(s)];let lang=(new URLSearchParams(location.search).get('lang')||localStorage.getItem('flondy-lang')||(navigator.language||'de')).slice(0,2)==='de'?'de':'en';
+const ANS=[['03_apps_bogen','Bogen','Arc'],['08_spiele_karussell','Karussell','Carousel'],['04_kanaele','Kanäle','Channels'],['09_regal','Regal','Shelf']];
+let gross='08_spiele_karussell',stand={};
+function laden(){const de=lang==='de';let h='';if(stand.store)h+=`<a class="knopf" href="${stand.store}" target="_blank" rel="noopener"><small>${de?'Laden im':'Get it from'}</small>Microsoft Store</a>`;
+ (stand.dateien||[]).forEach((d,i)=>{h+=`<a class="knopf ${h?'zwei':''}" href="${d.url}"><small>${Math.round(d.size/1048576)} MB · Version 2.0.0</small>${/Portable/.test(d.name)?'Portable':(de?'Setup laden':'Download setup')}</a>`});
+ if(!h)h=`<div class="warten">${de?'<b>Der Download kommt in Kürze.</b> Sobald er da ist, stehen hier die Knöpfe.':'<b>The download is coming shortly.</b> The buttons will appear here.'}</div>`;$$('[data-laden]').forEach((x)=>x.innerHTML=h);
+ const m=document.getElementById('mehr');m.hidden=!(stand.dateien||[]).length;document.getElementById('pruef').innerHTML=(stand.dateien||[]).filter((d)=>d.digest).map((d)=>`${d.name}<br>${d.digest.replace('sha256:','')}`).join('<br>');}
+function zeigen(){document.documentElement.lang=lang;document.getElementById('sprache').textContent=lang==='de'?'English':'Deutsch';document.getElementById('gross').dataset.b=gross;$$('img[data-b]').forEach((i)=>{const u=`bilder/${i.dataset.b}_${lang}.webp`;if(i.getAttribute('src')!==u)i.src=u});
+ document.getElementById('wahl').innerHTML=ANS.map(([b,d,e])=>`<button type="button" aria-pressed="${b===gross}" data-g="${b}">${lang==='de'?d:e}</button>`).join('');laden();}
+document.getElementById('wahl').onclick=(e)=>{const g=e.target.dataset.g;if(g){gross=g;zeigen()}};document.getElementById('sprache').onclick=()=>{lang=lang==='de'?'en':'de';try{localStorage.setItem('flondy-lang',lang)}catch{}zeigen()};zeigen();
+fetch('../updates/flondy-hub.json').then((r)=>r.json()).then((j)=>{stand.store=j.store;laden()}).catch(()=>{});
+fetch('https://api.github.com/repos/Flondy/app-store/releases/tags/flondy-hub-2.0.0').then((r)=>r.ok?r.json():null).then((j)=>{if(!j)return;stand.dateien=(j.assets||[]).filter((a)=>/\.exe$/.test(a.name)).sort((a)=>/Setup/.test(a.name)?-1:1).map((a)=>({name:a.name,url:a.browser_download_url,size:a.size,digest:a.digest}));laden()}).catch(()=>{});
+</script>
+</body>
+</html>

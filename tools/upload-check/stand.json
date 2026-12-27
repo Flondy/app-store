@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026, 23:15",
+ "stand": "28.12.2026, 00:20",
  "quelle": "Partner Center und Google Play direkt geprüft, Pakete auf dem PC gezählt",
  "zuerst": [
   {
@@ -158,15 +158,16 @@
    "ms": {
     "id": "9NW0CJGS0V7D",
     "st": "abgelehnt",
-    "pc": "1.7.0",
-    "tun": "Microsoft lehnt die Berechtigung „unvirtualizedResources“ ab (21.12.). Entweder ohne sie bauen oder die Fragen aus dem Bericht einzeln beantworten. 1.7.0 mit den Design-Sets liegt als Setup und Portable bereit, ein Store-Paket folgt nach dieser Entscheidung.",
-    "pfad": "Google Play Console\\Desk Forge\\Release Builds\\V1.7.0\\Desk Forge 1.7.0 Setup.exe"
+    "pc": "1.8.0",
+    "tun": "Microsoft lehnt die Berechtigung „unvirtualizedResources“ ab (21.12.). Entweder ohne sie bauen oder die Fragen aus dem Bericht einzeln beantworten. 1.8.0 mit dem Komplett-Look liegt als Setup und Portable bereit, ein Store-Paket folgt nach dieser Entscheidung.",
+    "pfad": "Google Play Console\\Desk Forge\\Release Builds\\V1.8.0\\Desk Forge 1.8.0 Setup.exe"
    },
    "gp": {
     "p": "dev.flondy.deskforge",
     "st": "intern",
-    "pc": "1.4.1",
-    "tun": "nach dem Test in Produktion"
+    "pc": "1.5.0",
+    "tun": "„Release-AAB 1.5.0 bauen.bat“ starten, AAB in den internen Test laden, danach Produktion",
+    "pfad": "Google Play Console\\Desk Forge\\App Android\\Release-AAB 1.5.0 bauen.bat"
    }
   },
   {

@@ -1,5 +1,5 @@
 /* Flondy – gemeinsame App-Daten für Flondy Store und Flondy.Dev
-   Stand: 12.12.2026 · Quelle: Google-Play-Appseiten und Entwicklerprofil, Microsoft Store, App-Store-Einträge.
+   Stand: 27.12.2026 · Quelle: Google-Play-Appseiten und Entwicklerprofil, Microsoft Store, App-Store-Einträge.
    Nur bestätigte Store-Links eintragen. Neue App = neuer Eintrag in dieser Liste. */
 window.FLONDY = {
   dev: {
@@ -36,7 +36,7 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.checkyourlove',
       ios: 'https://apps.apple.com/de/app/check-your-love-liebestest/id6824271482',
       landing: 'https://marcel-2025.github.io/Check-your-Love/',
-      updated: '2026-10-05'
+      updated: '2026-11-27'
     },
     {
       id: 'app-vault', name: 'App Vault', full: 'App Vault',
@@ -47,7 +47,7 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.AV',
       ios: 'https://apps.apple.com/de/app/app-vault-apps-nutzung/id6823302674',
       landing: 'https://marcel-2025.github.io/App-Vault-Landingpage/',
-      updated: '2026-10-18',
+      updated: '2026-11-27',
       ms: 'https://apps.microsoft.com/detail/9n8dngsw357l?hl=de-DE&gl=DE'
     },
     {
@@ -59,7 +59,7 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.drop',
       ios: 'https://apps.apple.com/de/app/drop-it-stack-game/id6823741374',
       landing: 'https://flondy.github.io/drop-it-landing-page/',
-      updated: '2026-10-14'
+      updated: '2026-11-18'
     },
     {
       id: 'basketball-pro', name: 'Basketball Pro', full: 'Basketball Pro',
@@ -69,45 +69,49 @@ window.FLONDY = {
       features: ['One-Tap-Steuerung mit Wurfanzeige', 'Dynamische Wurflinie', 'Mehrere Ball-Designs', 'Sound und Treffer-Feedback', 'Gemacht für kurze Runden'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.Basketball',
       landing: 'https://flondy.github.io/Basketball-Pro/',
-      updated: '2026-10-15'
+      updated: '2026-11-18'
     },
     {
       id: 'ai-trade-lab', name: 'AI Trade Lab', full: 'AI Trade Lab: Paper Trading',
       type: 'app', category: 'Finanzen', status: 'live', color: '#28a8a0',
-      icon: 'https://play-lh.googleusercontent.com/24Cvk9jHxxZ7hftFngB17ELJUqcTSP8sjrEOdn-IzF7zqR8fsQiKXPJg-UmzkpZPt4_j54Zgg41OA3myGm9fMA=s0-br30',
+      icon: 'https://flondy.github.io/app-store/icons/ai-trade-lab.webp',
       tagline: 'Trading-Bot-Simulator mit Spielgeld: Stop-Loss, Break-even und Backtests lernen.',
       about: 'Eine Lern- und Simulations-App für Trading-Strategien. Alle Trades laufen mit Spielgeld auf Übungsmärkten; es werden keine echten Transaktionen ausgeführt.',
       features: ['Trading-Bot-Simulation mit Spielgeld', 'Strategien auf historischen Übungsdaten testen', 'Risikomanagement mit Stop-Loss und Verlustlimits', 'Keine Verbindung zu Brokern oder Börsen'],
       note: 'Keine Anlageberatung. Ausschließlich Simulation mit Spielgeld.',
-      play: 'https://play.google.com/store/apps/details?id=dev.flondy.aitradelab'
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.aitradelab',
+      updated: '2026-11-27'
     },
     {
       id: 'diskatlas', name: 'DiskAtlas', full: 'DiskAtlas – Datenrettung',
       type: 'app', category: 'Tools', status: 'live', color: '#168caa',
-      icon: 'https://play-lh.googleusercontent.com/SlgHXdRoeY-0qfN81xiji7PHsldqOTiGAis7jRysbiWnGGrFrdLdnNwZ6GDABE-e-_mn8F8b07e1n2xIdjuHyA=s0-br30',
+      icon: 'https://flondy.github.io/app-store/icons/diskatlas.webp',
       tagline: 'Datenrettung für Android – ohne Root und ohne die Quelle zu verändern.',
       about: 'DiskAtlas findet Medien, die Android noch aufbewahrt. Die Quelle wird nur gelesen und nie verändert.',
       features: ['Fotos, Videos und Audios freigegebener Ordner durchsuchen', 'Android-Papierkorb, Vorschaubild-Caches und versteckte Medien prüfen', 'Speicherabbilder nach Dateiinhalten durchsuchen', 'Kopien zurücklesen und per SHA-256 prüfen'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.diskatlas',
+      updated: '2026-12-18',
       ms: 'https://apps.microsoft.com/detail/9p677pxf0bl2?hl=de-DE&gl=DE'
     },
     {
       id: 'flondy-coloring-book', name: 'Flondy Coloring Book', full: 'Flondy Coloring Book',
       type: 'app', category: 'Kreativität', status: 'live', color: '#d975c6',
-      icon: 'https://play-lh.googleusercontent.com/tG6VpB3We7xWGb5xvutRmLszvGA4Jo2CSyGMGQS-pNaDIz4N-wV3GZuv99ezIiPHjnr44DrgwNhImUcx9vgu=s0-br30',
+      icon: 'https://flondy.github.io/app-store/icons/flondy-coloring-book.webp',
       tagline: 'Ausmalbilder nach Zahlen, Mandalas und eigene Fotos mit einem Tipp ausmalen.',
       about: 'Ein Ausmalbuch für Smartphone und Tablet mit Bildern nach Zahlen, Mandalas und Vorlagen aus eigenen Fotos.',
       features: ['Bilder und Mandalas nach Zahlen ausmalen', 'Eigene Fotos in Ausmalvorlagen umwandeln', 'Mit Tippen, Pinsel und Farbwahl ausmalen', 'Rückgängig und Wiederholen'],
-      play: 'https://play.google.com/store/apps/details?id=dev.flondy.malbuch'
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.malbuch',
+      updated: '2026-11-27'
     },
     {
       id: 'christmas-magic', name: 'Christmas Magic', full: 'Christmas Magic: Snow Village',
       type: 'game', category: 'Casual', status: 'live', color: '#4d9bce',
-      icon: 'https://play-lh.googleusercontent.com/hlajdtcdEtJtJwRT3VHJ4N2KkE1yH3POFIN62JAJj50mOUiAqtF9NRYERwO1m1GtBos714_fwdscaxZRUZ-aU1g=s0-br30',
+      icon: 'https://flondy.github.io/app-store/icons/christmas-magic.webp',
       tagline: 'Adventskalender-Dorf mit 24 Türen, 12 Minispielen, Santa und Schnee.',
       about: 'Ein winterliches Adventskalender-Spiel: Hinter 24 Türen warten 12 Minispiele, Sammelobjekte und tägliche Überraschungen.',
       features: ['24 Türen und 12 Minispiele', 'Sterne, Sticker und Erfolge sammeln', 'Für Smartphone und Tablet', 'Offline spielbar, ohne Werbung und Konto'],
-      play: 'https://play.google.com/store/apps/details?id=dev.flondy.weihnachtszauber'
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.weihnachtszauber',
+      updated: '2026-11-27'
     },
     {
       id: 'metro-dash', name: 'Metro Dash', full: 'Metro Dash – Endless Runner',
@@ -118,18 +122,18 @@ window.FLONDY = {
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.MetroDash',
       landing: 'https://marcel-2025.github.io/Metro-Dash/',
       privacy: 'https://marcel-2025.github.io/Metro-Dash/datenschutz.html',
-      updated: '2026-09-27'
+      updated: '2026-11-18'
     },
     {
       id: 'wembi', name: 'Wembi', full: 'Wembi der kleine Vogel',
       type: 'game', category: 'Casual', status: 'live', color: '#22d3ee',
-      icon: 'https://marcel-2025.github.io/flondy-icons/wembi.webp',
+      icon: 'https://flondy.github.io/app-store/icons/wembi.webp',
       tagline: 'Hilf Wembi zu überleben und überbiete deine Freunde.',
       about: 'Ein schnelles One-Tap-Spiel für zwischendurch. Leicht zu lernen, schwer zu meistern, und es wird mit jeder Sekunde schwieriger.',
       features: ['Schnelles Gameplay für kurze Runden', 'Schwierigkeit steigt mit der Zeit', 'Highscores gegen Freunde', 'Leicht zu lernen, schwer zu meistern'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.wembi',
       landing: 'https://flondy.github.io/wembi-landing-page/',
-      updated: '2025-12-12'
+      updated: '2026-11-13'
     },
     {
       id: 'my-lamp', name: 'My Lamp', full: 'LED Taschenlampe Pro',
@@ -139,25 +143,25 @@ window.FLONDY = {
       features: ['Helles LED-Licht mit einem Tipp', 'Vollbild-Licht', 'Minimalistische Oberfläche', 'Keine Zugriffe auf Fotos oder Kontakte', 'Einmalkauf entfernt Werbung'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.mylamp',
       landing: 'https://flondy.github.io/my-lamp-landing-page/',
-      updated: '2026-10-09'
+      updated: '2026-11-27'
     },
     {
       id: 'my-notes', name: 'Notizen & Listen', full: 'Notizen & Listen (My Notes)',
       type: 'app', category: 'Tools', status: 'live', color: '#a8744a',
-      icon: 'https://marcel-2025.github.io/My-Notes-privacy/store-icon.webp',
+      icon: 'https://flondy.github.io/app-store/icons/my-notes.webp',
       tagline: 'Notizen und Listen festhalten, ordnen, wiederfinden.',
       about: 'Offline, ohne Konto und ohne Cloud. Sortiere Notizen per Drag & Drop, suche schnell und sieh auf einen Blick, wann du zuletzt etwas geändert hast.',
       features: ['Offline, ohne Konto', 'Drag & Drop zum Sortieren', 'Suche und Sortierung', 'Zeitstempel', 'Hell und dunkel'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.mynotes',
       landing: 'https://marcel-2025.github.io/My-Notes-Premium/',
       privacy: 'https://marcel-2025.github.io/My-Notes-Premium/datenschutz.html',
-      updated: '2026-01-17',
+      updated: '2026-11-27',
       ms: 'https://apps.microsoft.com/detail/9phgvpzmm3hd?hl=de-DE&gl=DE'
     },
     {
       id: 'medtracker-pro', name: 'MedTracker Pro', full: 'MedTracker Pro',
       type: 'app', category: 'Gesundheit', status: 'live', color: '#22b8a5', featured: true,
-      icon: 'https://marcel-2025.github.io/MedTracker-Pro/img/store-icon.webp',
+      icon: 'https://flondy.github.io/app-store/icons/medtracker-pro.webp',
       tagline: 'Medikamenteneinnahme im Blick, Tag für Tag.',
       about: 'Hake deine Einnahmen täglich ab und sieh im Kalender, was genommen wurde und was nicht. Vergangene Zeiträume kannst du nachtragen.',
       features: ['Kalender: genommen, verpasst, offen', 'Medikamentenliste mit Vorschlägen', 'Tägliches Abhaken', 'Zeiträume nachtragen'],
@@ -167,7 +171,7 @@ window.FLONDY = {
       ios: 'https://apps.apple.com/de/app/medtracker-pro-medikamente/id6824628419',
       landing: 'https://marcel-2025.github.io/MedTracker-Pro/',
       privacy: 'https://flondy.github.io/MedTracker-privacy/',
-      updated: '2026-03-16'
+      updated: '2026-11-27'
     },
     {
       id: 'ema-mind', name: 'EMA Mind', full: 'EMA Mind',
@@ -180,7 +184,7 @@ window.FLONDY = {
       ios: 'https://apps.apple.com/de/app/ema-mind-stimmung-gedanken/id6824652243',
       landing: 'https://marcel-2025.github.io/EMA-Mind/',
       privacy: 'https://marcel-2025.github.io/EMA-Mind/datenschutz.html',
-      updated: '2026-09-27',
+      updated: '2026-11-27',
       ms: 'https://apps.microsoft.com/detail/9pp8xzmqgzqn?hl=de-DE&gl=DE'
     },
     {
@@ -191,7 +195,7 @@ window.FLONDY = {
       features: ['Bilder und Videos aus Text erzeugen', 'Fotos mit KI bearbeiten und neu gestalten', 'Creative Studio: Outfits, Filter, Hintergründe, Licht und Posen', 'Kostenlose lokale Filter mit Vorher-nachher-Ansicht', 'Kostenlose Bilder jeden Tag, Standard und HQ bis 2K'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.lumina',
       landing: 'https://marcel-2025.github.io/Lumina-Studio-AI/',
-      updated: '2026-10-26',
+      updated: '2026-11-17',
       privacy: 'https://marcel-2025.github.io/Lumina-Studio-AI/app-datenschutz.html',
       ms: 'https://apps.microsoft.com/detail/9p23stsg6p72?hl=de-DE&gl=DE'
     },
@@ -202,6 +206,7 @@ window.FLONDY = {
       about: 'Lingo Pro gibt es für Android bei Google Play und für Windows im Microsoft Store. Eine Sprachübung zum Ausprobieren gibt es weiterhin im Browser.',
       features: ['Kurze Lektionen und Quiz', 'Lernpfad mit Ergebnissen', 'Auch für Windows im Microsoft Store', 'Zusätzlich: Übung im Browser'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.lingo.pro',
+      updated: '2026-11-27',
       ms: 'https://apps.microsoft.com/detail/9nw23nj6s3w8?hl=de-DE&gl=DE',
       web: 'https://lingo-basic.vercel.app/',
       landing: 'https://marcel-2025.github.io/Lingo-Pro/',
@@ -210,7 +215,7 @@ window.FLONDY = {
     {
       id: 'fachkunde', name: 'Fachkunde Pro', full: 'Fachkunde Pro – Metall & Elektro',
       type: 'app', category: 'Bildung', status: 'live', color: '#1f6feb',
-      icon: 'https://store-images.s-microsoft.com/image/apps.63499.13946123151708215.0b0b42bb-0c54-497d-bcb8-7cd82647c854.d3693756-a635-4a6b-936f-8d6675e5fb34?w=300',
+      icon: 'https://flondy.github.io/app-store/icons/fachkunde.webp',
       tagline: 'Metall- und Elektro-Ausbildung in kleinen Lektionen, die Spaß machen.',
       about: 'Fachkunde Pro bringt die Berufsausbildung Metall und Elektrotechnik auf den PC – mit Lernpfad in 5 Stufen. Jetzt im Microsoft Store.',
       features: ['Lernpfad mit 5 Stufen', 'Kleine Lektionen und Quiz', 'Metall und Elektrotechnik', 'Für Windows im Microsoft Store'],
@@ -219,7 +224,7 @@ window.FLONDY = {
     {
       id: 'trainora', name: 'Trainora', full: 'Trainora – Training & Workouts',
       type: 'app', category: 'Gesundheit & Fitness', status: 'live', color: '#ff6a3d',
-      icon: 'https://store-images.s-microsoft.com/image/apps.44116.14084588222815372.8fc8b401-63a0-47c5-b8ae-55295fb20143.dd208f6e-c10e-485f-8e4c-4a44ccaee069?w=300',
+      icon: 'https://flondy.github.io/app-store/icons/trainora.webp',
       tagline: 'Dein Training auf dem großen Bildschirm.',
       about: 'Trainora bringt dein Training auf den PC: Trainingsplan wählen, mit einem Klick starten und Sätze, Wiederholungen und Gewichte eintragen. Jetzt im Microsoft Store.',
       features: ['11 kostenlose Trainingspläne', 'Training mit einem Klick starten', 'Sätze, Wiederholungen und Gewichte eintragen', 'Für Windows im Microsoft Store'],
@@ -236,11 +241,12 @@ window.FLONDY = {
     {
       id: 'live-wallpapers', name: 'Live Wallpapers', full: 'Live Wallpapers – ArtIsFantasy',
       type: 'app', category: 'Personalisierung', status: 'live', color: '#7b5bd6',
-      icon: 'https://marcel-2025.github.io/Live-Wallpapers/assets/store-icon.webp',
+      icon: 'https://flondy.github.io/app-store/icons/live-wallpapers.webp',
       tagline: 'Ein bisschen Magie. Für deinen Bildschirm.',
       about: 'Fantasy-Kunst und animierte Live-Wallpaper von ArtIsFantasy: Schlösser, Wälder und Lichtwelten in Kollektionen, die sich mit den Jahreszeiten verändern.',
       features: ['Fantasy-Motive in thematischen Kollektionen', 'Animierte Live-Wallpaper für Android und Windows (Live Wallpaper Studio)', 'Saisonale Designs von Halloween bis Weihnachten', 'Favoriten und Bibliothek', 'Premium-Kollektionen per Credits'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.wallpapers',
+      updated: '2026-12-05',
       ms: 'https://apps.microsoft.com/detail/9nl454v88vhw?hl=de-DE&gl=DE',
       landing: 'https://marcel-2025.github.io/Live-Wallpapers/',
       privacy: 'https://marcel-2025.github.io/Live-Wallpapers/datenschutz.html'
@@ -248,7 +254,7 @@ window.FLONDY = {
     {
       id: 'winter-arcade', name: 'Winter-Arcade', full: 'Winter-Arcade – Fünf Winterspiele',
       type: 'game', category: 'Arcade', status: 'dev', color: '#3f8fe0',
-      icon: 'https://marcel-2025.github.io/Winter-Arcade-Landingpage/assets/store-icon.webp',
+      icon: 'https://flondy.github.io/app-store/icons/winter-arcade.webp',
       tagline: 'Fünf Winterspiele. Ein Abenteuer.',
       about: 'Fünf Mini-Games in einer frostigen Arcade: Rolling Snowball, Pinguin-Rutschpartie, Frostbound Survivors, Pinguin-Schubsen und Echo Run. Das Spiel entsteht mit Unity 6 für Android und iPhone.',
       features: ['Fünf eigenständige Mini-Games', 'Action, Rätsel, Survival und Party', 'Kurze Runden mit Touch-Steuerung', 'Sternebewertung pro Runde', 'Für Android und iPhone geplant'],
@@ -258,7 +264,7 @@ window.FLONDY = {
     {
       id: 'spukwerkstatt', name: 'Spukwerkstatt', full: 'Spukwerkstatt – Fünf Halloween-Spiele',
       type: 'game', category: 'Arcade', status: 'dev', color: '#7a3fd0',
-      icon: 'https://marcel-2025.github.io/Spukwerkstatt-Landingpage/assets/images/store-icon.webp',
+      icon: 'https://flondy.github.io/app-store/icons/spukwerkstatt.webp',
       tagline: 'Fünf Spiele. Eine magische Werkstatt.',
       about: 'Zaubern, zerstören, Geister fangen, Rätsel knacken und 90 Sekunden Chaos überleben: Witchstorm Lite, Smash O\'Lantern, Ghost Wrangler, Crypt Shuffle und Reaper\'s Deadline in einer Halloween-Welt. Entsteht mit Unity für Android und iPhone.',
       features: ['Fünf Halloween-Spielmodi', 'Elemente-Zauber und Fusionen', 'Kürbis-Physik und Gruft-Rätsel', '90-Sekunden-Challenges mit Zufallsregeln', 'Für Android und iPhone geplant'],
@@ -272,140 +278,144 @@ window.FLONDY = {
       about: 'Screenshot Sorting Pro sortiert deine Screenshots automatisch in Ordner, auf dem Handy und auf dem Tablet.',
       features: ['Automatisch sortieren', 'Handy und Tablet'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.screenshotsortingpro',
+      updated: '2026-11-27',
       landing: 'https://marcel-2025.github.io/Screenshot-Sorting-Pro-landing-page/'
     },
     {
       id: 'russisch', name: 'Russisch täglich', full: 'Russisch täglich – Russisch lernen',
       type: 'app', category: 'Lernen', status: 'live', color: '#0d1f86',
-      icon: 'https://marcel-2025.github.io/Wortreise-Sprachatlas/assets/premium-icon.png',
+      icon: 'https://flondy.github.io/app-store/icons/russisch.webp',
       tagline: 'Ein Gespräch am Tag. Russisch im Alltag verstehen.',
       about: '40 Lektionen von Café bis Arzt: Dialoge hören, Wörter mit Bildkarten lernen und nach Plan wiederholen. Ohne Konto, auch offline. Die Lektionen 1 bis 5 sind kostenlos. Die App ist auf Deutsch.',
       features: ['40 Lektionen aus dem Alltag', 'Hören, Verstehen, Mitlesen', 'Wörter mit Bildkarten', 'Wiederholen nach Plan', 'Ohne Konto, auch offline'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.russisch',
       landing: 'https://marcel-2025.github.io/Wortreise-Sprachatlas/',
       privacy: 'https://marcel-2025.github.io/Wortreise-Sprachatlas/datenschutz.html',
-      updated: '2026-11-12',
+      updated: '2026-12-18',
       ms: 'https://apps.microsoft.com/detail/9nlbswxwl9wv?hl=de-DE&gl=DE'
     },
     {
       id: 'pumpkin-hollow', name: 'Pumpkin Hollow', full: 'Pumpkin Hollow – Herbstabenteuer',
       type: 'game', category: 'Abenteuer', status: 'live', color: '#f07a1e',
-      icon: 'https://marcel-2025.github.io/Pumpkin-Hollow-Landingpage/assets/icon.webp',
+      icon: 'https://flondy.github.io/app-store/icons/pumpkin-hollow.webp',
       tagline: 'Wo die Blätter fallen, beginnt die Magie.',
       about: 'Ein gemütliches Herbstabenteuer mit Hexenkessel, Kürbisfahrt und Nachtwache. Mit jedem Abenteuer wächst dein eigener Kürbishof.',
       features: ['Mehrere Herbst-Abenteuer in einer Welt', 'Hexenkessel, Kürbisfahrt, Nachtwache', 'Eigener Hof, der mitwächst'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.pumpkinhollow',
       landing: 'https://marcel-2025.github.io/Pumpkin-Hollow-Landingpage/',
       privacy: 'https://marcel-2025.github.io/Pumpkin-Hollow-Landingpage/privacy.html',
-      updated: '2026-11-11'
+      updated: '2026-12-27'
     },
     {
       id: 'alltags-kompass', name: 'Alltags Kompass', full: 'Alltags Kompass – Alltagsplaner',
       type: 'app', category: 'Effizienz', status: 'live', color: '#3b5fd0',
-      icon: 'https://marcel-2025.github.io/flondy-icons/alltags-kompass.webp',
+      icon: 'https://flondy.github.io/app-store/icons/alltags-kompass.webp',
       tagline: 'Mehr Überblick. Mehr du.',
       about: 'Budget, Abos, Einkauf, Kochen und die Woche planen – an einem Ort, in deinem Tempo. Offline, ohne Konto und ohne Werbung.',
       features: ['Heute auf einen Blick', 'Monatsbudget, Fixkosten und Abos', 'Einkaufsliste aus dem Essensplan', 'Einfacher Modus mit drei großen Aktionen', 'Offline, ohne Konto'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.alltagskompass',
       landing: 'https://marcel-2025.github.io/Alltags-Kompass-Landingpage/',
       privacy: 'https://marcel-2025.github.io/Alltags-Kompass-Landingpage/datenschutz.html',
-      updated: '2026-11-13',
+      updated: '2026-12-18',
       ms: 'https://apps.microsoft.com/detail/9p48h4s1t8b1?hl=de-DE&gl=DE'
     },
     {
       id: 'sound-wave', name: 'Sound Wave', full: 'Sound Wave – Music Player',
       type: 'app', category: 'Musik', status: 'live', color: '#3b6bff',
-      icon: 'https://marcel-2025.github.io/flondy-icons/sound-wave.webp',
+      icon: 'https://flondy.github.io/app-store/icons/sound-wave.webp',
       tagline: 'Dein Offline-Musikplayer.',
       about: 'Der Musikplayer für deine eigene Musiksammlung: eigene Songs, Playlists und Mixe für jede Stimmung – komplett offline, ohne Konto.',
       features: ['Eigene Musik vom Gerät importieren', 'Playlists, Favoriten und Mixe', 'Warteschlange und Sleep-Timer', 'Wiedergabe im Hintergrund', 'Neon-Design in Dunkel und Hell'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.SW',
       landing: 'https://marcel-2025.github.io/Sound-Wave-Landingpage/',
       privacy: 'https://marcel-2025.github.io/Sound-Wave-Landingpage/datenschutz.html',
-      updated: '2026-11-17'
+      updated: '2026-12-05'
     },
     {
       id: 'gx-launcher', name: 'GX Launcher', full: 'GX Launcher – Spielebibliothek',
       type: 'app', category: 'Tools', status: 'live', color: '#d8344f',
-      icon: 'https://marcel-2025.github.io/flondy-icons/gx-launcher.webp',
+      icon: 'https://flondy.github.io/app-store/icons/gx-launcher.webp',
       tagline: 'Deine Sammlung. Dein Universum.',
       about: 'Deine eigene Spielesammlung auf einem Bildschirm – mit Coverflow im Stil klassischer Konsolen-Menüs, Themes und Emulator-Start.',
       features: ['Coverflow, Karussell, Regal und Raster', 'Spiele werden automatisch erkannt', 'Cover offline gespeichert', '22 Designs und 11 App-Icons', 'Steuerung per Controller'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.gxlauncher',
       landing: 'https://marcel-2025.github.io/GX-Landingpage/',
       privacy: 'https://marcel-2025.github.io/GX-Landingpage/datenschutz.html',
-      updated: '2026-11-15',
+      updated: '2026-12-18',
       ms: 'https://apps.microsoft.com/detail/9mz1w8nwj3hd?hl=de-DE&gl=DE'
     },
     {
       id: 'dayora', name: 'Licht Rhythmus', full: 'Licht Rhythmus – Licht & Schlaf (Dayora)',
       type: 'app', category: 'Gesundheit', status: 'live', color: '#d39a4e',
-      icon: 'https://marcel-2025.github.io/flondy-icons/dayora.webp',
+      icon: 'https://flondy.github.io/app-store/icons/dayora.webp',
       tagline: 'Finde deinen Rhythmus. Nutze dein Tageslicht.',
       about: 'Sonnenzeiten, Tageslicht-Simulator und Schlafprotokoll – damit du deinen Rhythmus ohne Druck verstehst. Offline, ohne Konto. Ersetzt keine ärztliche Beratung.',
       features: ['Sonnenaufgang, Tageslänge, Dämmerung', 'Interaktiver Sonnenverlauf', 'Jahreskarte des Tageslichts', 'Schlafprotokoll ohne Bewertung', 'Rhythmus-Planer in kleinen Schritten'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.dayora',
       landing: 'https://marcel-2025.github.io/Dayora-Landingpage/',
       privacy: 'https://marcel-2025.github.io/Dayora-Landingpage/datenschutz.html',
-      updated: '2026-11-14',
+      updated: '2026-12-18',
       ms: 'https://apps.microsoft.com/detail/9nkjdkxjzt6w?hl=de-DE&gl=DE'
     },
     {
       id: 'geburtstage', name: 'Geburtstage', full: 'Geburtstage: Kalender & Timer',
       type: 'app', category: 'Tools', status: 'live', color: '#7b5bff',
-      icon: 'https://marcel-2025.github.io/flondy-icons/geburtstage.webp',
+      icon: 'https://flondy.github.io/app-store/icons/geburtstage.webp',
       tagline: 'Nie wieder einen Geburtstag vergessen.',
       about: 'Geburtstage, Jahrestage und eigene Anlässe mit Erinnerungen, Countdown und Glückwunsch-Vorlagen. Ohne Werbung, ohne Konto, komplett offline.',
       features: ['Import aus Kontakten und Kalender', 'Erinnerungen am Tag oder vorher', '40 Feiertage mit Live-Countdown', 'Glückwunsch-Vorlagen zum Teilen', 'Zwei Widgets, 10 Skins'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.geburtstage',
       landing: 'https://marcel-2025.github.io/Geburtstage/',
       privacy: 'https://marcel-2025.github.io/Geburtstage/datenschutz.html',
-      updated: '2026-11-18',
+      updated: '2026-12-18',
       ms: 'https://apps.microsoft.com/detail/9nvk1mkpn93h?hl=de-DE&gl=DE'
     },
     {
       id: 'cinewave', name: 'CineWave', full: 'CineWave – Filme & Videos',
       type: 'app', category: 'Unterhaltung', status: 'live', color: '#ff4f7a',
-      icon: 'https://marcel-2025.github.io/Cine-Wave-Landingpage/assets/icons/04_CineWave_Popcorn_512.png',
+      icon: 'https://flondy.github.io/app-store/icons/cinewave.webp',
       tagline: 'Dein eigenes Kino für lokale Videos.',
       about: 'CineWave macht aus deinen Videoordnern ein eigenes Kino: Filme, Serien und eigene Videos mit Plakaten, Player-Skins und Designwelten. Ohne Cloud und ohne Konto – alles bleibt auf deinem Gerät. Schwester-App von Sound Wave.',
       features: ['Lokale Bibliothek: Ordner hinzufügen, fertig', 'Filme, Serien und eigene Videos', 'Player mit Skins', 'Artwork Studio für Plakate', 'Mehrere Designwelten'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.cinewave',
       landing: 'https://marcel-2025.github.io/Cine-Wave-Landingpage/',
       privacy: 'https://marcel-2025.github.io/Cine-Wave-Landingpage/datenschutz.html',
-      updated: '2026-11-20',
+      updated: '2026-12-12',
       ms: 'https://apps.microsoft.com/detail/9nphzt4d98jr?hl=de-DE&gl=DE'
     },
     {
       id: 'hexora', name: 'Hexora', full: 'Hexora – Reverse Engineering lernen',
       type: 'app', category: 'Lernen', status: 'live', color: '#3ee08f',
-      icon: 'https://marcel-2025.github.io/Hexora/assets/icon.png',
+      icon: 'https://flondy.github.io/app-store/icons/hexora.webp',
       tagline: 'Reverse Engineering verstehen.',
-      about: 'Lies deinen ersten Hex-Dump, erkenne Dateiformate und entdecke, wie Android-Apps aufgebaut sind – Schritt für Schritt mit echten Werkzeugen. Die Android-Version ist in Vorbereitung.',
+      about: 'Lies deinen ersten Hex-Dump, erkenne Dateiformate und entdecke, wie Android-Apps aufgebaut sind – Schritt für Schritt mit echten Werkzeugen.',
       features: ['36 Lektionen', '16 Werkzeuge, darunter ein lokaler Hex-Viewer', '20 Rätsel im CTF-Stil', 'Grundkurs kostenlos'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.hexora',
+      updated: '2026-12-05',
       landing: 'https://marcel-2025.github.io/Hexora/',
       privacy: 'https://marcel-2025.github.io/Hexora/datenschutz.html'
     },
     {
       id: 'riff', name: 'Riff', full: 'Riff – Musik lernen',
       type: 'app', category: 'Lernen', status: 'live', color: '#ff7a2f',
-      icon: 'https://marcel-2025.github.io/Riff/media/icon.webp',
+      icon: 'https://flondy.github.io/app-store/icons/riff.webp',
       tagline: 'Du spielst. Riff hört zu.',
-      about: 'Spiele Songs auf Gitarre, Bass, Klavier oder Ukulele. Riff zeigt dir beim Spielen, ob du den richtigen Ton zur richtigen Zeit triffst. In Entwicklung für Windows und Android.',
+      about: 'Spiele Songs auf Gitarre, Bass, Klavier oder Ukulele. Riff zeigt dir beim Spielen, ob du den richtigen Ton zur richtigen Zeit triffst.',
       features: ['4 Instrumente', '29 Songs und Übungen', '22 Lektionen', '5 Arcade-Spiele', 'Stimmgerät und Metronom'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.riff',
+      updated: '2026-12-18',
       landing: 'https://marcel-2025.github.io/Riff/',
       privacy: 'https://marcel-2025.github.io/Riff/datenschutz.html'
     },
     {
       id: 'snap-chronik', name: 'Snap Chronik', full: 'Snap Chronik – Deine Fotos als Zeitreise',
       type: 'app', category: 'Foto', status: 'live', color: '#f5e400',
-      icon: 'https://marcel-2025.github.io/Snap-Chronik/assets/icon.png',
+      icon: 'https://flondy.github.io/app-store/icons/snap-chronik.webp',
       tagline: 'Deine Fotos als Zeitreise.',
       about: 'Blättere durch deine Fotos, Videos und Snapchat-Memories – Tag für Tag, direkt auf deinem Gerät. Für Android und Windows.',
       features: ['Fotokalender und Feed', '„Damals & heute“-Rückblicke', 'Tablet als Bilderrahmen', 'Duplikate finden und Daten korrigieren'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.snap',
+      updated: '2026-12-18',
       ms: 'https://apps.microsoft.com/detail/9p41qxnd4dgm?hl=de-DE&gl=DE',
       landing: 'https://marcel-2025.github.io/Snap-Chronik/',
       privacy: 'https://marcel-2025.github.io/Snap-Chronik/datenschutz.html'
@@ -413,14 +423,62 @@ window.FLONDY = {
     {
       id: 'velvet-hearts', name: 'Velvet Hearts', full: 'Velvet Hearts – Relationship & Adventure',
       type: 'game', category: 'Simulation', status: 'live', color: '#e9a3b8',
-      icon: 'https://marcel-2025.github.io/Velvet-Hearts/assets/logo.svg',
+      icon: 'https://flondy.github.io/app-store/icons/velvet-hearts.webp',
       tagline: 'Dein Leben. Deine Geschichte.',
-      about: 'Liebe, Reisen, Fashion und Luxus: Gestalte dein Zuhause, lerne fiktive Charaktere kennen und entdecke 220 Reiseziele. Für Erwachsene, in Entwicklung für PC und Android.',
+      about: 'Liebe, Reisen, Fashion und Luxus: Gestalte dein Zuhause, lerne fiktive Charaktere kennen und entdecke 220 Reiseziele. Für Erwachsene, für Android und Windows.',
       features: ['Beziehungen und Storys', 'Fashion und Garderobe', '220 Reiseziele', '76 Immobilien zum Einrichten', 'Offline spielbar'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.velvethearts',
+      updated: '2026-12-18',
       landing: 'https://marcel-2025.github.io/Velvet-Hearts/',
       privacy: 'https://marcel-2025.github.io/Velvet-Hearts/datenschutz.html',
       ms: 'https://apps.microsoft.com/detail/9n24knv3443j?hl=de-DE&gl=DE'
+    },
+    {
+      id: 'raid-mentor', name: 'Raid Mentor', full: 'Raid Mentor: Rotation & Mythic+',
+      type: 'app', category: 'Gaming', status: 'live', color: '#e0b23e',
+      icon: 'https://flondy.github.io/app-store/icons/raid-mentor.webp',
+      tagline: 'Rotation üben, Arsenal, Erfolge, Mythic+ und Raids.',
+      about: 'Raid Mentor ist dein Begleiter neben World of Warcraft: üben, auswerten und planen an einem Ort, ohne Eingriff ins Spiel. Die App liest nur offizielle Schnittstellen und die Dateien, die das Spiel selbst schreibt.',
+      features: ['Trainer mit deinen echten Tasten, Trefferquote und Tempo', 'Combat Replay aus Kampfprotokoll und Warcraft Logs', 'Arsenal, Erfolge, Reittiere und Haustiere als Sammelbuch', 'Raids und Mythic+: Bosse, Affixe, Schlüsselstein-Planer', 'Checkliste für Tag und Woche', '14 Designs, 8 Sprachen'],
+      note: 'Fanprojekt von Flondy Dev., nicht mit Blizzard Entertainment verbunden. World of Warcraft ist eine Marke von Blizzard Entertainment.',
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.wow',
+      ms: 'https://apps.microsoft.com/detail/9nwpmlkbx3wh?hl=de-DE&gl=DE',
+      privacy: 'https://marcel-2025.github.io/datenschutz.html',
+      updated: '2026-12-20'
+    },
+    {
+      id: 'gw2-rotation-trainer', name: 'GW2 Rotation Trainer', full: 'GW2 Rotation Trainer',
+      type: 'app', category: 'Gaming', status: 'live', color: '#ff9a2b',
+      icon: 'https://flondy.github.io/app-store/icons/gw2-rotation-trainer.webp',
+      tagline: 'Rotationen üben, Logs auswerten, Builds und Guides. Ohne Bot.',
+      about: 'Dein Begleiter für Guild Wars 2: Übe deine Rotation, verstehe deine arcdps-Logs und finde Builds, Guides und Werkzeuge an einem Ort. Die App sendet keine Eingaben ins Spiel.',
+      features: ['Trainer: Schritt für Schritt, nur Opener oder frei', 'Rotationen mit Zeitlinie, Opener und Schrittliste', 'Logs auswerten: Kills, Wipes, Erfolgsquote', 'Raids, Strikes und Fraktale mit Guides', 'Event-Timer und Dailies', '8 Sprachen'],
+      note: 'Inoffizielles Fan-Werkzeug. Guild Wars 2 und alle zugehörigen Namen sind Marken von ArenaNet/NCSOFT.',
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.gw2',
+      privacy: 'https://marcel-2025.github.io/datenschutz.html',
+      updated: '2026-12-19'
+    },
+    {
+      id: 'tresor-pro', name: 'Tresor Pro', full: 'Tresor Pro: Passwort-Safe',
+      type: 'app', category: 'Tools', status: 'live', color: '#f2b13d',
+      icon: 'https://flondy.github.io/app-store/icons/tresor-pro.webp',
+      tagline: 'Passwörter sicher offline speichern.',
+      about: 'Tresor Pro ist ein Passwort-Manager, der alles auf deinem Gerät behält. Kein Konto, kein Server, keine Werbung, keine Internet-Berechtigung. Nur du kennst dein Master-Passwort, niemand kann es zurücksetzen.',
+      features: ['AES-256-GCM, Schlüssel aus deinem Master-Passwort', 'Entsperren per Fingerabdruck, automatische Sperre', 'Import aus Google Passwortmanager, Chrome, Edge, Firefox und Bitwarden', 'Sicherheits-Check für schwache und doppelte Passwörter', 'Generator für Passwörter und Passphrasen', 'Verschlüsselte Sicherung als Datei'],
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.tresor',
+      privacy: 'https://marcel-2025.github.io/datenschutz.html',
+      updated: '2026-12-05'
+    },
+    {
+      id: 'webstudio-pro', name: 'WebStudio Pro', full: 'WebStudio Pro: Foto & Design',
+      type: 'app', category: 'KI · Foto & Video', status: 'live', color: '#ff5b4a',
+      icon: 'https://flondy.github.io/app-store/icons/webstudio-pro.webp',
+      tagline: 'Foto-Editor, Entwicklung, Design-Vorlagen und Motion in einer App.',
+      about: 'WebStudio Pro ist eine Kreativ-Suite für Handy und Tablet: Fotos bearbeiten, Bilder entwickeln, Designs gestalten und kurze Animationen erstellen. Ohne Werbung und ohne Wasserzeichen, deine Projekte bleiben auf deinem Gerät.',
+      features: ['Ebenen, Masken, Auswahl, Pinsel und Verlauf', '55 Filter und Looks mit Live-Vorschau', 'Entwickeln mit HSL, Color Grading und Histogramm', 'Design-Vorlagen für Post, Story, Thumbnail und Flyer', 'Motion-Zeitleiste mit Keyframes und Video-Export', '8 Sprachen'],
+      play: 'https://play.google.com/store/apps/details?id=dev.flondy.webstudio',
+      privacy: 'https://marcel-2025.github.io/datenschutz-webstudio-pro.html',
+      updated: '2026-12-11'
     }
   ]
 };
@@ -459,12 +517,16 @@ window.FLONDY = {
     'dayora': {tagline:'Find your rhythm. Use your daylight.', about:'Sun times, daylight simulator and sleep log – so you understand your rhythm without pressure. Offline, no account. Does not replace medical advice.', features:['Sunrise, day length, twilight','Interactive sun path','Yearly daylight map','Sleep log without ratings','Rhythm planner in small steps']},
     'geburtstage': {tagline:'Never forget a birthday again.', about:'Birthdays, anniversaries and your own occasions with reminders, countdown and greeting templates. No ads, no account, completely offline.', features:['Import from contacts and calendar','Reminders on the day or before','40 holidays with live countdown','Greeting templates to share','Two widgets, 10 skins']},
     'cinewave': {tagline:'Your own cinema for local videos.', about:'CineWave turns your video folders into your own cinema: films, series and your own videos with posters, player skins and design worlds. No cloud, no account – everything stays on your device. Sister app of Sound Wave.', features:['Local library: add a folder, done','Films, series and your own videos','Player with skins','Artwork Studio for posters','Several design worlds']},
-    'hexora': {tagline:'Understand reverse engineering.', about:'Read your first hex dump, recognise file formats and discover how Android apps are built – step by step with real tools. The Android version is in preparation.', features:['36 lessons','16 tools, including a local hex viewer','20 CTF-style puzzles','Basic course free']},
-    'riff': {tagline:'You play. Riff listens.', about:'Play songs on guitar, bass, piano or ukulele. While you play, Riff shows you whether you hit the right note at the right time. In development for Windows and Android.', features:['4 instruments','29 songs and exercises','22 lessons','5 arcade games','Tuner and metronome']},
+    'hexora': {tagline:'Understand reverse engineering.', about:'Read your first hex dump, recognise file formats and discover how Android apps are built – step by step with real tools.', features:['36 lessons','16 tools, including a local hex viewer','20 CTF-style puzzles','Basic course free']},
+    'riff': {tagline:'You play. Riff listens.', about:'Play songs on guitar, bass, piano or ukulele. While you play, Riff shows you whether you hit the right note at the right time.', features:['4 instruments','29 songs and exercises','22 lessons','5 arcade games','Tuner and metronome']},
     'snap-chronik': {tagline:'Your photos as a journey through time.', about:'Browse your photos, videos and Snapchat memories – day by day, right on your device. For Android and Windows.', features:['Photo calendar and feed','“Then & now” flashbacks','Tablet as a picture frame','Find duplicates and fix dates']},
-    'velvet-hearts': {tagline:'Your life. Your story.', about:'Love, travel, fashion and luxury: furnish your home, meet fictional characters and discover 220 destinations. For adults, in development for PC and Android.', features:['Relationships and stories','Fashion and wardrobe','220 destinations','76 properties to furnish','Playable offline']}
+    'velvet-hearts': {tagline:'Your life. Your story.', about:'Love, travel, fashion and luxury: furnish your home, meet fictional characters and discover 220 destinations. For adults, for Android and Windows.', features:['Relationships and stories','Fashion and wardrobe','220 destinations','76 properties to furnish','Playable offline']},
+    'raid-mentor': {tagline:'Practise rotations, armory, achievements, Mythic+ and raids.', about:'Raid Mentor is your companion next to World of Warcraft: practise, analyse and plan in one place, without touching the game. The app only reads official interfaces and the files the game writes itself.', features:['Trainer with your real key bindings, accuracy and pace','Combat replay from your combat log and Warcraft Logs','Armory, achievements, mounts and pets as a collection journal','Raids and Mythic+: bosses, affixes, keystone planner','Daily and weekly checklist','14 designs, 8 languages'], note:'Fan project by Flondy Dev., not affiliated with Blizzard Entertainment. World of Warcraft is a trademark of Blizzard Entertainment.'},
+    'gw2-rotation-trainer': {tagline:'Practise rotations, analyse logs, builds and guides. No bot.', about:'Your companion for Guild Wars 2: practise your rotation, understand your arcdps logs and find builds, guides and tools in one place. The app sends no input to the game.', features:['Trainer: step by step, opener only or free','Rotations with timeline, opener and step list','Analyse logs: kills, wipes, success rate','Raids, strikes and fractals with guides','Event timer and dailies','8 languages'], note:'Unofficial fan tool. Guild Wars 2 and all related names are trademarks of ArenaNet/NCSOFT.'},
+    'tresor-pro': {tagline:'Store passwords safely offline.', about:'Tresor Pro is a password manager that keeps everything on your device. No account, no server, no ads, no internet permission. Only you know your master password, nobody can reset it.', features:['AES-256-GCM, key derived from your master password','Unlock with fingerprint, automatic lock','Import from Google Password Manager, Chrome, Edge, Firefox and Bitwarden','Security check for weak and reused passwords','Generator for passwords and passphrases','Encrypted backup as a file']},
+    'webstudio-pro': {tagline:'Photo editor, developing, design templates and motion in one app.', about:'WebStudio Pro is a creative suite for phone and tablet: edit photos, develop images, create designs and make short animations. No ads, no watermarks, your projects stay on your device.', features:['Layers, masks, selection, brushes and gradients','55 filters and looks with live preview','Develop with HSL, colour grading and histogram','Design templates for post, story, thumbnail and flyer','Motion timeline with keyframes and video export','8 languages']}
   };
-  var cat = {Tools:'Tools', Lernen:'Learning', Spiel:'Game', Gesundheit:'Health', Effizienz:'Productivity', Arcade:'Arcade', Casual:'Casual', Foto:'Photo', Musik:'Music', Sport:'Sports', Unterhaltung:'Entertainment', Abenteuer:'Adventure', Simulation:'Simulation', Personalisierung:'Personalisation', 'KI · Foto & Video':'AI · Photo & Video'};
+  var cat = {Tools:'Tools', Gaming:'Gaming', Finanzen:'Finance', Bildung:'Education', 'Kreativität':'Creativity', 'Gesundheit & Fitness':'Health & fitness', Lernen:'Learning', Spiel:'Game', Gesundheit:'Health', Effizienz:'Productivity', Arcade:'Arcade', Casual:'Casual', Foto:'Photo', Musik:'Music', Sport:'Sports', Unterhaltung:'Entertainment', Abenteuer:'Adventure', Simulation:'Simulation', Personalisierung:'Personalisation', 'KI · Foto & Video':'AI · Photo & Video'};
   (window.FLONDY.apps || []).forEach(function (a) { if (EN[a.id]) { a.en = EN[a.id]; a.en.category = cat[a.category] || a.category; } });
   /* Text in the current language: FLONDY.t(app, 'tagline', 'en') */
   window.FLONDY.t = function (a, key, lang) { return (lang === 'en' && a.en && a.en[key] != null) ? a.en[key] : a[key]; };

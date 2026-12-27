@@ -1,0 +1,975 @@
+{
+ "stand": "27.12.2026, 22:20",
+ "quelle": "Partner Center und Google Play direkt geprüft, Pakete auf dem PC gezählt",
+ "zuerst": [
+  {
+   "i": "flondy-hub",
+   "n": "Flondy Hub 2.0.0 einreichen",
+   "w": "Microsoft Store",
+   "t": "Texte, Bilder, Preis und Eigenschaften sind eingetragen. Es fehlen drei Handgriffe: Paket hineinziehen, bei den Altersfreigaben den Haken setzen und speichern, dann „Zur Zertifizierung übermitteln“.",
+   "l": "https://partner.microsoft.com/de-de/dashboard/products/9N8FTS9MMPFJ/submissions/1152921505702856521/packages",
+   "ln": "Pakete öffnen",
+   "p": "Google Play Console\\Flondy Hub\\Microsoft Store\\V2.0.0\\Flondy-Hub-2.0.0.msix"
+  },
+  {
+   "i": "dayora",
+   "n": "Dayora Studio 1.9.0 absenden",
+   "w": "Microsoft Store",
+   "t": "Paket und Texte liegen fertig im Entwurf (seit 18.12.). Im Store ist noch 1.6.0.",
+   "l": "https://partner.microsoft.com/de-de/dashboard/products/9NKJDKXJZT6W/overview",
+   "ln": "Entwurf öffnen"
+  },
+  {
+   "i": "live-wallpapers",
+   "n": "Live Wallpaper Studio 1.6.1 absenden",
+   "w": "Microsoft Store",
+   "t": "Paket liegt fertig im Entwurf (seit 11.12.). Im Store ist noch 1.6.0.",
+   "l": "https://partner.microsoft.com/de-de/dashboard/products/9NL454V88VHW/overview",
+   "ln": "Entwurf öffnen"
+  },
+  {
+   "i": "ema-mind",
+   "n": "EMA Mind 1.7.0 absenden",
+   "w": "Microsoft Store",
+   "t": "Paket und Texte liegen fertig im Entwurf (seit 18.12.). Im Store ist noch 1.6.0.",
+   "l": "https://partner.microsoft.com/de-de/dashboard/products/9PP8XZMQGZQN/overview",
+   "ln": "Entwurf öffnen"
+  },
+  {
+   "i": "tresor-pro",
+   "n": "Tresor Pro zum ersten Mal absenden",
+   "w": "Microsoft Store",
+   "t": "Alle Bereiche sind vollständig, drin ist 1.1.0. Am besten vorher das neuere Paket 1.2.0 hineinziehen.",
+   "l": "https://partner.microsoft.com/de-de/dashboard/products/9N05Q7V4TV9Z/overview",
+   "ln": "Entwurf öffnen",
+   "p": "Google Play Console\\Tresor Pro\\Microsoft Store\\V1.2.0\\TresorPro_1.2.0.0_x64.msix"
+  },
+  {
+   "i": "riff",
+   "n": "Riff: altes Paket 1.4.1 entfernen, neu absenden",
+   "w": "Microsoft Store",
+   "t": "Microsoft konnte das alte Paket nicht signieren (Fehler 0x800700C1). 1.9.0 liegt schon im Entwurf und ist geprüft in Ordnung. Nur 1.4.1 aus den Paketen löschen.",
+   "l": "https://partner.microsoft.com/de-de/dashboard/products/9N3MB83Q82F7/overview",
+   "ln": "Entwurf öffnen"
+  },
+  {
+   "i": "mimis-welt",
+   "n": "Mimis Welt in den internen Test",
+   "w": "Google Play",
+   "t": "Einmal die bat starten (legt den Upload-Schlüssel an und baut das Paket), in der Play Console „App erstellen“ und das Paket in den internen Test ziehen.",
+   "l": "https://play.google.com/console/u/0/developers/6892475632884505831/create-new-app",
+   "ln": "App erstellen",
+   "p": "AndroidStudioProjects\\MimisWelt\\Mimis-Welt_Release-AAB_bauen.bat"
+  }
+ ],
+ "apps": [
+  {
+   "n": "Flondy Hub",
+   "i": "flondy-hub",
+   "ms": {
+    "id": "9N8FTS9MMPFJ",
+    "st": "entwurf",
+    "pc": "2.0.0",
+    "tun": "Paket, Altersfreigabe, absenden",
+    "pfad": "Google Play Console\\Flondy Hub\\Microsoft Store\\V2.0.0\\Flondy-Hub-2.0.0.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.hub",
+    "st": "neu",
+    "pc": "2.0.0 (Test-APK)",
+    "tun": "Android-Fassung noch nicht angelegt"
+   }
+  },
+  {
+   "n": "Dayora / Licht Rhythmus",
+   "i": "dayora",
+   "ms": {
+    "id": "9NKJDKXJZT6W",
+    "st": "senden",
+    "live": "1.6.0",
+    "pc": "1.9.0",
+    "tun": "nur noch absenden"
+   },
+   "gp": {
+    "p": "dev.flondy.dayora",
+    "st": "update",
+    "live": "1.8.0",
+    "pc": "1.10.0",
+    "tun": "mit Releases_bauen.bat bauen, Vollbild-Berechtigung erklären"
+   }
+  },
+  {
+   "n": "Live Wallpapers",
+   "i": "live-wallpapers",
+   "ms": {
+    "id": "9NL454V88VHW",
+    "st": "senden",
+    "live": "1.6.0",
+    "pc": "1.6.1",
+    "tun": "nur noch absenden"
+   },
+   "gp": {
+    "p": "dev.flondy.wallpapers",
+    "st": "update",
+    "live": "1.8.0",
+    "pc": "1.10.0",
+    "tun": "mit Releases_bauen.bat bauen, vorher Testlauf"
+   }
+  },
+  {
+   "n": "EMA Mind",
+   "i": "ema-mind",
+   "ms": {
+    "id": "9PP8XZMQGZQN",
+    "st": "senden",
+    "live": "1.6.0",
+    "pc": "1.7.0",
+    "tun": "nur noch absenden"
+   },
+   "gp": {
+    "p": "dev.flondy.emamind",
+    "st": "update",
+    "live": "1.5.1",
+    "pc": "1.9.0",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "Tresor Pro",
+   "i": "tresor-pro",
+   "ms": {
+    "id": "9N05Q7V4TV9Z",
+    "st": "senden",
+    "pc": "1.2.0",
+    "tun": "alles vollständig, noch nie abgesendet",
+    "pfad": "Google Play Console\\Tresor Pro\\Microsoft Store\\V1.2.0\\TresorPro_1.2.0.0_x64.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.tresor",
+    "st": "update",
+    "live": "1.2.0",
+    "pc": "1.3.0",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "DeskForge",
+   "i": "deskforge",
+   "ms": {
+    "id": "9NW0CJGS0V7D",
+    "st": "abgelehnt",
+    "pc": "1.6.1",
+    "tun": "Microsoft lehnt die Berechtigung „unvirtualizedResources“ ab (21.12.). Entweder ohne sie bauen oder die Fragen aus dem Bericht einzeln beantworten.",
+    "pfad": "Google Play Console\\Desk Forge\\Microsoft Store\\Desk Forge 1.6.1 Store.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.deskforge",
+    "st": "intern",
+    "pc": "1.4.1",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Riff",
+   "i": "riff",
+   "ms": {
+    "id": "9N3MB83Q82F7",
+    "st": "abgelehnt",
+    "pc": "1.9.0",
+    "tun": "altes Paket 1.4.1 im Entwurf löschen, dann erneut absenden"
+   },
+   "gp": {
+    "p": "dev.flondy.riff",
+    "st": "update",
+    "live": "1.9.0",
+    "pc": "1.11.0",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "App Vault",
+   "i": "app-vault",
+   "ms": {
+    "id": "9N8DNGSW357L",
+    "st": "update",
+    "live": "2.6.3",
+    "pc": "2.7.0",
+    "tun": "Paket in den Entwurf ziehen, absenden",
+    "pfad": "Google Play Console\\App Vault\\Microsoft Store\\AppVault-Flondy_2.7.0.0_x64.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.AV",
+    "st": "update",
+    "live": "2.6.1",
+    "pc": "2.7.0",
+    "tun": "Projektordner zeigt noch 2.6.3, Stand klären"
+   }
+  },
+  {
+   "n": "Lingo Pro",
+   "i": "lingo",
+   "ms": {
+    "id": "9NW23NJ6S3W8",
+    "st": "update",
+    "live": "2.0.0",
+    "pc": "2.5.0",
+    "tun": "Paket in den Entwurf ziehen, absenden",
+    "pfad": "Google Play Console\\Lingo Pro\\Desktop App\\Microsoft Store\\Lingo-Pro-Store-2.5.0.0.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.lingo.pro",
+    "st": "update",
+    "live": "1.9.0",
+    "pc": "1.12.0",
+    "tun": "Projektordner zeigt noch 1.10.0, Stand klären"
+   }
+  },
+  {
+   "n": "Lumina Studio AI",
+   "i": "lumina-ai",
+   "ms": {
+    "id": "9P23STSG6P72",
+    "st": "update",
+    "live": "1.5.1",
+    "pc": "1.6.0",
+    "tun": "Texte sind im Entwurf, Paket fehlt noch",
+    "pfad": "Google Play Console\\Lumina Studio AI\\Microsoft Store\\LuminaStudioAI_1.6.0.0_x64.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.lumina",
+    "st": "update",
+    "live": "1.4.0",
+    "pc": "1.10.0",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "MedTracker Pro",
+   "i": "medtracker-pro",
+   "ms": {
+    "id": "9P0DZHN4MLD0",
+    "st": "update",
+    "live": "1.5.2",
+    "pc": "1.6.0",
+    "tun": "Paket in den Entwurf ziehen, absenden. Nur die Datei mit „_Store“ nehmen, das alte Paket hätte Microsoft abgelehnt",
+    "pfad": "Google Play Console\\MedTracker Pro\\Microsoft Store\\1.6.0\\MedTrackerPro_1.6.0.0_x64_Store.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.medtracker",
+    "st": "update",
+    "live": "2.2.3",
+    "pc": "2.5.0",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "Velvet Hearts",
+   "i": "velvet-hearts",
+   "ms": {
+    "id": "9N24KNV3443J",
+    "st": "update",
+    "live": "1.9.11",
+    "pc": "2.0.0",
+    "tun": "Texte sind im Entwurf, Paket 2.0.0 hineinziehen",
+    "pfad": "Google Play Console\\Velvet Hearts\\Microsoft Store\\V1.0.0\\VelvetHearts_2.0.0.0.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.velvethearts",
+    "st": "update",
+    "live": "0.9.8",
+    "pc": "1.0.0",
+    "tun": "VelvetHearts_1.0.0_Code25.aab hochladen",
+    "pfad": "Google Play Console\\Velvet Hearts\\Release Builds\\V1.0.0\\VelvetHearts_1.0.0_Code25.aab"
+   }
+  },
+  {
+   "n": "Notizen & Listen",
+   "i": "my-notes",
+   "ms": {
+    "id": "9PHGVPZMM3HD",
+    "st": "update",
+    "live": "1.5.0",
+    "pc": "1.8.0",
+    "tun": "neue Übermittlung anlegen, Paket 1.8.0 hineinziehen",
+    "pfad": "Google Play Console\\My Notes\\Desktop App\\Microsoft Store\\Notizen-und-Listen-Store-1.8.0.0.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.mynotes",
+    "st": "update",
+    "live": "2.8.0",
+    "pc": "2.11.0",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "Trainora",
+   "i": "trainora",
+   "ms": {
+    "id": "9P8N2RSK0X5P",
+    "st": "update",
+    "live": "1.0.1",
+    "pc": "1.2.0",
+    "tun": "neue Übermittlung anlegen, Paket 1.2.0 hineinziehen",
+    "pfad": "Google Play Console\\FitTrack Pro\\Desktop App\\V1.2.0\\Trainora-1.2.0.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.fittrack",
+    "st": "intern",
+    "pc": "0.7.0",
+    "tun": "Release-Paket 0.7.0 noch bauen"
+   }
+  },
+  {
+   "n": "Sound Wave",
+   "i": "sound-wave",
+   "ms": {
+    "id": "9MWNMH4DZK3D",
+    "st": "entwurf",
+    "pc": "2.9.0",
+    "tun": "Eigenschaften, Altersfreigabe und Store-Texte fehlen, im Entwurf liegt 2.8.0",
+    "pfad": "Google Play Console\\Sound Wave\\Desktop App\\Sound Wave für Windows 2.9.0\\Für den Microsoft Store\\SoundWave_2.9.0.0_x64.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.SW",
+    "st": "update",
+    "live": "2.6.1",
+    "pc": "2.13.0",
+    "tun": "2.12.0 ist im internen Test, Produktion freigeben"
+   }
+  },
+  {
+   "n": "FlowBridge",
+   "i": "flowbridge",
+   "ms": {
+    "id": "9P1WWS6VRT6J",
+    "st": "entwurf",
+    "pc": "0.4.2",
+    "tun": "nur die Store-Texte sind unvollständig, Rest fertig"
+   },
+   "gp": {
+    "p": "dev.flondy.flowbridge",
+    "st": "intern",
+    "pc": "1.3.1",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Hexora",
+   "i": "hexora",
+   "ms": {
+    "id": "9P3X4HJMXP7K",
+    "st": "entwurf",
+    "pc": "1.4.1",
+    "tun": "nur die Altersfreigabe neu beantworten, Rest fertig"
+   },
+   "gp": {
+    "p": "dev.flondy.hexora",
+    "st": "update",
+    "live": "1.4.0",
+    "pc": "1.7.0",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "GW2 Rotation Trainer",
+   "i": "gw2-rotation-trainer",
+   "ms": {
+    "id": "9P7ZLG0417JJ",
+    "st": "entwurf",
+    "pc": "1.6.3",
+    "tun": "Store-Texte und Übermittlungsoptionen fehlen, Paket 1.6.3 ist schon drin"
+   },
+   "gp": {
+    "p": "dev.flondy.gw2rotationtrainer",
+    "st": "live",
+    "live": "1.5.3"
+   }
+  },
+  {
+   "n": "Social Media Studio Trends",
+   "i": "smst",
+   "ms": {
+    "id": "9PGQ2735QSK7",
+    "st": "entwurf",
+    "pc": "0.6.0",
+    "tun": "Eigenschaften, Altersfreigabe, Texte und Optionen fehlen, im Entwurf liegt 0.4.0",
+    "pfad": "Google Play Console\\Social Media Studio Trends\\Release Builds\\V0.6.0\\Windows\\SocialMediaStudioTrends_0.6.0.0_x64.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.socialstudio",
+    "st": "neu",
+    "pc": "0.7.1",
+    "tun": "signiertes Paket liegt bereit, in den internen Test ziehen",
+    "pfad": "Google Play Console\\Social Media Studio Trends\\Release Builds\\V0.7.1\\SocialMediaStudioTrends-0.7.1-release.aab"
+   }
+  },
+  {
+   "n": "Screenshot Sorting Pro",
+   "i": "screenshot-sorting-pro",
+   "ms": {
+    "id": "9N5TSFF9TV3X",
+    "st": "entwurf",
+    "tun": "Texte fertig, es fehlt das Windows-Paket und die Altersfreigabe"
+   },
+   "gp": {
+    "p": "dev.flondy.screenshotsortingpro",
+    "st": "update",
+    "live": "2.7.0",
+    "pc": "2.11.0",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "Chat Archiv",
+   "i": "chat-archiv",
+   "ms": {
+    "id": "9P3VGRDP5010",
+    "st": "entwurf",
+    "pc": "1.5.0",
+    "tun": "Paket, Altersfreigabe und Texte fehlen. Achtung: nutzt dieselbe Berechtigung, die bei DeskForge abgelehnt wurde",
+    "pfad": "Google Play Console\\Chat Archiv\\Microsoft Store\\Chat-Archiv-1.5.0-Store.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.chatarchiv",
+    "st": "neu",
+    "pc": "1.2.0",
+    "tun": "„App erstellen“ in der Play Console"
+   }
+  },
+  {
+   "n": "Check your Love",
+   "i": "check-your-love",
+   "ms": {
+    "id": "9NWZWHBQG03Z",
+    "st": "entwurf",
+    "pc": "2.7.0",
+    "tun": "Paket, Altersfreigabe und Texte fehlen. Nur die Datei mit „_Store“ nehmen, das alte Paket hätte Microsoft abgelehnt",
+    "pfad": "Google Play Console\\Check your Love\\Release Builds\\V2.7\\Windows\\CheckYourLove-Liebestest_2.7.0.0_x64_Store.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.checkyourlove",
+    "st": "update",
+    "live": "2.5",
+    "pc": "2.11",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "Mitternachtsuhr",
+   "i": "mitternachtsuhr",
+   "ms": {
+    "id": "9N2D7SCT7PX6",
+    "st": "entwurf",
+    "pc": "1.0.0",
+    "tun": "Paket, Store-Texte und Xbox-Abschnitt fehlen",
+    "pfad": "Google Play Console\\Mitternachtsuhr\\Microsoft Store\\Mitternachtsuhr_1.0.0.0_x64.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.festivals",
+    "st": "intern",
+    "pc": "1.1.0",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Hafenherz",
+   "i": "hafenherz",
+   "ms": {
+    "id": "9PDQHBM5WGWP",
+    "st": "entwurf",
+    "tun": "Windows-Paket, Texte und Altersfreigabe fehlen"
+   },
+   "gp": {
+    "p": "dev.flondy.town",
+    "st": "intern",
+    "pc": "1.0.0",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Identity Studio",
+   "i": "identity-studio",
+   "ms": {
+    "id": "9MV6SNFF00L5",
+    "st": "entwurf",
+    "pc": "3.4.0",
+    "tun": "Entwurf ist noch ganz leer, Paket liegt auf dem PC",
+    "pfad": "Google Play Console\\Identity Studio\\Desktop App\\Microsoft Store\\IdentityStudio_3.4.0.0_x64.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.identitystudio",
+    "st": "intern",
+    "pc": "3.4.0",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "WebStudio Pro",
+   "i": "webstudio-pro",
+   "ms": {
+    "id": "9NWDDFB51TFC",
+    "st": "name",
+    "pc": "0.7.0",
+    "tun": "Übermittlung anlegen, Paket liegt auf dem PC",
+    "pfad": "Google Play Console\\WebStudio Pro  - Foto, Video & Design\\Microsoft Store\\0.7.0\\WebStudioPro_0.7.0.0_x64.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.webstudio",
+    "st": "live",
+    "live": "0.7.0"
+   }
+  },
+  {
+   "n": "Basketball Pro",
+   "i": "basketball-pro",
+   "ms": {
+    "id": "9PJ905KQX8JZ",
+    "st": "name",
+    "tun": "Windows-Paket fehlt"
+   },
+   "gp": {
+    "p": "dev.flondy.Basketball",
+    "st": "live",
+    "live": "1.3.0"
+   }
+  },
+  {
+   "n": "Drop It",
+   "i": "drop-it",
+   "ms": {
+    "id": "9NRDMVRD78CK",
+    "st": "name",
+    "tun": "Windows-Paket fehlt"
+   },
+   "gp": {
+    "p": "dev.flondy.drop",
+    "st": "live",
+    "live": "1.3.0"
+   }
+  },
+  {
+   "n": "Metro Dash",
+   "i": "metro-dash",
+   "ms": {
+    "id": "9PK9WNKGLJXJ",
+    "st": "name",
+    "tun": "Windows-Paket fehlt"
+   },
+   "gp": {
+    "p": "dev.flondy.MetroDash",
+    "st": "live",
+    "live": "1.8"
+   }
+  },
+  {
+   "n": "Wembi",
+   "i": "wembi",
+   "ms": {
+    "id": "9PD7JRSC1NZR",
+    "st": "name",
+    "tun": "Windows-Paket fehlt"
+   },
+   "gp": {
+    "p": "dev.flondy.wembi",
+    "st": "live",
+    "live": "2.0"
+   }
+  },
+  {
+   "n": "AI Trade Lab",
+   "i": "ai-trade-lab",
+   "ms": {
+    "st": "kein",
+    "pc": "1.2.1",
+    "tun": "Name reservieren, Paket liegt auf dem PC",
+    "pfad": "Google Play Console\\AI Trade Lab\\Release Builds\\V1.2.1\\MicrosoftStore\\AITradeLab_1.2.1.0_x64.msix"
+   },
+   "gp": {
+    "p": "dev.flondy.aitradelab",
+    "st": "update",
+    "live": "1.2.1",
+    "pc": "1.6.0",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "Malware Wächter",
+   "i": "malware",
+   "ms": {
+    "st": "kein",
+    "tun": "noch kein Eintrag, kein Windows-Paket"
+   },
+   "gp": {
+    "p": "dev.flondy.waechter",
+    "st": "neu",
+    "pc": "2.0.0",
+    "tun": "„App erstellen“ in der Play Console"
+   }
+  },
+  {
+   "n": "CineWave",
+   "i": "cinewave",
+   "ms": {
+    "id": "9NPHZT4D98JR",
+    "st": "live",
+    "live": "1.2.0"
+   },
+   "gp": {
+    "p": "dev.flondy.cinewave",
+    "st": "update",
+    "live": "0.9.2",
+    "pc": "1.3.0",
+    "tun": "1.2.0 liegt signiert auf dem PC, 1.3.0 mit Releases_bauen.bat"
+   }
+  },
+  {
+   "n": "Alltags Kompass",
+   "i": "alltags-kompass",
+   "ms": {
+    "id": "9P48H4S1T8B1",
+    "st": "live",
+    "live": "2.8.1"
+   },
+   "gp": {
+    "p": "dev.flondy.alltagskompass",
+    "st": "update",
+    "live": "1.8.0",
+    "pc": "1.9.0",
+    "tun": "zuerst Quellcode-Zip entpacken, dann bauen"
+   }
+  },
+  {
+   "n": "Geburtstage",
+   "i": "geburtstage",
+   "ms": {
+    "id": "9NVK1MKPN93H",
+    "st": "live",
+    "live": "1.0.4"
+   },
+   "gp": {
+    "p": "dev.flondy.geburtstage",
+    "st": "update",
+    "live": "2.9",
+    "pc": "2.11",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "DiskAtlas",
+   "i": "diskatlas",
+   "ms": {
+    "id": "9P677PXF0BL2",
+    "st": "live",
+    "live": "1.9.0"
+   },
+   "gp": {
+    "p": "dev.flondy.diskatlas",
+    "st": "live",
+    "live": "1.9.0"
+   }
+  },
+  {
+   "n": "GX Launcher",
+   "i": "gx-launcher",
+   "ms": {
+    "id": "9MZ1W8NWJ3HD",
+    "st": "live",
+    "live": "3.12.0"
+   },
+   "gp": {
+    "p": "dev.flondy.gxlauncher",
+    "st": "live",
+    "live": "2.2.0"
+   }
+  },
+  {
+   "n": "Snap Chronik",
+   "i": "snap-chronik",
+   "ms": {
+    "id": "9P41QXND4DGM",
+    "st": "live",
+    "live": "1.5.0"
+   },
+   "gp": {
+    "p": "dev.flondy.snap",
+    "st": "live",
+    "live": "1.5.0"
+   }
+  },
+  {
+   "n": "Raid Mentor",
+   "i": "raid-mentor",
+   "ms": {
+    "id": "9NWPMLKBX3WH",
+    "st": "live",
+    "live": "1.5.0"
+   },
+   "gp": {
+    "p": "dev.flondy.wow",
+    "st": "live",
+    "live": "1.5.1"
+   }
+  },
+  {
+   "n": "Russisch täglich",
+   "i": "russisch",
+   "ms": {
+    "id": "9NLBSWXWL9WV",
+    "st": "live",
+    "live": "1.5.0"
+   },
+   "gp": {
+    "p": "dev.flondy.russisch",
+    "st": "live",
+    "live": "1.5.0"
+   }
+  },
+  {
+   "n": "Fachkunde Pro",
+   "i": "fachkunde",
+   "ms": {
+    "id": "9N3184KSLR5G",
+    "st": "live",
+    "live": "1.5.1"
+   },
+   "gp": {
+    "st": "-",
+    "tun": "nur Microsoft Store, so gewollt"
+   }
+  },
+  {
+   "n": "My Lamp",
+   "i": "my-lamp",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.mylamp",
+    "st": "update",
+    "live": "2.3",
+    "pc": "2.5",
+    "tun": "mit Releases_bauen.bat bauen"
+   }
+  },
+  {
+   "n": "Flondy Malbuch",
+   "i": "flondy-coloring-book",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.malbuch",
+    "st": "update",
+    "live": "1.1.0",
+    "pc": "1.3.0",
+    "tun": "ist im internen Test, Produktion freigeben"
+   }
+  },
+  {
+   "n": "Pumpkin Hollow",
+   "i": "pumpkin-hollow",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.pumpkinhollow",
+    "st": "live",
+    "live": "0.6.0"
+   }
+  },
+  {
+   "n": "Weihnachtszauber",
+   "i": "christmas-magic",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.weihnachtszauber",
+    "st": "live",
+    "live": "1.1.0"
+   }
+  },
+  {
+   "n": "Mimis Welt",
+   "i": "mimis-welt",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.mimiwelt",
+    "st": "neu",
+    "pc": "0.1.0",
+    "tun": "bat starten, App anlegen, in den internen Test ziehen",
+    "pfad": "AndroidStudioProjects\\MimisWelt\\Mimis-Welt_Release-AAB_bauen.bat"
+   }
+  },
+  {
+   "n": "Fjord Fox",
+   "i": "fjord-fox",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.fjord",
+    "st": "intern",
+    "pc": "1.3.0",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Runa Frost Camp",
+   "i": "runa-frost-camp",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.runa",
+    "st": "intern",
+    "pc": "1.3.0",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Puzzle Realms",
+   "i": "puzzle-realms",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.puzzle",
+    "st": "intern",
+    "pc": "1.1.0",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Fest Welten",
+   "i": "fest-welten",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.feste",
+    "st": "intern",
+    "pc": "0.2.0",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Festopia / Rummelplatz",
+   "i": "festopia",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.park",
+    "st": "intern",
+    "pc": "0.3.0",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Stapelhof",
+   "i": "stapelhof",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.hof",
+    "st": "intern",
+    "pc": "0.1.0",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Barley Brook",
+   "i": "barley-brook",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.brook",
+    "st": "intern",
+    "pc": "0.9.1",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Social Media Kompass",
+   "i": "social-media-compass",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.social",
+    "st": "intern",
+    "pc": "1.4.0",
+    "tun": "nach dem Test in Produktion"
+   }
+  },
+  {
+   "n": "Werbe-Studio",
+   "i": "werbe-studio",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.werbestudio.mobile",
+    "st": "intern",
+    "pc": "1.5.2",
+    "tun": "Store-Grafiken, dann Produktion"
+   }
+  },
+  {
+   "n": "VEYRA",
+   "i": "veyra",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.veyra",
+    "st": "intern",
+    "pc": "1.2.1",
+    "tun": "nur Demo"
+   }
+  },
+  {
+   "n": "Rätselzeit",
+   "i": "flondy-raetselzeit",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.raetselzeit",
+    "st": "neu",
+    "pc": "0.1.0 (Test-APK)",
+    "tun": "signiertes Paket fehlt"
+   }
+  },
+  {
+   "n": "Cosplay Hub Pro",
+   "i": "cosplay",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "st": "neu",
+    "pc": "1.0.0 (APK)",
+    "tun": "signiertes AAB und App-Eintrag fehlen"
+   }
+  },
+  {
+   "n": "KI Labor",
+   "i": "",
+   "ms": {
+    "st": "-"
+   },
+   "gp": {
+    "p": "dev.flondy.kilabor",
+    "st": "neu",
+    "pc": "1.0.0 (unsigniert)",
+    "tun": "signieren und App anlegen"
+   }
+  }
+ ]
+}

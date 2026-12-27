@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "updated": "2026-12-27",
  "base": "https://flondy.github.io/app-store/",
  "items": [
@@ -127,16 +127,6 @@
   {
    "app": "alltags-kompass",
    "type": "feed",
-   "lang": "de",
-   "url": "werbung/alltags-kompass/pc01-uebersicht-de-1080x1350-c87d58c9.jpg",
-   "thumb": "werbung/alltags-kompass/pc01-uebersicht-de-1080x1350-c87d58c9_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 190955
-  },
-  {
-   "app": "alltags-kompass",
-   "type": "feed",
    "lang": "en",
    "url": "werbung/alltags-kompass/01-uebersicht-en-1080x1350-50bf95bc.jpg",
    "thumb": "werbung/alltags-kompass/01-uebersicht-en-1080x1350-50bf95bc_t.jpg",
@@ -196,26 +186,6 @@
   },
   {
    "app": "app-vault",
-   "type": "story",
-   "lang": "de",
-   "url": "werbung/app-vault/story-de-1080x1920-1782fa7e.jpg",
-   "thumb": "werbung/app-vault/story-de-1080x1920-1782fa7e_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 117618
-  },
-  {
-   "app": "app-vault",
-   "type": "story",
-   "lang": "en",
-   "url": "werbung/app-vault/story-en-1080x1920-faa0a2a7.jpg",
-   "thumb": "werbung/app-vault/story-en-1080x1920-faa0a2a7_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 116893
-  },
-  {
-   "app": "app-vault",
    "type": "video",
    "lang": "",
    "url": "werbung/app-vault/appvault-2-4-werbevideo-1080x1920-5f2dc003.mp4",
@@ -224,16 +194,6 @@
    "h": 1280,
    "dur": 55.5,
    "bytes": 1681828
-  },
-  {
-   "app": "app-vault",
-   "type": "feed",
-   "lang": "de",
-   "url": "werbung/app-vault/01-uebersicht-de-1080x1350-a14e4297.jpg",
-   "thumb": "werbung/app-vault/01-uebersicht-de-1080x1350-a14e4297_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 175594
   },
   {
    "app": "app-vault",
@@ -691,16 +651,6 @@
    "bytes": 340780
   },
   {
-   "app": "dayora",
-   "type": "screenshot",
-   "lang": "de",
-   "url": "werbung/dayora/14-posters-desktop-de-7844a5ee.jpg",
-   "thumb": "werbung/dayora/14-posters-desktop-de-7844a5ee_t.jpg",
-   "w": 1440,
-   "h": 810,
-   "bytes": 166673
-  },
-  {
    "app": "diskatlas",
    "type": "screenshot",
    "lang": "en",
@@ -862,57 +812,6 @@
    "w": 1440,
    "h": 900,
    "bytes": 213249
-  },
-  {
-   "app": "fachkunde",
-   "type": "story",
-   "lang": "de",
-   "url": "werbung/fachkunde/story-de-1080x1920-14dbf77d.jpg",
-   "thumb": "werbung/fachkunde/story-de-1080x1920-14dbf77d_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 117624
-  },
-  {
-   "app": "fachkunde",
-   "type": "story",
-   "lang": "en",
-   "url": "werbung/fachkunde/story-en-1080x1920-2c8b706a.jpg",
-   "thumb": "werbung/fachkunde/story-en-1080x1920-2c8b706a_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 120902
-  },
-  {
-   "app": "fachkunde",
-   "type": "video",
-   "lang": "en",
-   "url": "werbung/fachkunde/video-plakate-en-1080x1350-969dcc68.mp4",
-   "thumb": "werbung/fachkunde/video-plakate-en-1080x1350-969dcc68.jpg",
-   "w": 1024,
-   "h": 1280,
-   "dur": 36.0,
-   "bytes": 2367945
-  },
-  {
-   "app": "fachkunde",
-   "type": "feed",
-   "lang": "de",
-   "url": "werbung/fachkunde/01-uebersicht-de-1080x1350-4344b78c.jpg",
-   "thumb": "werbung/fachkunde/01-uebersicht-de-1080x1350-4344b78c_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 194189
-  },
-  {
-   "app": "fachkunde",
-   "type": "feed",
-   "lang": "en",
-   "url": "werbung/fachkunde/01-uebersicht-en-1080x1350-d5dac5aa.jpg",
-   "thumb": "werbung/fachkunde/01-uebersicht-en-1080x1350-d5dac5aa_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 195510
   },
   {
    "app": "fachkunde",
@@ -1302,26 +1201,6 @@
   },
   {
    "app": "hexora",
-   "type": "feed",
-   "lang": "de",
-   "url": "werbung/hexora/01-uebersicht-de-1080x1350-9972caa1.jpg",
-   "thumb": "werbung/hexora/01-uebersicht-de-1080x1350-9972caa1_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 185178
-  },
-  {
-   "app": "hexora",
-   "type": "feed",
-   "lang": "en",
-   "url": "werbung/hexora/01-uebersicht-en-1080x1350-8385c9a8.jpg",
-   "thumb": "werbung/hexora/01-uebersicht-en-1080x1350-8385c9a8_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 178092
-  },
-  {
-   "app": "hexora",
    "type": "feature",
    "lang": "de",
    "url": "werbung/hexora/play-vorstellungsgrafik-de-1024x500-1d3cc634.jpg",
@@ -1463,16 +1342,6 @@
   },
   {
    "app": "live-wallpapers",
-   "type": "story",
-   "lang": "en",
-   "url": "werbung/live-wallpapers/story-en-1080x1920-7e201133.jpg",
-   "thumb": "werbung/live-wallpapers/story-en-1080x1920-7e201133_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 240238
-  },
-  {
-   "app": "live-wallpapers",
    "type": "video",
    "lang": "de",
    "url": "werbung/live-wallpapers/02-lw-story-video-de-34f3a827.mp4",
@@ -1486,41 +1355,11 @@
    "app": "live-wallpapers",
    "type": "feed",
    "lang": "de",
-   "url": "werbung/live-wallpapers/instagram-karussell-5-1080x1350-de-cb599a48.jpg",
-   "thumb": "werbung/live-wallpapers/instagram-karussell-5-1080x1350-de-cb599a48_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 293846
-  },
-  {
-   "app": "live-wallpapers",
-   "type": "feed",
-   "lang": "de",
-   "url": "werbung/live-wallpapers/karussell-5-cta-de-1080x1350-75ec31fe.jpg",
-   "thumb": "werbung/live-wallpapers/karussell-5-cta-de-1080x1350-75ec31fe_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 199336
-  },
-  {
-   "app": "live-wallpapers",
-   "type": "feed",
-   "lang": "de",
    "url": "werbung/live-wallpapers/karussell-4-designs-de-1080x1350-a09b7ab0.jpg",
    "thumb": "werbung/live-wallpapers/karussell-4-designs-de-1080x1350-a09b7ab0_t.jpg",
    "w": 1080,
    "h": 1350,
    "bytes": 246464
-  },
-  {
-   "app": "live-wallpapers",
-   "type": "feed",
-   "lang": "en",
-   "url": "werbung/live-wallpapers/karussell-5-cta-en-1080x1350-43fd63cc.jpg",
-   "thumb": "werbung/live-wallpapers/karussell-5-cta-en-1080x1350-43fd63cc_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 201058
   },
   {
    "app": "live-wallpapers",
@@ -1785,26 +1624,6 @@
   },
   {
    "app": "my-notes",
-   "type": "story",
-   "lang": "de",
-   "url": "werbung/my-notes/story-de-1080x1920-e44b2a43.jpg",
-   "thumb": "werbung/my-notes/story-de-1080x1920-e44b2a43_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 173698
-  },
-  {
-   "app": "my-notes",
-   "type": "story",
-   "lang": "en",
-   "url": "werbung/my-notes/story-en-1080x1920-4d65e578.jpg",
-   "thumb": "werbung/my-notes/story-en-1080x1920-4d65e578_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 169530
-  },
-  {
-   "app": "my-notes",
    "type": "video",
    "lang": "de",
    "url": "werbung/my-notes/02-uebersicht-de-1920x1080-52cd0816.mp4",
@@ -1813,36 +1632,6 @@
    "h": 720,
    "dur": 4.3,
    "bytes": 74243
-  },
-  {
-   "app": "my-notes",
-   "type": "feed",
-   "lang": "de",
-   "url": "werbung/my-notes/01-uebersicht-de-1080x1350-241fc914.jpg",
-   "thumb": "werbung/my-notes/01-uebersicht-de-1080x1350-241fc914_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 227226
-  },
-  {
-   "app": "my-notes",
-   "type": "feature",
-   "lang": "de",
-   "url": "werbung/my-notes/play-vorstellungsgrafik-de-1024x500-1ea84c7d.jpg",
-   "thumb": "werbung/my-notes/play-vorstellungsgrafik-de-1024x500-1ea84c7d_t.jpg",
-   "w": 1024,
-   "h": 500,
-   "bytes": 78015
-  },
-  {
-   "app": "my-notes",
-   "type": "feature",
-   "lang": "en",
-   "url": "werbung/my-notes/play-vorstellungsgrafik-en-1024x500-85ab2bdc.jpg",
-   "thumb": "werbung/my-notes/play-vorstellungsgrafik-en-1024x500-85ab2bdc_t.jpg",
-   "w": 1024,
-   "h": 500,
-   "bytes": 76983
   },
   {
    "app": "my-notes",
@@ -2181,16 +1970,6 @@
    "app": "snap-chronik",
    "type": "story",
    "lang": "de",
-   "url": "werbung/snap-chronik/story-de-1080x1920-e9f6ae03.jpg",
-   "thumb": "werbung/snap-chronik/story-de-1080x1920-e9f6ae03_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 109344
-  },
-  {
-   "app": "snap-chronik",
-   "type": "story",
-   "lang": "de",
    "url": "werbung/snap-chronik/03-sc-story-a-de-257440ac.jpg",
    "thumb": "werbung/snap-chronik/03-sc-story-a-de-257440ac_t.jpg",
    "w": 810,
@@ -2252,16 +2031,6 @@
    "app": "snap-chronik",
    "type": "feed",
    "lang": "de",
-   "url": "werbung/snap-chronik/06-flondy-apps-de-1080x1350-64e8550a.jpg",
-   "thumb": "werbung/snap-chronik/06-flondy-apps-de-1080x1350-64e8550a_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 205325
-  },
-  {
-   "app": "snap-chronik",
-   "type": "feed",
-   "lang": "de",
    "url": "werbung/snap-chronik/04-karte-de-1080x1350-3aef8235.jpg",
    "thumb": "werbung/snap-chronik/04-karte-de-1080x1350-3aef8235_t.jpg",
    "w": 1080,
@@ -2292,16 +2061,6 @@
    "app": "sound-wave",
    "type": "story",
    "lang": "de",
-   "url": "werbung/sound-wave/story-de-1080x1920-4110caa8.jpg",
-   "thumb": "werbung/sound-wave/story-de-1080x1920-4110caa8_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 112350
-  },
-  {
-   "app": "sound-wave",
-   "type": "story",
-   "lang": "de",
    "url": "werbung/sound-wave/05-sw-story-a-de-bf9ff21e.jpg",
    "thumb": "werbung/sound-wave/05-sw-story-a-de-bf9ff21e_t.jpg",
    "w": 810,
@@ -2317,16 +2076,6 @@
    "w": 810,
    "h": 1440,
    "bytes": 184394
-  },
-  {
-   "app": "sound-wave",
-   "type": "story",
-   "lang": "en",
-   "url": "werbung/sound-wave/story-en-1080x1920-ba2878cc.jpg",
-   "thumb": "werbung/sound-wave/story-en-1080x1920-ba2878cc_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 108389
   },
   {
    "app": "sound-wave",
@@ -2349,16 +2098,6 @@
    "h": 720,
    "dur": 60.0,
    "bytes": 2120019
-  },
-  {
-   "app": "sound-wave",
-   "type": "feed",
-   "lang": "en",
-   "url": "werbung/sound-wave/01-uebersicht-en-1080x1350-404867da.jpg",
-   "thumb": "werbung/sound-wave/01-uebersicht-en-1080x1350-404867da_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 196109
   },
   {
    "app": "sound-wave",
@@ -2402,37 +2141,6 @@
   },
   {
    "app": "velvet-hearts",
-   "type": "story",
-   "lang": "de",
-   "url": "werbung/velvet-hearts/story-de-1080x1920-20e4b852.jpg",
-   "thumb": "werbung/velvet-hearts/story-de-1080x1920-20e4b852_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 116250
-  },
-  {
-   "app": "velvet-hearts",
-   "type": "story",
-   "lang": "en",
-   "url": "werbung/velvet-hearts/story-en-1080x1920-526b1a1e.jpg",
-   "thumb": "werbung/velvet-hearts/story-en-1080x1920-526b1a1e_t.jpg",
-   "w": 810,
-   "h": 1440,
-   "bytes": 117951
-  },
-  {
-   "app": "velvet-hearts",
-   "type": "video",
-   "lang": "en",
-   "url": "werbung/velvet-hearts/video-plakate-en-1080x1350-4b908207.mp4",
-   "thumb": "werbung/velvet-hearts/video-plakate-en-1080x1350-4b908207.jpg",
-   "w": 1024,
-   "h": 1280,
-   "dur": 25.0,
-   "bytes": 1761626
-  },
-  {
-   "app": "velvet-hearts",
    "type": "feed",
    "lang": "de",
    "url": "werbung/velvet-hearts/00-the-luxe-collection-uebersicht-de-108-a8d91285.jpg",
@@ -2440,16 +2148,6 @@
    "w": 1080,
    "h": 1350,
    "bytes": 382473
-  },
-  {
-   "app": "velvet-hearts",
-   "type": "feed",
-   "lang": "de",
-   "url": "werbung/velvet-hearts/01-uebersicht-de-1080x1350-9a83d4a3.jpg",
-   "thumb": "werbung/velvet-hearts/01-uebersicht-de-1080x1350-9a83d4a3_t.jpg",
-   "w": 1080,
-   "h": 1350,
-   "bytes": 188479
   },
   {
    "app": "velvet-hearts",
@@ -2602,18 +2300,6 @@
    "app": "velvet-hearts",
    "type": "video",
    "lang": "de",
-   "url": "werbung/mimi/mimi-velvet-hearts-283edecd.mp4",
-   "thumb": "werbung/mimi/mimi-velvet-hearts-283edecd.jpg",
-   "w": 720,
-   "h": 1280,
-   "dur": 10.0,
-   "bytes": 2397327,
-   "katze": "gemini"
-  },
-  {
-   "app": "velvet-hearts",
-   "type": "video",
-   "lang": "de",
    "url": "werbung/mimi/mimi-velvet-hearts-e3fb4932.mp4",
    "thumb": "werbung/mimi/mimi-velvet-hearts-e3fb4932.jpg",
    "w": 720,
@@ -2632,30 +2318,6 @@
    "h": 1280,
    "dur": 10.0,
    "bytes": 1591239,
-   "katze": "gemini"
-  },
-  {
-   "app": "snap-chronik",
-   "type": "video",
-   "lang": "de",
-   "url": "werbung/mimi/mimi-snap-chronik-4a9f1b3c.mp4",
-   "thumb": "werbung/mimi/mimi-snap-chronik-4a9f1b3c.jpg",
-   "w": 720,
-   "h": 1280,
-   "dur": 10.0,
-   "bytes": 1800842,
-   "katze": "gemini"
-  },
-  {
-   "app": "snap-chronik",
-   "type": "video",
-   "lang": "de",
-   "url": "werbung/mimi/mimi-snap-chronik-abf4c8ac.mp4",
-   "thumb": "werbung/mimi/mimi-snap-chronik-abf4c8ac.jpg",
-   "w": 720,
-   "h": 1280,
-   "dur": 10.0,
-   "bytes": 2838217,
    "katze": "gemini"
   },
   {
@@ -10626,6 +10288,86 @@
    "w": 1024,
    "h": 500,
    "bytes": 72133
+  },
+  {
+   "app": "my-notes",
+   "type": "feature",
+   "lang": "de",
+   "url": "werbung/my-notes/box-vorstellungsgrafik-de-1024x500-e4b51fc6.jpg",
+   "thumb": "werbung/my-notes/box-vorstellungsgrafik-de-1024x500-e4b51fc6_t.jpg",
+   "w": 1024,
+   "h": 500,
+   "bytes": 60233
+  },
+  {
+   "app": "my-notes",
+   "type": "feature",
+   "lang": "en",
+   "url": "werbung/my-notes/box-vorstellungsgrafik-en-1024x500-21f4128f.jpg",
+   "thumb": "werbung/my-notes/box-vorstellungsgrafik-en-1024x500-21f4128f_t.jpg",
+   "w": 1024,
+   "h": 500,
+   "bytes": 58602
+  },
+  {
+   "app": "diskatlas",
+   "type": "feature",
+   "lang": "de",
+   "url": "werbung/diskatlas/box-vorstellungsgrafik-de-1024x500-8311b237.jpg",
+   "thumb": "werbung/diskatlas/box-vorstellungsgrafik-de-1024x500-8311b237_t.jpg",
+   "w": 1024,
+   "h": 500,
+   "bytes": 59216
+  },
+  {
+   "app": "diskatlas",
+   "type": "feature",
+   "lang": "en",
+   "url": "werbung/diskatlas/box-vorstellungsgrafik-en-1024x500-ee1dc90d.jpg",
+   "thumb": "werbung/diskatlas/box-vorstellungsgrafik-en-1024x500-ee1dc90d_t.jpg",
+   "w": 1024,
+   "h": 500,
+   "bytes": 58568
+  },
+  {
+   "app": "gx-launcher",
+   "type": "feature",
+   "lang": "de",
+   "url": "werbung/gx-launcher/box-vorstellungsgrafik-de-1024x500-3fc420dc.jpg",
+   "thumb": "werbung/gx-launcher/box-vorstellungsgrafik-de-1024x500-3fc420dc_t.jpg",
+   "w": 1024,
+   "h": 500,
+   "bytes": 52759
+  },
+  {
+   "app": "gx-launcher",
+   "type": "feature",
+   "lang": "en",
+   "url": "werbung/gx-launcher/box-vorstellungsgrafik-en-1024x500-076f8e8d.jpg",
+   "thumb": "werbung/gx-launcher/box-vorstellungsgrafik-en-1024x500-076f8e8d_t.jpg",
+   "w": 1024,
+   "h": 500,
+   "bytes": 51429
+  },
+  {
+   "app": "live-wallpapers",
+   "type": "feature",
+   "lang": "de",
+   "url": "werbung/live-wallpapers/box-vorstellungsgrafik-de-1024x500-f19f3caa.jpg",
+   "thumb": "werbung/live-wallpapers/box-vorstellungsgrafik-de-1024x500-f19f3caa_t.jpg",
+   "w": 1024,
+   "h": 500,
+   "bytes": 56698
+  },
+  {
+   "app": "live-wallpapers",
+   "type": "feature",
+   "lang": "en",
+   "url": "werbung/live-wallpapers/box-vorstellungsgrafik-en-1024x500-12ddee13.jpg",
+   "thumb": "werbung/live-wallpapers/box-vorstellungsgrafik-en-1024x500-12ddee13_t.jpg",
+   "w": 1024,
+   "h": 500,
+   "bytes": 54907
   }
  ]
 }

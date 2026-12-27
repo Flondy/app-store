@@ -1,0 +1,198 @@
+{
+ "hinweis": "Aus der Bibliothek genommen, weil die Aussage überholt ist (zum Beispiel „Bald bei Google Play“). Bei Bedarf neu erstellen.",
+ "items": [
+  {
+   "app": "alltags-kompass",
+   "type": "feed",
+   "lang": "de",
+   "url": "werbung/alltags-kompass/pc01-uebersicht-de-1080x1350-c87d58c9.jpg"
+  },
+  {
+   "app": "app-vault",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/app-vault/story-de-1080x1920-1782fa7e.jpg"
+  },
+  {
+   "app": "app-vault",
+   "type": "story",
+   "lang": "en",
+   "url": "werbung/app-vault/story-en-1080x1920-faa0a2a7.jpg"
+  },
+  {
+   "app": "app-vault",
+   "type": "feed",
+   "lang": "de",
+   "url": "werbung/app-vault/01-uebersicht-de-1080x1350-a14e4297.jpg"
+  },
+  {
+   "app": "fachkunde",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/fachkunde/story-de-1080x1920-14dbf77d.jpg"
+  },
+  {
+   "app": "fachkunde",
+   "type": "story",
+   "lang": "en",
+   "url": "werbung/fachkunde/story-en-1080x1920-2c8b706a.jpg"
+  },
+  {
+   "app": "fachkunde",
+   "type": "video",
+   "lang": "en",
+   "url": "werbung/fachkunde/video-plakate-en-1080x1350-969dcc68.mp4"
+  },
+  {
+   "app": "fachkunde",
+   "type": "feed",
+   "lang": "de",
+   "url": "werbung/fachkunde/01-uebersicht-de-1080x1350-4344b78c.jpg"
+  },
+  {
+   "app": "fachkunde",
+   "type": "feed",
+   "lang": "en",
+   "url": "werbung/fachkunde/01-uebersicht-en-1080x1350-d5dac5aa.jpg"
+  },
+  {
+   "app": "hexora",
+   "type": "feed",
+   "lang": "de",
+   "url": "werbung/hexora/01-uebersicht-de-1080x1350-9972caa1.jpg"
+  },
+  {
+   "app": "hexora",
+   "type": "feed",
+   "lang": "en",
+   "url": "werbung/hexora/01-uebersicht-en-1080x1350-8385c9a8.jpg"
+  },
+  {
+   "app": "live-wallpapers",
+   "type": "story",
+   "lang": "en",
+   "url": "werbung/live-wallpapers/story-en-1080x1920-7e201133.jpg"
+  },
+  {
+   "app": "live-wallpapers",
+   "type": "feed",
+   "lang": "de",
+   "url": "werbung/live-wallpapers/instagram-karussell-5-1080x1350-de-cb599a48.jpg"
+  },
+  {
+   "app": "live-wallpapers",
+   "type": "feed",
+   "lang": "de",
+   "url": "werbung/live-wallpapers/karussell-5-cta-de-1080x1350-75ec31fe.jpg"
+  },
+  {
+   "app": "live-wallpapers",
+   "type": "feed",
+   "lang": "en",
+   "url": "werbung/live-wallpapers/karussell-5-cta-en-1080x1350-43fd63cc.jpg"
+  },
+  {
+   "app": "my-notes",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/my-notes/story-de-1080x1920-e44b2a43.jpg"
+  },
+  {
+   "app": "my-notes",
+   "type": "story",
+   "lang": "en",
+   "url": "werbung/my-notes/story-en-1080x1920-4d65e578.jpg"
+  },
+  {
+   "app": "my-notes",
+   "type": "feed",
+   "lang": "de",
+   "url": "werbung/my-notes/01-uebersicht-de-1080x1350-241fc914.jpg"
+  },
+  {
+   "app": "my-notes",
+   "type": "feature",
+   "lang": "de",
+   "url": "werbung/my-notes/play-vorstellungsgrafik-de-1024x500-1ea84c7d.jpg"
+  },
+  {
+   "app": "my-notes",
+   "type": "feature",
+   "lang": "en",
+   "url": "werbung/my-notes/play-vorstellungsgrafik-en-1024x500-85ab2bdc.jpg"
+  },
+  {
+   "app": "snap-chronik",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/snap-chronik/story-de-1080x1920-e9f6ae03.jpg"
+  },
+  {
+   "app": "snap-chronik",
+   "type": "feed",
+   "lang": "de",
+   "url": "werbung/snap-chronik/06-flondy-apps-de-1080x1350-64e8550a.jpg"
+  },
+  {
+   "app": "sound-wave",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/sound-wave/story-de-1080x1920-4110caa8.jpg"
+  },
+  {
+   "app": "sound-wave",
+   "type": "story",
+   "lang": "en",
+   "url": "werbung/sound-wave/story-en-1080x1920-ba2878cc.jpg"
+  },
+  {
+   "app": "sound-wave",
+   "type": "feed",
+   "lang": "en",
+   "url": "werbung/sound-wave/01-uebersicht-en-1080x1350-404867da.jpg"
+  },
+  {
+   "app": "velvet-hearts",
+   "type": "story",
+   "lang": "de",
+   "url": "werbung/velvet-hearts/story-de-1080x1920-20e4b852.jpg"
+  },
+  {
+   "app": "velvet-hearts",
+   "type": "story",
+   "lang": "en",
+   "url": "werbung/velvet-hearts/story-en-1080x1920-526b1a1e.jpg"
+  },
+  {
+   "app": "velvet-hearts",
+   "type": "video",
+   "lang": "en",
+   "url": "werbung/velvet-hearts/video-plakate-en-1080x1350-4b908207.mp4"
+  },
+  {
+   "app": "velvet-hearts",
+   "type": "feed",
+   "lang": "de",
+   "url": "werbung/velvet-hearts/01-uebersicht-de-1080x1350-9a83d4a3.jpg"
+  },
+  {
+   "app": "velvet-hearts",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-velvet-hearts-283edecd.mp4"
+  },
+  {
+   "app": "snap-chronik",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-snap-chronik-4a9f1b3c.mp4"
+  },
+  {
+   "app": "snap-chronik",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-snap-chronik-abf4c8ac.mp4"
+  }
+ ],
+ "stand": "2026-12-27"
+}

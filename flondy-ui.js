@@ -119,7 +119,7 @@
         btn.after(pop);
         btn.setAttribute('aria-expanded', 'false');
         btn.addEventListener('click', function (e) { e.stopPropagation(); render(); pop.hidden = !pop.hidden; btn.setAttribute('aria-expanded', String(!pop.hidden)); });
-        pop.addEventListener('click', function (e) { var b = e.target.closest('[data-skin-id]'); if (!b) return; apply(b.dataset.skinId); render(); });
+        pop.addEventListener('click', function (e) { e.stopPropagation(); /* bleibt offen, damit man in Ruhe ausprobieren kann */ var b = e.target.closest('[data-skin-id]'); if (!b) return; apply(b.dataset.skinId); render(); });
         document.addEventListener('click', function (e) { if (!pop.hidden && !pop.contains(e.target) && e.target !== btn) { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); } });
         document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) { pop.hidden = true; btn.focus(); } });
       }

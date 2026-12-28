@@ -39,7 +39,7 @@ canvas.fv-sparks{position:fixed;inset:0;z-index:9000;pointer-events:none}
 .fv-g-symbole{grid-template-columns:repeat(auto-fill,minmax(calc(132px*var(--vs,1)),1fr));gap:18px 12px}
 .fv-g-kanaele{grid-template-columns:repeat(auto-fill,minmax(min(100%,calc(330px*var(--vs,1))),1fr));gap:24px 20px}
 .fv-g-liste{grid-template-columns:repeat(auto-fill,minmax(min(100%,560px),1fr));gap:12px}
-.fv-cell{position:relative;min-width:0;animation:fvin .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--n)*24ms)}
+.fv-cell{position:relative;min-width:0;animation:fvin .55s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--n)*24ms)}
 @keyframes fvin{from{opacity:0;transform:translateY(22px) scale(.95)}}
 .fv-tilt{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s;transform-style:flat}
 .fv-tilt.hot{transition:transform .08s linear,box-shadow .3s}
@@ -220,6 +220,8 @@ canvas.fv-sparks{position:fixed;inset:0;z-index:9000;pointer-events:none}
 :root[data-card="glass"] .fv-cell::before{content:"";position:absolute;z-index:0;width:76%;aspect-ratio:1;left:-8%;top:-10%;border-radius:50%;background:radial-gradient(circle,var(--c),transparent 68%);opacity:.75;pointer-events:none}
 :root[data-card="glass"] .fv-cell::after{content:"";position:absolute;z-index:0;width:58%;aspect-ratio:1;right:0;bottom:-10%;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--c) 45%,var(--g2,#22d3ee)),transparent 68%);opacity:.6;pointer-events:none}
 :root[data-card="glass"] .fv-g-wand .fv-cell::before,:root[data-card="glass"] .fv-g-wand .fv-cell::after,:root[data-card="glass"] .fv-g-symbole .fv-cell::before,:root[data-card="glass"] .fv-g-symbole .fv-cell::after,:root[data-card="glass"] .fv-g-kanaele .fv-cell::before,:root[data-card="glass"] .fv-g-kanaele .fv-cell::after{display:none}
+:root[data-card="glass"] .fv-g-liste .fv-cell::before{width:230px;left:-34px;top:calc(50% - 115px);opacity:.62}
+:root[data-card="glass"] .fv-g-liste .fv-cell::after{width:210px;right:-20px;bottom:calc(50% - 105px);opacity:.42}
 :root[data-card="glass"][data-fx="on"] .fv-cell::before{animation:fvin .55s both,fvdrift 9s steps(130) infinite alternate;animation-delay:calc(var(--n)*24ms),calc(var(--i)*-1.3s)}
 :root[data-card="glass"][data-fx="on"] .fv-cell::after{animation:fvdrift2 11s steps(150) infinite alternate;animation-delay:calc(var(--i)*-1.7s)}
 @keyframes fvdrift{to{translate:34% 26%}}

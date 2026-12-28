@@ -1,6 +1,6 @@
 {
- "version": 13,
- "updated": "2026-12-27",
+ "version": 14,
+ "updated": "2026-12-28",
  "base": "https://flondy.github.io/app-store/",
  "items": [
   {
@@ -10061,6 +10061,126 @@
    "w": 1024,
    "h": 500,
    "bytes": 54907
+  },
+  {
+   "app": "basketball-pro",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-basketball-pro-8b26df7c.mp4",
+   "thumb": "werbung/mimi/mimi-basketball-pro-8b26df7c.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1926114,
+   "katze": "flow"
+  },
+  {
+   "app": "check-your-love",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-check-your-love-cadc3df6.mp4",
+   "thumb": "werbung/mimi/mimi-check-your-love-cadc3df6.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1455922,
+   "katze": "flow"
+  },
+  {
+   "app": "hexora",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-hexora-6490855f.mp4",
+   "thumb": "werbung/mimi/mimi-hexora-6490855f.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1651265,
+   "katze": "flow"
+  },
+  {
+   "app": "dayora",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-dayora-a254c37e.mp4",
+   "thumb": "werbung/mimi/mimi-dayora-a254c37e.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1386939,
+   "katze": "flow"
+  },
+  {
+   "app": "lingo",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-lingo-05c200f9.mp4",
+   "thumb": "werbung/mimi/mimi-lingo-05c200f9.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 2115624,
+   "katze": "flow"
+  },
+  {
+   "app": "my-notes",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-my-notes-5d6bc640.mp4",
+   "thumb": "werbung/mimi/mimi-my-notes-5d6bc640.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1652747,
+   "katze": "flow"
+  },
+  {
+   "app": "screenshot-sorting-pro",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-screenshot-sorting-pro-6a2de8a5.mp4",
+   "thumb": "werbung/mimi/mimi-screenshot-sorting-pro-6a2de8a5.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1728506,
+   "katze": "flow"
+  },
+  {
+   "app": "velvet-hearts",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-velvet-hearts-9e4c4be5.mp4",
+   "thumb": "werbung/mimi/mimi-velvet-hearts-9e4c4be5.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1640567,
+   "katze": "flow"
+  },
+  {
+   "app": "wembi",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-wembi-4b74b6e4.mp4",
+   "thumb": "werbung/mimi/mimi-wembi-4b74b6e4.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1388112,
+   "katze": "flow"
+  },
+  {
+   "app": "fachkunde",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-fachkunde-7873e638.mp4",
+   "thumb": "werbung/mimi/mimi-fachkunde-7873e638.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1702266,
+   "katze": "flow"
   }
  ]
 }

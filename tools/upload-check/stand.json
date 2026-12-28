@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 00:20",
+ "stand": "28.12.2026, 01:55",
  "quelle": "Partner Center und Google Play direkt geprüft, Pakete auf dem PC gezählt",
  "zuerst": [
   {
@@ -12,45 +12,13 @@
    "p": "Google Play Console\\Flondy Hub\\Microsoft Store\\V2.0.0\\Flondy-Hub-2.0.0.msix"
   },
   {
-   "i": "dayora",
-   "n": "Dayora Studio 1.9.0 absenden",
-   "w": "Microsoft Store",
-   "t": "Paket und Texte liegen fertig im Entwurf (seit 18.12.). Im Store ist noch 1.6.0.",
-   "l": "https://partner.microsoft.com/de-de/dashboard/products/9NKJDKXJZT6W/overview",
-   "ln": "Entwurf öffnen"
-  },
-  {
-   "i": "live-wallpapers",
-   "n": "Live Wallpaper Studio 1.6.1 absenden",
-   "w": "Microsoft Store",
-   "t": "Paket liegt fertig im Entwurf (seit 11.12.). Im Store ist noch 1.6.0.",
-   "l": "https://partner.microsoft.com/de-de/dashboard/products/9NL454V88VHW/overview",
-   "ln": "Entwurf öffnen"
-  },
-  {
-   "i": "ema-mind",
-   "n": "EMA Mind 1.7.0 absenden",
-   "w": "Microsoft Store",
-   "t": "Paket und Texte liegen fertig im Entwurf (seit 18.12.). Im Store ist noch 1.6.0.",
-   "l": "https://partner.microsoft.com/de-de/dashboard/products/9PP8XZMQGZQN/overview",
-   "ln": "Entwurf öffnen"
-  },
-  {
    "i": "tresor-pro",
-   "n": "Tresor Pro zum ersten Mal absenden",
+   "n": "Tresor Pro: Paket 1.2.0 hineinziehen",
    "w": "Microsoft Store",
-   "t": "Alle Bereiche sind vollständig, drin ist 1.1.0. Am besten vorher das neuere Paket 1.2.0 hineinziehen.",
-   "l": "https://partner.microsoft.com/de-de/dashboard/products/9N05Q7V4TV9Z/overview",
-   "ln": "Entwurf öffnen",
+   "t": "Der Entwurf enthält noch 1.1.0, die Texte beschreiben aber 1.2.0 (2FA-Codes, Papierkorb, eigene Felder). Zieh das neue Paket hinein und speichere, dann kann die App abgesendet werden.",
+   "l": "https://partner.microsoft.com/de-de/dashboard/products/9N05Q7V4TV9Z/submissions/1152921505702609880/packages",
+   "ln": "Pakete öffnen",
    "p": "Google Play Console\\Tresor Pro\\Microsoft Store\\V1.2.0\\TresorPro_1.2.0.0_x64.msix"
-  },
-  {
-   "i": "riff",
-   "n": "Riff: altes Paket 1.4.1 entfernen, neu absenden",
-   "w": "Microsoft Store",
-   "t": "Microsoft konnte das alte Paket nicht signieren (Fehler 0x800700C1). 1.9.0 liegt schon im Entwurf und ist geprüft in Ordnung. Nur 1.4.1 aus den Paketen löschen.",
-   "l": "https://partner.microsoft.com/de-de/dashboard/products/9N3MB83Q82F7/overview",
-   "ln": "Entwurf öffnen"
   },
   {
    "i": "mimis-welt",
@@ -85,10 +53,10 @@
    "i": "dayora",
    "ms": {
     "id": "9NKJDKXJZT6W",
-    "st": "senden",
+    "st": "pruefung",
     "live": "1.6.0",
     "pc": "1.9.0",
-    "tun": "nur noch absenden"
+    "tun": "am 28.12. eingereicht, Microsoft prüft (Stunden bis 3 Werktage)"
    },
    "gp": {
     "p": "dev.flondy.dayora",
@@ -103,10 +71,10 @@
    "i": "live-wallpapers",
    "ms": {
     "id": "9NL454V88VHW",
-    "st": "senden",
+    "st": "pruefung",
     "live": "1.6.0",
     "pc": "1.6.1",
-    "tun": "nur noch absenden"
+    "tun": "am 28.12. eingereicht, Microsoft prüft (Stunden bis 3 Werktage)"
    },
    "gp": {
     "p": "dev.flondy.wallpapers",
@@ -121,10 +89,10 @@
    "i": "ema-mind",
    "ms": {
     "id": "9PP8XZMQGZQN",
-    "st": "senden",
+    "st": "pruefung",
     "live": "1.6.0",
     "pc": "1.7.0",
-    "tun": "nur noch absenden"
+    "tun": "am 28.12. eingereicht, Microsoft prüft (Stunden bis 3 Werktage)"
    },
    "gp": {
     "p": "dev.flondy.emamind",
@@ -141,7 +109,7 @@
     "id": "9N05Q7V4TV9Z",
     "st": "senden",
     "pc": "1.2.0",
-    "tun": "alles vollständig, noch nie abgesendet",
+    "tun": "Paket 1.2.0 hineinziehen, dann absenden (im Entwurf liegt noch 1.1.0)",
     "pfad": "Google Play Console\\Tresor Pro\\Microsoft Store\\V1.2.0\\TresorPro_1.2.0.0_x64.msix"
    },
    "gp": {
@@ -158,9 +126,9 @@
    "ms": {
     "id": "9NW0CJGS0V7D",
     "st": "abgelehnt",
-    "pc": "1.8.0",
-    "tun": "Microsoft lehnt die Berechtigung „unvirtualizedResources“ ab (21.12.). Entweder ohne sie bauen oder die Fragen aus dem Bericht einzeln beantworten. 1.8.0 mit dem Komplett-Look liegt als Setup und Portable bereit, ein Store-Paket folgt nach dieser Entscheidung.",
-    "pfad": "Google Play Console\\Desk Forge\\Release Builds\\V1.8.0\\Desk Forge 1.8.0 Setup.exe"
+    "pc": "1.8.1",
+    "tun": "Microsoft lehnt die Berechtigung „unvirtualizedResources“ ab (21.12.). Entweder ohne sie bauen oder die Fragen aus dem Bericht einzeln beantworten. 1.8.1 mit dem Komplett-Look liegt als Setup und Portable bereit, ein Store-Paket folgt nach dieser Entscheidung.",
+    "pfad": "Google Play Console\\Desk Forge\\Release Builds\\V1.8.1\\Desk Forge 1.8.1 Setup.exe"
    },
    "gp": {
     "p": "dev.flondy.deskforge",
@@ -175,9 +143,9 @@
    "i": "riff",
    "ms": {
     "id": "9N3MB83Q82F7",
-    "st": "abgelehnt",
+    "st": "pruefung",
     "pc": "1.9.0",
-    "tun": "altes Paket 1.4.1 im Entwurf löschen, dann erneut absenden"
+    "tun": "am 28.12. eingereicht, Microsoft prüft (Stunden bis 3 Werktage)"
    },
    "gp": {
     "p": "dev.flondy.riff",

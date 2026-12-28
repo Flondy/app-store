@@ -51,7 +51,8 @@ img{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:10px}
-.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.wrap{width:calc(100% - 2*var(--rand));margin-inline:auto}
+:root{--rand:clamp(16px,2.6vw,72px)} /* am PC immer die ganze Breite, kein max-width um den Inhalt */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* header */
@@ -97,12 +98,13 @@ button{font:inherit;color:inherit}
 .fnav:hover{background:var(--brand);color:var(--on-brand)}
 .fnav[hidden]{display:none}.fnav.prev{left:-14px}.fnav.next{right:-14px}
 @keyframes glow{0%,100%{box-shadow:0 0 10px -2px var(--brand)}50%{box-shadow:0 0 26px 2px var(--brand)}}
-.fcard .big{position:absolute;right:-30px;top:30px;width:230px;height:230px;border-radius:52px;rotate:-10deg;box-shadow:0 30px 60px -20px rgb(0 0 0 / .55);z-index:-1;transition:rotate .5s cubic-bezier(.2,.8,.2,1),translate .5s cubic-bezier(.2,.8,.2,1)}
+.fcard .big{position:absolute;right:-30px;top:30px;width:230px;height:230px;border-radius:23%;rotate:-10deg;box-shadow:0 30px 60px -20px rgb(0 0 0 / .55);z-index:-2;transition:rotate .5s cubic-bezier(.2,.8,.2,1),translate .5s cubic-bezier(.2,.8,.2,1)}
 .fcard:hover .big,.fcard:focus-visible .big{rotate:-4deg;translate:-8px -6px}
 .fcard .kick{font:600 14px var(--body);opacity:.9;display:flex;gap:8px;align-items:center}
 .fcard .kick i{font-style:normal;background:rgb(255 255 255 / .2);padding:4px 10px;border-radius:999px;backdrop-filter:blur(6px)}
-.fcard .h{display:block;font:800 clamp(30px,4vw,40px)/1 var(--display);letter-spacing:-.03em;margin:0 0 8px;max-width:11ch;text-shadow:0 2px 20px rgb(0 0 0 / .25)}
-.fcard .p{display:block;margin:0 0 16px;max-width:30ch;opacity:.92}
+.fcard .h{display:block;font:800 clamp(30px,4vw,40px)/1 var(--display);letter-spacing:-.03em;margin:0 0 8px;max-width:11ch;text-shadow:0 2px 4px rgb(0 0 0 / .35),0 2px 26px rgb(0 0 0 / .55)}
+.fcard::after{content:"";position:absolute;inset:auto 0 0;height:62%;z-index:-1;background:linear-gradient(transparent,color-mix(in srgb,var(--c) 30%,#000 70%));opacity:.72}
+.fcard .p{display:block;margin:0 0 16px;max-width:30ch;opacity:.95;text-shadow:0 1px 10px rgb(0 0 0 / .45)}
 .fcard .plats{display:flex;gap:8px;flex-wrap:wrap}
 .chip{display:inline-flex;align-items:center;gap:6px;font:600 13px var(--body);padding:6px 11px;border-radius:999px;background:rgb(0 0 0 / .28);color:#fff}
 .chip svg{width:14px;height:14px}
@@ -113,33 +115,8 @@ button{font:inherit;color:inherit}
 .support h2{margin:0 0 6px;font:800 28px/1.1 var(--display);letter-spacing:-.025em}
 .support p{margin:0;color:var(--soft);max-width:56ch}
 .support .cta{margin:0}
-.view{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex-shrink:0}
-.view button{border:0;background:transparent;padding:7px 12px;cursor:pointer;color:var(--soft);font-weight:700;font-size:13px}
-.view button[aria-pressed="true"]{background:var(--sunk);color:var(--ink)}
 .tabbar{display:flex;align-items:center;gap:12px}
 .tabbar .tabs{flex:1;min-width:0}
-.rows.tiles{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
-.rows.tiles .row{grid-template-columns:1fr;justify-items:center;text-align:center;border:1px solid var(--line);border-radius:var(--r-l);padding:16px 12px;background:var(--surface);transition:transform .25s,box-shadow .25s}
-.rows.tiles .row:hover{transform:translateY(-3px);box-shadow:0 0 0 2px var(--brand),0 10px 30px -12px var(--brand)}
-.rows.tiles .row img{width:84px;height:84px;border-radius:20px}
-.rows.tiles .row .meta{justify-content:center}
-
-/* shelves */
-.shelf{padding:26px 0 8px;border-top:1px solid var(--line);margin-top:10px}
-.shelf-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:10px}
-.shelf h2{font:700 28px/1.1 var(--display);letter-spacing:-.025em;margin:0}
-.shelf-h p{margin:0;color:var(--soft);font-size:15px}
-.rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));column-gap:28px}
-.row{display:grid;grid-template-columns:72px 1fr auto;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;text-align:left;width:100%}
-.row img{width:72px;height:72px;border-radius:17px;box-shadow:var(--shadow);background:var(--sunk)}
-.row .t{display:block;margin:0;font:700 17px/1.2 var(--body);letter-spacing:-.01em}
-.row .sub{margin:3px 0 0;color:var(--soft);font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.row .meta{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
-.tag{font:600 12px var(--body);padding:3px 8px;border-radius:6px;background:var(--sunk);color:var(--soft)}
-.tag.ios{color:var(--ink)}
-.tag.dev{background:transparent;border:1px dashed var(--line)}
-.get{font:700 14px var(--body);background:var(--sunk);color:var(--brand-ink);border-radius:999px;padding:8px 16px;white-space:nowrap}
-.row:hover .get{background:var(--brand);color:var(--on-brand)}
 .empty{padding:40px 0;color:var(--soft);font-size:17px}
 .empty button{border:0;background:none;color:var(--brand-ink);font-weight:700;cursor:pointer;text-decoration:underline;padding:0}
 
@@ -158,17 +135,7 @@ footer{padding:56px 0 40px;color:var(--soft);font-size:14px}
 .foot a{text-decoration:none}
 .foot a:hover{color:var(--ink);text-decoration:underline}
 
-/* detail sheet */
-dialog{border:0;padding:0;background:var(--surface);color:var(--ink);width:min(640px,100% - 24px);max-height:min(88vh,860px);border-radius:var(--r-xl);box-shadow:0 40px 120px -20px rgb(0 0 0 / .55)}
-dialog::backdrop{background:rgb(4 8 5 / .55);backdrop-filter:blur(4px)}
-dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
-@keyframes sheet{from{opacity:0;transform:translateY(24px) scale(.98)}}
-.d-head{position:relative;padding:28px 28px 22px;display:grid;grid-template-columns:112px 1fr;gap:20px;align-items:center;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 22%,transparent),transparent)}
-.d-head img{width:112px;height:112px;border-radius:26px;box-shadow:0 18px 40px -16px color-mix(in srgb,var(--c) 70%,#000)}
-.d-head h2{margin:0;font:800 30px/1.05 var(--display);letter-spacing:-.03em}
-.d-head p{margin:6px 0 0;color:var(--soft)}
-.x{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;border:0;background:var(--sunk);cursor:pointer;font-size:20px;line-height:1}
-.d-body{padding:0 28px 28px}
+/* Knöpfe */
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
 .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:700 15px var(--body);padding:12px 18px;border-radius:14px;background:var(--ink);color:var(--paper)}
 .btn svg{width:20px;height:20px}
@@ -176,34 +143,34 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
 .btn span{line-height:1.1}
 .btn.ghost{background:var(--sunk);color:var(--ink)}
 .btn.brand{background:var(--brand);color:var(--on-brand)}
-.d-body h3{font:700 15px var(--body);margin:20px 0 8px;color:var(--soft)}
-.d-body p{margin:0}
-.d-body ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
-.d-body li{display:grid;grid-template-columns:22px 1fr;gap:6px}
-.d-body li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);margin-top:8px}
-.note{margin-top:18px!important;padding:12px 14px;border-radius:12px;background:var(--sunk);font-size:14px;color:var(--soft)}
-.links{display:flex;gap:16px;flex-wrap:wrap;margin-top:20px;font-size:14px}
-.links a{color:var(--soft)}
-.links a:hover{color:var(--ink)}
-
+@media (min-width:1041px){
+  .search{max-width:min(46vw,760px)}
+  .intro{flex-wrap:nowrap;padding:22px 0 14px}
+  .intro h1{max-width:none;font-size:clamp(42px,3.7vw,92px)}
+  .intro p{max-width:40ch;padding-bottom:6px}
+  .support p{max-width:100ch}
+}
+/* ab hier passen alle Karten nebeneinander, kein seitliches Scrollen */
+@media (min-width:1500px){
+  .feat{grid-auto-flow:row;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible;padding-bottom:10px}
+  .fcard{min-height:400px}
+  .fcard .big{right:-20px;top:48px;width:clamp(160px,9.4vw,290px);height:clamp(160px,9.4vw,290px)}
+  .fcard .h{font-size:clamp(30px,2vw,48px)}
+}
+@media (min-width:2200px){.fcard{min-height:500px}}
 @media (max-width:1040px){.feat{grid-auto-columns:46%}}
 @media (max-width:760px){
   .top-in{height:auto;padding:12px 0;flex-wrap:wrap}
   .search{order:3;flex-basis:100%;max-width:none}
   .tools{margin-left:auto}
-  .rows{grid-template-columns:1fr}
+  .brand small{display:none}
   .band{grid-template-columns:1fr}
   .support{grid-template-columns:1fr;padding:24px}
   .fnav{display:none}
   .band a{border-right:0;border-bottom:1px solid var(--line)}
   .feat{grid-auto-columns:86%}
-  .shelf-h{flex-direction:column;gap:2px}
   .fcard{min-height:320px}
-  .fcard .big{width:180px;height:180px;border-radius:42px;right:-24px}
-  .d-head{grid-template-columns:84px 1fr;padding:24px 20px 18px}
-  .d-head img{width:84px;height:84px;border-radius:20px}
-  .d-head h2{font-size:24px}
-  .d-body{padding:0 20px 24px}
+  .fcard .big{width:180px;height:180px;right:-24px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -233,7 +200,7 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
 <div class="wrap" id="event" hidden></div>
 <main class="wrap">
   <div class="tabbar"><nav class="tabs" aria-label="Kategorien" id="tabs"></nav>
-    <div class="view" role="group" aria-label="Ansicht"><button type="button" data-view="list" data-i18n="vList">Liste</button><button type="button" data-view="tiles" data-i18n="vTiles">Kacheln</button></div></div>
+    </div>
 
   <section id="today" aria-labelledby="t-today">
     <div class="intro">
@@ -247,17 +214,18 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
     </div>
   </section>
 
+  <div id="viewbar"></div>
   <div id="shelves"></div>
 
-  <section class="band" aria-label="Flondy auf allen Plattformen">
+  <section class="band fv-panel" aria-label="Flondy auf allen Plattformen">
     <a href="https://play.google.com/store/apps/dev?id=6892475632884505831" target="_blank" rel="noopener"><strong id="n-play">30</strong><h3 data-i18n="bPlay">Apps bei Google Play</h3><p data-i18n="bPlayP">Zum Entwicklerprofil Flondy Dev.</p></a>
     <a href="https://apps.apple.com/de/developer/marcel-single/id6823302676" target="_blank" rel="noopener"><strong id="n-ios">5</strong><h3 data-i18n="bIos">Apps für Apple-Geräte</h3><p data-i18n="bIosP">Zum Entwicklerprofil im App Store</p></a>
     <a href="https://apps.microsoft.com/search/publisher?name=Flondy+Dev.&amp;hl=de-DE&amp;gl=DE" target="_blank" rel="noopener"><strong id="n-ms">3</strong><h3 data-i18n="bMs">Apps für Windows</h3><p data-i18n="bMsP">Zum Publisher im Microsoft Store</p></a>
     <a href="#" data-tab="web"><strong id="n-web">2</strong><h3 data-i18n="bWeb">Apps im Browser</h3><p data-i18n="bWebP">Ohne Installation ausprobieren</p></a>
   </section>
 
-  <section class="support" id="unterstuetzen" aria-labelledby="h-sup">
-    <div><h2 id="h-sup" data-i18n="supH">Entwickler unterstützen</h2><p data-i18n="supP">Flondy Dev. ist eine Person. Alle Apps entstehen in der Freizeit. Ein Danke-Kaffee hilft, dass es weitergeht – in den Apps selbst geht das über den jeweiligen Store.</p></div>
+  <section class="support fv-panel" id="unterstuetzen" aria-labelledby="h-sup">
+    <div><h2 id="h-sup" data-i18n="supH">Entwickler unterstützen</h2><p data-i18n="supP">Flondy Dev. ist eine Person. Alle Apps entstehen in der Freizeit. Ein Danke-Kaffee hilft, dass es weitergeht. In den Apps selbst geht das über den jeweiligen Store.</p></div>
     <div class="cta">
       <a class="btn brand" href="https://www.paypal.com/paypalme/MSingle72" target="_blank" rel="noopener">☕ <span data-i18n="supPay">Danke-Kaffee (PayPal)</span></a>
       <a class="btn ghost" href="https://www.patreon.com/cw/Flondy" target="_blank" rel="noopener">Patreon</a>
@@ -289,10 +257,9 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
   </div>
 </footer>
 
-<dialog id="sheet" aria-labelledby="d-name"></dialog>
-
 <script src="apps.js"></script>
 <script src="flondy-ui.js"></script>
+<script src="flondy-views.js?v=1"></script>
 <script>
 (() => {
   const D = window.FLONDY, apps = D.apps, UI = window.FlondyUI;
@@ -302,7 +269,7 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
       todayH:'Apps für Android, iPhone und Windows.',todayP:'Die passenden Apps findest du bei Google Play, im Apple App Store und im Microsoft Store.',
       prev:'Zurück',next:'Weiter',vList:'Liste',vTiles:'Kacheln',
       bPlay:'Apps bei Google Play',bPlayP:'Zum Entwicklerprofil Flondy Dev.',bIos:'Apps für Apple-Geräte',bIosP:'Zum Entwicklerprofil im App Store',bMs:'Apps für Windows',bMsP:'Zum Publisher im Microsoft Store',bWeb:'Apps im Browser',bWebP:'Ohne Installation ausprobieren',
-      supH:'Entwickler unterstützen',supP:'Flondy Dev. ist eine Person. Alle Apps entstehen in der Freizeit. Ein Danke-Kaffee hilft, dass es weitergeht – in den Apps selbst geht das über den jeweiligen Store.',supPay:'Danke-Kaffee (PayPal)',
+      supH:'Entwickler unterstützen',supP:'Flondy Dev. ist eine Person. Alle Apps entstehen in der Freizeit. Ein Danke-Kaffee hilft, dass es weitergeht. In den Apps selbst geht das über den jeweiligen Store.',supPay:'Danke-Kaffee (PayPal)',
       contact:'Kontakt',fDonate:'Spenden (PayPal)',fDl:'Downloads (Wix)',fImp:'Impressum',fTerms:'Nutzungsbedingungen',fPriv:'Datenschutz',
       game:'Spiel',app:'App',web:'Web-App',tDisc:'Entdecken',tGames:'Spiele',tApps:'Apps',tAndroid:'Android',tWindows:'Windows',tIos:'Apple-Geräte',tWeb:'Im Browser',tDev:'Demnächst',
       sGames:'Kurze Runden, hohe Scores',sApps:'Für Alltag, Ordnung und Gesundheit',sWeb:'Sofort ausprobieren, ohne Installation',sDev:'Im Test, noch nicht im Store',
@@ -313,7 +280,7 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
       todayH:'Apps for Android, iPhone and Windows.',todayP:'Find the right apps on Google Play, the Apple App Store and the Microsoft Store.',
       prev:'Back',next:'Next',vList:'List',vTiles:'Tiles',
       bPlay:'apps on Google Play',bPlayP:'Developer page Flondy Dev.',bIos:'apps for Apple devices',bIosP:'Developer page on the App Store',bMs:'apps for Windows',bMsP:'Publisher page in Microsoft Store',bWeb:'apps in the browser',bWebP:'Try without installing',
-      supH:'Support the developer',supP:'Flondy Dev. is one person. All apps are made in spare time. A thank-you coffee helps keep it going – inside the apps this works through the app store.',supPay:'Thank-you coffee (PayPal)',
+      supH:'Support the developer',supP:'Flondy Dev. is one person. All apps are made in spare time. A thank-you coffee helps keep it going. Inside the apps this works through the app store.',supPay:'Thank-you coffee (PayPal)',
       contact:'Contact',fDonate:'Donate (PayPal)',fDl:'Downloads (Wix)',fImp:'Imprint',fTerms:'Terms of use',fPriv:'Privacy',
       game:'Game',app:'App',web:'Web app',tDisc:'Discover',tGames:'Games',tApps:'Apps',tAndroid:'Android',tWindows:'Windows',tIos:'Apple devices',tWeb:'In the browser',tDev:'Coming soon',
       sGames:'Quick rounds, high scores',sApps:'For everyday life, order and health',sWeb:'Try right away, no install',sDev:'In testing, not in the store yet',
@@ -359,9 +326,6 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
   const platformTabs = {android:'android', windows:'windows', games:'game', web:'web', apple:'ios'};
   const requestedPlatform = new URLSearchParams(location.search).get('platform');
   let tab = platformTabs[requestedPlatform] || 'all';
-  let view = 'list'; try { view = localStorage.getItem('flondy-store-view') || 'list'; } catch (e) {}
-  function setView(v){ view = v; document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v))); document.querySelectorAll('#shelves .rows').forEach(r => r.classList.toggle('tiles', v === 'tiles')); try { localStorage.setItem('flondy-store-view', v); } catch (e) {} }
-  document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
   const feat = document.getElementById('feat');
   const fstep = d => { const c = feat.querySelector('.fcard'); if (!c) return; const w = c.offsetWidth + 18, max = feat.scrollWidth - feat.clientWidth;
     let x = feat.scrollLeft + d * w; if (x > max + 4) x = 0; if (x < -4) x = max; feat.scrollTo({left:x, behavior:'smooth'}); };
@@ -373,21 +337,9 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
   $('#n-ms').textContent = apps.filter(a => a.ms).length;
   $('#n-web').textContent = apps.filter(a => a.web).length;
 
-  function tags(a){
-    const t = [];
-    if (a.play) t.push('<span class="tag">Android</span>');
-    if (a.ios) t.push('<span class="tag ios">iPhone</span>');
-    if (a.ms) t.push('<span class="tag">Windows</span>');
-    if (a.web) t.push('<span class="tag">Browser</span>');
-    if (a.status === 'dev') t.push(`<span class="tag dev">${T.inDev}</span>`);
-    return t.join('');
-  }
-  const action = a => a.status === 'dev' ? T.look : a.status === 'web' ? T.open : T.get;
-  const row = a => `<button class="row" type="button" data-app="${a.id}" aria-label="${esc(a.full)} – ${T.details}">
-      <img src="${iconOf(a)}" alt="" width="72" height="72" loading="lazy">
-      <span><span class="t">${esc(a.name)}</span><span class="sub">${esc(tx(a,'tagline'))}</span><span class="meta">${tags(a)}</span></span>
-      <span class="get" aria-hidden="true">${action(a)}</span></button>`;
-
+  const views = window.FlondyViews.create({bar:'#viewbar', box:'#shelves', page:'store', lang:L, apps, tx, cat,
+    vars:{bg:'--paper', panel:'--surface', fg:'--ink', soft:'--soft', line:'--line', brand:'--brand', ink:'--brand-ink', on:'--on-brand', display:'--display', body:'--body', rand:'--rand'},
+    empty:() => `<p class="empty">${T.noHit} „${esc($('#q').value.trim())}“. <button type="button" id="clear">${T.reset}</button></p>`});
   function renderTabs(){
     $('#tabs').innerHTML = tabs.map(t => {
       const n = t.f ? apps.filter(t.f).length : apps.length;
@@ -396,8 +348,9 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
   }
   function renderFeat(){
     $('#feat').innerHTML = apps.filter(a => a.featured).map(a => `
-      <button class="fcard" type="button" data-app="${a.id}" style="--c:${a.color}" aria-label="${esc(a.full)} – ${T.details}">
+      <button class="fcard fv-tilt" type="button" data-app="${a.id}" style="--c:${a.color}" aria-label="${esc(a.full)} · ${T.details}">
         <img class="big" src="${iconOf(a)}" alt="" width="230" height="230">
+        <i class="fv-ov"></i>
         <span class="kick"><i>${a.type==='game'?T.game:T.app} · ${esc(cat(a))}</i></span>
         <span><span class="h">${esc(a.name)}</span><span class="p">${esc(tx(a,'tagline'))}</span>
         <span class="plats">${a.play?`<span class="chip">${ico.play}Google Play</span>`:''}${a.ios?`<span class="chip">${ico.phone}Apple</span>`:''}${a.ms?`<span class="chip">${ico.win}Windows</span>`:''}${a.web?`<span class="chip">${ico.web}Browser</span>`:''}</span></span>
@@ -407,72 +360,25 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
     const q = $('#q').value.trim().toLowerCase();
     const showToday = tab === 'all' && !q;
     $('#today').hidden = !showToday;
-    let html = '';
+    const gross = tabs.find(t => t.id === tab);
     if (q) {
       const hits = apps.filter(a => [a.name,a.full,a.tagline,a.category,a.about,tx(a,'tagline'),cat(a),tx(a,'about')].join(' ').toLowerCase().includes(q));
-      html = `<section class="shelf"><div class="shelf-h"><h2>${T.results} „${esc(q)}“</h2><p>${hits.length} ${T.found}</p></div>` +
-        (hits.length ? `<div class="rows">${hits.map(row).join('')}</div>` : `<p class="empty">${T.noHit} „${esc(q)}“. <button type="button" id="clear">${T.reset}</button></p>`) + '</section>';
+      views.set([{title:`${T.results} „${$('#q').value.trim()}“`, sub:`${hits.length} ${T.found}`, apps:hits}]);
     } else if (tab === 'all') {
-      html = shelves.map(s => {
-        const list = apps.filter(tabs.find(t => t.id === s.id).f);
-        return list.length ? `<section class="shelf" aria-label="${s.title}"><div class="shelf-h"><h2>${s.title}</h2><p>${s.sub}</p></div><div class="rows">${list.map(row).join('')}</div></section>` : '';
-      }).join('');
+      views.set(shelves.map(s => ({title:s.title, sub:s.sub, apps:apps.filter(tabs.find(t => t.id === s.id).f)})));
     } else {
-      const t = tabs.find(t => t.id === tab);
-      const list = apps.filter(t.f);
-      html = `<section class="shelf"><div class="shelf-h"><h2>${t.label}</h2><p>${list.length} ${list.length===1?T.entry:T.entries}</p></div><div class="rows">${list.map(row).join('')}</div></section>`;
+      const list = apps.filter(gross.f);
+      views.set([{title:gross.label, sub:`${list.length} ${list.length===1?T.entry:T.entries}`, apps:list}]);
     }
-    $('#shelves').innerHTML = html;
-    if (view === 'tiles') document.querySelectorAll('#shelves .rows').forEach(r => r.classList.add('tiles'));
     const c = $('#clear'); if (c) c.onclick = () => { $('#q').value = ''; renderShelves(); $('#q').focus(); };
   }
   function setTab(id){ tab = id; $('#q').value=''; renderTabs(); renderShelves(); }
-
-  const sheet = $('#sheet');
-  function open(id, push = true){
-    const a = apps.find(x => x.id === id); if (!a) return;
-    const btns = [];
-    if (a.play) btns.push(`<a class="btn" href="${a.play}" target="_blank" rel="noopener">${ico.play}<span><small>${T.nowAt}</small>Google Play</span></a>`);
-    if (a.ios) btns.push(`<a class="btn" href="${a.ios}" target="_blank" rel="noopener">${ico.phone}<span><small>${T.loadIn}</small>App Store</span></a>`);
-    if (a.ms) btns.push(`<a class="btn" href="${a.ms}" target="_blank" rel="noopener">${ico.win}<span><small>${T.loadIn}</small>Microsoft Store</span></a>`);
-    if (a.web) btns.push(`<a class="btn brand" href="${a.web}" target="_blank" rel="noopener">${ico.web}<span><small>${T.noInst}</small>${T.inBrowser}</span></a>`);
-    if (a.landing) btns.push(`<a class="btn ghost" href="${a.landing}" target="_blank" rel="noopener"><span><small>${T.allAbout}</small>${T.site}</span></a>`);
-    sheet.style.setProperty('--c', a.color);
-    sheet.innerHTML = `
-      <div class="d-head" style="--c:${a.color}">
-        <img src="${iconOf(a)}" alt="${esc(a.name)} ${T.icon}" width="112" height="112">
-        <div><h2 id="d-name">${esc(a.full)}</h2><p>${typeName[a.type]} · ${esc(cat(a))}</p><div class="meta" style="display:flex;gap:6px;margin-top:10px;flex-wrap:wrap">${tags(a)}</div></div>
-        <button class="x" type="button" aria-label="${T.close}" data-close>×</button>
-      </div>
-      <div class="d-body">
-        <div class="cta">${btns.join('')}</div>
-        <p>${esc(tx(a,'about'))}</p>
-        <h3>${a.type==='game'?T.canGame:T.canApp}</h3>
-        <ul>${(tx(a,'features') || a.features).map(f => `<li>${esc(f)}</li>`).join('')}</ul>
-        ${tx(a,'note') ? `<p class="note">${esc(tx(a,'note'))}</p>` : ''}
-        <div class="links">
-          ${a.privacy ? `<a href="${a.privacy}" target="_blank" rel="noopener">${T.privacy}</a>` : ''}
-          <a href="mailto:flondy.dev@gmail.com?subject=${encodeURIComponent(a.full)}">${T.support}</a>
-          <a href="#app=${a.id}" data-share>${T.copy}</a>
-        </div>
-      </div>`;
-    if (!sheet.open) sheet.showModal();
-    if (push) history.replaceState(null, '', '#app=' + a.id);
-  }
-  function close(){ sheet.close(); }
-  sheet.addEventListener('close', () => { if (location.hash.startsWith('#app=')) history.replaceState(null, '', location.pathname + location.search); });
-  sheet.addEventListener('click', e => {
-    if (e.target === sheet || e.target.closest('[data-close]')) close();
-    const s = e.target.closest('[data-share]');
-    if (s) { e.preventDefault(); const url = location.href.split('#')[0] + s.getAttribute('href');
-      (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(() => { s.textContent = T.copied; }, () => { s.textContent = url; }); }
-  });
 
   document.addEventListener('click', e => {
     const t = e.target.closest('[data-tab]');
     if (t) { e.preventDefault(); setTab(t.dataset.tab); window.scrollTo({top:0}); return; }
     const a = e.target.closest('[data-app]');
-    if (a) open(a.dataset.app);
+    if (a) views.open(a.dataset.app);
   });
   $('#q').addEventListener('input', renderShelves);
 
@@ -483,10 +389,10 @@ dialog[open]{animation:sheet .38s cubic-bezier(.2,.8,.2,1)}
     try { localStorage.setItem('flondy-theme', root.dataset.theme); } catch (e) {}
   });
 
-  renderTabs(); renderFeat(); renderShelves(); setView(view);
+  renderTabs(); renderFeat(); renderShelves();
   const fn = () => { const on = feat.scrollWidth > feat.clientWidth + 40; document.getElementById('fprev').hidden = document.getElementById('fnext').hidden = !on; };
   fn(); addEventListener('resize', fn);
-  const m = location.hash.match(/^#app=([\w-]+)/); if (m) open(m[1], false);
+  views.hash();
 })();
 </script>
 </body>

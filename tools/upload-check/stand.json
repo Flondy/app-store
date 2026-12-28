@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 12:20",
+ "stand": "28.12.2026, 22:40",
  "quelle": "Partner Center und Google Play direkt geprüft, Pakete auf dem PC gezählt",
  "zuerst": [
   {
@@ -13,12 +13,12 @@
   },
   {
    "i": "flondy-hub",
-   "n": "Flondy Hub 2.0.0 einreichen",
+   "n": "Flondy Hub 2.1.0 einreichen",
    "w": "Microsoft Store",
    "t": "Texte, Bilder, Preis und Eigenschaften sind eingetragen. Es fehlen drei Handgriffe: Paket hineinziehen, bei den Altersfreigaben den Haken setzen und speichern, dann „Zur Zertifizierung übermitteln“.",
    "l": "https://partner.microsoft.com/de-de/dashboard/products/9N8FTS9MMPFJ/submissions/1152921505702856521/packages",
    "ln": "Pakete öffnen",
-   "p": "Google Play Console\\Flondy Hub\\Microsoft Store\\V2.0.0\\Flondy-Hub-2.0.0.msix"
+   "p": "Google Play Console\\Flondy Hub\\Microsoft Store\\V2.1.0\\Flondy-Hub-2.1.0.msix"
   },
   {
    "i": "tresor-pro",
@@ -46,14 +46,14 @@
    "ms": {
     "id": "9N8FTS9MMPFJ",
     "st": "entwurf",
-    "pc": "2.0.0",
+    "pc": "2.1.0",
     "tun": "Paket, Altersfreigabe, absenden",
-    "pfad": "Google Play Console\\Flondy Hub\\Microsoft Store\\V2.0.0\\Flondy-Hub-2.0.0.msix"
+    "pfad": "Google Play Console\\Flondy Hub\\Microsoft Store\\V2.1.0\\Flondy-Hub-2.1.0.msix"
    },
    "gp": {
     "p": "dev.flondy.hub",
     "st": "neu",
-    "pc": "2.0.0 (Test-APK)",
+    "pc": "2.1.0 (Test-APK)",
     "tun": "Android-Fassung noch nicht angelegt"
    }
   },

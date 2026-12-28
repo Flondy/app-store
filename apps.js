@@ -403,7 +403,8 @@ window.FLONDY = {
       about: 'Spiele Songs auf Gitarre, Bass, Klavier oder Ukulele. Riff zeigt dir beim Spielen, ob du den richtigen Ton zur richtigen Zeit triffst.',
       features: ['4 Instrumente', '29 Songs und Übungen', '22 Lektionen', '5 Arcade-Spiele', 'Stimmgerät und Metronom'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.riff',
-      updated: '2026-12-18',
+      ms: 'https://apps.microsoft.com/detail/9n3mb83q82f7?hl=de-DE&gl=DE',
+      updated: '2026-12-28',
       landing: 'https://marcel-2025.github.io/Riff/',
       privacy: 'https://marcel-2025.github.io/Riff/datenschutz.html'
     },

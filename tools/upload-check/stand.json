@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 02:15",
+ "stand": "28.12.2026, 12:20",
  "quelle": "Partner Center und Google Play direkt geprüft, Pakete auf dem PC gezählt",
  "zuerst": [
   {
@@ -62,10 +62,8 @@
    "i": "dayora",
    "ms": {
     "id": "9NKJDKXJZT6W",
-    "st": "pruefung",
-    "live": "1.6.0",
-    "pc": "1.9.0",
-    "tun": "am 28.12. eingereicht, Microsoft prüft (Stunden bis 3 Werktage)"
+    "st": "live",
+    "live": "1.9.0"
    },
    "gp": {
     "p": "dev.flondy.dayora",
@@ -98,10 +96,8 @@
    "i": "ema-mind",
    "ms": {
     "id": "9PP8XZMQGZQN",
-    "st": "pruefung",
-    "live": "1.6.0",
-    "pc": "1.7.0",
-    "tun": "am 28.12. eingereicht, Microsoft prüft (Stunden bis 3 Werktage)"
+    "st": "live",
+    "live": "1.7.0"
    },
    "gp": {
     "p": "dev.flondy.emamind",
@@ -152,9 +148,8 @@
    "i": "riff",
    "ms": {
     "id": "9N3MB83Q82F7",
-    "st": "pruefung",
-    "pc": "1.9.0",
-    "tun": "am 28.12. eingereicht, Microsoft prüft (Stunden bis 3 Werktage)"
+    "st": "live",
+    "live": "1.9.0"
    },
    "gp": {
     "p": "dev.flondy.riff",

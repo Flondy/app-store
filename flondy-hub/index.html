@@ -59,6 +59,13 @@ footer{border-top:1px solid var(--linie);padding:26px 0 46px;color:var(--leise);
   <div class="ansichten"><div class="fenster"><img id="gross" data-b="08_spiele_karussell" alt="" width="1920" height="1080" loading="lazy"></div>
   <div class="wahl" id="wahl"></div></div>
 </section>
+<section id="karten">
+  <h2 class="de">Glow, Neon, Shiny oder Liquid Glass</h2><h2 class="en">Glow, neon, shiny or Liquid Glass</h2>
+  <p class="de">Neu in 2.1.0: sieben Karten-Designs, dazu Glitzer im Hintergrund, Funken am Mauszeiger und Karten, die sich zu dir neigen. Ein Klick auf „Effekte“ schaltet alles aus.</p>
+  <p class="en">New in 2.1.0: seven card designs, plus glitter in the background, sparks at your cursor and cards that lean towards you. One click on “Effects” turns it all off.</p>
+  <div class="ansichten"><div class="fenster"><img id="gross2" data-b="10_neon" alt="" width="1920" height="1080" loading="lazy"></div>
+  <div class="wahl" id="wahl2"></div></div>
+</section>
 <section>
   <h2 class="de">Mehr als eine Liste</h2><h2 class="en">More than a list</h2><p></p>
   <div class="reihe">
@@ -71,7 +78,7 @@ footer{border-top:1px solid var(--linie);padding:26px 0 46px;color:var(--leise);
   </div>
 </section>
 <section id="laden"><div class="hol"><img data-b="box" alt="Flondy Hub" width="1080" height="1080" loading="lazy"><div>
-  <h2 class="de">Flondy Hub 2.0.0 holen</h2><h2 class="en">Get Flondy Hub 2.0.0</h2><p class="de" style="color:var(--leise)">Für Windows 10 und 11, 64 Bit.</p><p class="en" style="color:var(--leise)">For Windows 10 and 11, 64-bit.</p>
+  <h2 class="de">Flondy Hub 2.1.0 holen</h2><h2 class="en">Get Flondy Hub 2.1.0</h2><p class="de" style="color:var(--leise)">Für Windows 10 und 11, 64 Bit.</p><p class="en" style="color:var(--leise)">For Windows 10 and 11, 64-bit.</p>
   <div class="laden" data-laden></div>
   <details id="mehr" hidden><summary><span class="de">Setup oder Portable? Und die Windows-Nachfrage</span><span class="en">Setup or portable? And the Windows prompt</span></summary><p class="de">Setup richtet den Hub mit Startmenü-Eintrag ein. Portable startet direkt, ohne Installation. Die Dateien sind nicht mit einem Zertifikat signiert, deshalb kann Windows beim ersten Start nachfragen. Mit der Prüfsumme (SHA-256) kannst du die Datei vergleichen.</p><p class="en">Setup installs the Hub with a Start menu entry. Portable runs directly without installation. The files are not code-signed, so Windows may ask before the first start. You can compare the file with its checksum (SHA-256).</p><div class="pruef" id="pruef"></div></details>
 </div></div></section>
@@ -80,17 +87,18 @@ footer{border-top:1px solid var(--linie);padding:26px 0 46px;color:var(--leise);
 </div>
 <script>
 const $$=(s)=>[...document.querySelectorAll(s)];let lang=(new URLSearchParams(location.search).get('lang')||localStorage.getItem('flondy-lang')||(navigator.language||'de')).slice(0,2)==='de'?'de':'en';
+const KAR=[['10_neon','Neon','Neon'],['11_glass','Liquid Glass','Liquid Glass'],['12_hologramm','Hologramm','Hologram'],['13_glitzer','Glitzer','Glitter']];let karte='10_neon';
 const ANS=[['03_apps_bogen','Bogen','Arc'],['08_spiele_karussell','Karussell','Carousel'],['04_kanaele','Kanäle','Channels'],['09_regal','Regal','Shelf']];
 let gross='08_spiele_karussell',stand={};
 function laden(){const de=lang==='de';let h='';if(stand.store)h+=`<a class="knopf" href="${stand.store}" target="_blank" rel="noopener"><small>${de?'Laden im':'Get it from'}</small>Microsoft Store</a>`;
- (stand.dateien||[]).forEach((d,i)=>{h+=`<a class="knopf ${h?'zwei':''}" href="${d.url}"><small>${Math.round(d.size/1048576)} MB · Version 2.0.0</small>${/Portable/.test(d.name)?'Portable':(de?'Setup laden':'Download setup')}</a>`});
+ (stand.dateien||[]).forEach((d,i)=>{h+=`<a class="knopf ${h?'zwei':''}" href="${d.url}"><small>${Math.round(d.size/1048576)} MB · Version 2.1.0</small>${/Portable/.test(d.name)?'Portable':(de?'Setup laden':'Download setup')}</a>`});
  if(!h)h=`<div class="warten">${de?'<b>Der Download kommt in Kürze.</b> Sobald er da ist, stehen hier die Knöpfe.':'<b>The download is coming shortly.</b> The buttons will appear here.'}</div>`;$$('[data-laden]').forEach((x)=>x.innerHTML=h);
  const m=document.getElementById('mehr');m.hidden=!(stand.dateien||[]).length;document.getElementById('pruef').innerHTML=(stand.dateien||[]).filter((d)=>d.digest).map((d)=>`${d.name}<br>${d.digest.replace('sha256:','')}`).join('<br>');}
-function zeigen(){document.documentElement.lang=lang;document.getElementById('sprache').textContent=lang==='de'?'English':'Deutsch';document.getElementById('gross').dataset.b=gross;$$('img[data-b]').forEach((i)=>{const u=`bilder/${i.dataset.b}_${lang}.webp`;if(i.getAttribute('src')!==u)i.src=u});
- document.getElementById('wahl').innerHTML=ANS.map(([b,d,e])=>`<button type="button" aria-pressed="${b===gross}" data-g="${b}">${lang==='de'?d:e}</button>`).join('');laden();}
-document.getElementById('wahl').onclick=(e)=>{const g=e.target.dataset.g;if(g){gross=g;zeigen()}};document.getElementById('sprache').onclick=()=>{lang=lang==='de'?'en':'de';try{localStorage.setItem('flondy-lang',lang)}catch{}zeigen()};zeigen();
+function zeigen(){document.documentElement.lang=lang;document.getElementById('sprache').textContent=lang==='de'?'English':'Deutsch';document.getElementById('gross').dataset.b=gross;document.getElementById('gross2').dataset.b=karte;$$('img[data-b]').forEach((i)=>{const u=`bilder/${i.dataset.b}_${lang}.webp`;if(i.getAttribute('src')!==u)i.src=u});
+ document.getElementById('wahl').innerHTML=ANS.map(([b,d,e])=>`<button type="button" aria-pressed="${b===gross}" data-g="${b}">${lang==='de'?d:e}</button>`).join('');document.getElementById('wahl2').innerHTML=KAR.map(([b,d,e])=>`<button type="button" aria-pressed="${b===karte}" data-g="${b}">${lang==='de'?d:e}</button>`).join('');laden();}
+document.getElementById('wahl').onclick=(e)=>{const g=e.target.dataset.g;if(g){gross=g;zeigen()}};document.getElementById('wahl2').onclick=(e)=>{const g=e.target.dataset.g;if(g){karte=g;zeigen()}};document.getElementById('sprache').onclick=()=>{lang=lang==='de'?'en':'de';try{localStorage.setItem('flondy-lang',lang)}catch{}zeigen()};zeigen();
 fetch('../updates/flondy-hub.json').then((r)=>r.json()).then((j)=>{stand.store=j.store;laden()}).catch(()=>{});
-fetch('https://api.github.com/repos/Flondy/app-store/releases/tags/flondy-hub-2.0.0').then((r)=>r.ok?r.json():null).then((j)=>{if(!j)return;stand.dateien=(j.assets||[]).filter((a)=>/\.exe$/.test(a.name)).sort((a)=>/Setup/.test(a.name)?-1:1).map((a)=>({name:a.name,url:a.browser_download_url,size:a.size,digest:a.digest}));laden()}).catch(()=>{});
+fetch('https://api.github.com/repos/Flondy/app-store/releases/tags/flondy-hub-2.1.0').then((r)=>r.ok?r.json():null).then((j)=>{if(!j)return;stand.dateien=(j.assets||[]).filter((a)=>/\.exe$/.test(a.name)).sort((a)=>/Setup/.test(a.name)?-1:1).map((a)=>({name:a.name,url:a.browser_download_url,size:a.size,digest:a.digest}));laden()}).catch(()=>{});
 </script>
 </body>
 </html>

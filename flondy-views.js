@@ -162,6 +162,7 @@
   var eye = window.IntersectionObserver ? new IntersectionObserver(function (l) { l.forEach(function (e) { e.target.classList.toggle('vis', e.isIntersecting); }); }, { rootMargin: '80px' }) : null;
   function watch(box) { if (!eye) return; eye.disconnect(); [].forEach.call(box.querySelectorAll('.fv-cell'), function (c) { eye.observe(c); }); }
 
+  var BARS = [];
   var started = false;
   function start() { if (started) return; started = true; style(); tilt(); FX.sync(); }
 
@@ -176,21 +177,22 @@
     if (has(VIEWS, qs.get('ansicht'))) S.view[page] = qs.get('ansicht');
     var view = function () { return has(VIEWS, S.view[page]) ? S.view[page] : (o.def || 'raster'); };
     var iconOf = function (a) { return a.icon || BASE + 'icons/' + a.id + '.webp'; };
-    var kind = function (a) { return a.type === 'game' ? t('Spiel', 'Game') : a.type === 'web' ? t('Web-App', 'Web app') : 'App'; };
-    var fresh = function (a) { return a.updated && Date.now() - new Date(a.updated).getTime() < 14 * 864e5; };
+    var kind = o.kind || function (a) { return a.type === 'game' ? t('Spiel', 'Game') : a.type === 'web' ? t('Web-App', 'Web app') : 'App'; };
+    // Eigene Karten statt Apps (z. B. Seiten in der Flondy Zentrale): o.kind, o.pills, o.cols, o.val, o.detail, o.fresh, o.words
+    var fresh = o.fresh || function (a) { return a.updated && Date.now() - new Date(a.updated).getTime() < 14 * 864e5; };
     var shops = function (a) {
       return [['play', 'Google Play', 'Android'], ['ios', 'App Store', 'Apple'], ['ms', 'Microsoft Store', 'Windows'], ['web', t('Im Browser öffnen', 'Open in browser'), 'Browser']].filter(function (x) { return a[x[0]]; });
     };
     var cover = function (a, s, eager) {
       var ok = COVERS.indexOf(a.id) >= 0, ld = eager ? 'eager' : 'lazy', ov = '<i class="fv-ov"></i>';
       if (s === 'icon') return '<span class="fv-cv fv-cv-icon"><img src="' + iconOf(a) + '" alt="" draggable="false" loading="' + ld + '">' + ov + '</span>';
-      if (!ok) return '<span class="fv-cv fv-cv-poster fv-cv-gen"><img src="' + iconOf(a) + '" alt="" draggable="false" loading="' + ld + '"><b>' + esc(a.name) + '</b><small>' + esc(tx(a, 'tagline')) + '</small><em>Flondy Dev.</em>' + ov + '</span>';
+      if (!ok) return '<span class="fv-cv fv-cv-poster fv-cv-gen"><img src="' + iconOf(a) + '" alt="" draggable="false" loading="' + ld + '"><b>' + esc(a.name) + '</b><small>' + esc(tx(a, 'tagline')) + '</small><em>' + esc(o.foot ? o.foot(a) : 'Flondy Dev.') + '</em>' + ov + '</span>';
       return '<span class="fv-cv fv-cv-' + s + '"><img src="' + BASE + 'cover/' + (s === 'box' ? 'box3d' : 'covers') + '/' + a.id + '.webp" alt="" draggable="false" loading="' + ld + '">' + (s === 'box' ? '' : ov) + '</span>';
     };
-    var pills = function (a, short) {
+    var pills = o.pills || function (a, short) {
       return shops(a).map(function (x) { return '<a class="fv-pill" href="' + esc(a[x[0]]) + '" target="_blank" rel="noopener" title="' + x[1] + '" aria-label="' + esc(a.name) + ': ' + x[1] + '">' + ICO[x[0]] + '<span>' + (short ? x[2] : x[1]) + '</span></a>'; }).join('');
     };
-    var badge = function (a) { return a.status === 'dev' ? '<span class="fv-badge dev">' + t('In Entwicklung', 'In development') + '</span>' : fresh(a) ? '<span class="fv-badge">Update</span>' : ''; };
+    var badge = function (a) { return a.status === 'dev' ? '<span class="fv-badge dev">' + t('In Entwicklung', 'In development') + '</span>' : fresh(a) ? '<span class="fv-badge">' + (o.words && o.words.fresh || 'Update') + '</span>' : ''; };
     var cell = function (a, i, cls, inner) { return '<div class="fv-cell ' + cls + '" data-id="' + a.id + '" style="' + tones(a.color) + ';--n:' + Math.min(i, 24) + ';--i:' + (i % 7) + '">' + inner + '</div>'; };
     var hit = function (a) { return '<button class="fv-hit" type="button" data-open="' + a.id + '" aria-label="' + esc(a.full || a.name) + ' – Details"></button>'; };
 
@@ -210,14 +212,14 @@
         return cell(a, i, '', '<div class="fv-card fv-row"><i class="fv-rim"><b></b></i><i class="fv-ov"></i>' + hit(a) + '<img class="fv-ic" src="' + iconOf(a) + '" alt="" width="64" height="64" loading="lazy"><span class="fv-rt"><h3>' + esc(a.name) + badge(a) + '</h3><p>' + esc(tx(a, 'tagline')) + '</p></span><span class="fv-pills">' + pills(a, true) + '</span></div>');
       }
     };
-    var COLS = [['name', 'Name'], ['cat', t('Kategorie', 'Category')], ['plat', t('Plattformen', 'Platforms')], ['upd', t('Aktualisiert', 'Updated')], ['state', 'Status']];
+    var COLS = o.cols || [['name', 'Name'], ['cat', t('Kategorie', 'Category')], ['plat', t('Plattformen', 'Platforms')], ['upd', t('Aktualisiert', 'Updated')], ['state', 'Status']];
     var state = function (a) { return a.status === 'dev' ? t('In Entwicklung', 'In development') : a.status === 'web' ? t('Im Browser', 'In the browser') : 'Live'; };
-    var val = function (a, c) { return c === 'name' ? a.name : c === 'cat' ? cat(a) : c === 'plat' ? shops(a).map(function (x) { return x[2]; }).join(' ') : c === 'upd' ? a.updated || '' : state(a); };
+    var val = o.val || function (a, c) { return c === 'name' ? a.name : c === 'cat' ? cat(a) : c === 'plat' ? shops(a).map(function (x) { return x[2]; }).join(' ') : c === 'upd' ? a.updated || '' : state(a); };
     function table(apps) {
       var rows = sort.c ? apps.slice().sort(function (a, b) { return val(a, sort.c).localeCompare(val(b, sort.c), L) * (sort.up ? 1 : -1); }) : apps;
       return '<div class="fv-tw"><table class="fv-table"><thead><tr>' + COLS.map(function (c) { return '<th aria-sort="' + (sort.c === c[0] ? (sort.up ? 'ascending' : 'descending') : 'none') + '"><button type="button" data-sort="' + c[0] + '">' + c[1] + (sort.c === c[0] ? (sort.up ? ' ▲' : ' ▼') : '') + '</button></th>'; }).join('') + '<th></th></tr></thead><tbody>' +
         rows.map(function (a, i) {
-          return '<tr data-id="' + a.id + '" data-open="' + a.id + '" style="' + tones(a.color) + ';--n:' + Math.min(i, 24) + '"><td><span class="fv-tn"><img src="' + iconOf(a) + '" alt="" width="40" height="40" loading="lazy"><button type="button" data-open="' + a.id + '"><b>' + esc(a.name) + '</b><small>' + esc(tx(a, 'tagline')) + '</small></button></span></td><td>' + kind(a) + ' · ' + esc(cat(a)) + '</td><td>' + shops(a).map(function (x) { return '<span class="fv-tag">' + x[2] + '</span>'; }).join(' ') + '</td><td>' + (a.updated ? new Date(a.updated + 'T12:00').toLocaleDateString(L === 'en' ? 'en-GB' : 'de-DE') : '') + '</td><td>' + state(a) + '</td><td><span class="fv-pills">' + pills(a) + '</span></td></tr>';
+          return '<tr data-id="' + a.id + '" data-open="' + a.id + '" style="' + tones(a.color) + ';--n:' + Math.min(i, 24) + '"><td><span class="fv-tn"><img src="' + iconOf(a) + '" alt="" width="40" height="40" loading="lazy"><button type="button" data-open="' + a.id + '"><b>' + esc(a.name) + '</b><small>' + esc(tx(a, 'tagline')) + '</small></button></span></td>' + (o.cells ? o.cells(a) + '<td><span class="fv-pills">' + pills(a, true) + '</span></td></tr>' : '<td>' + kind(a) + ' · ' + esc(cat(a)) + '</td><td>' + shops(a).map(function (x) { return '<span class="fv-tag">' + x[2] + '</span>'; }).join(' ') + '</td><td>' + (a.updated ? new Date(a.updated + 'T12:00').toLocaleDateString(L === 'en' ? 'en-GB' : 'de-DE') : '') + '</td><td>' + state(a) + '</td><td><span class="fv-pills">' + pills(a) + '</span></td></tr>');
         }).join('') + '</tbody></table></div>';
     }
 
@@ -232,7 +234,7 @@
     function Stage(apps, v) {
       apps = apps.filter(function (a) { return a.status !== 'dev'; }).concat(apps.filter(function (a) { return a.status === 'dev'; }));
       var n = apps.length, FIT = { bogen: 0.68, coverflow: 0.72, karussell: 0.7, regal: 0.64 }[v], ratio = S.cover === 'poster' ? 2 / 3 : S.cover === 'box' ? 0.74 : 1, AIR = 80, loop = n >= 12;
-      box.innerHTML = '<div class="fv-stagewrap"><div class="fv-stage stage-on st-' + v + ' cs-' + S.cover + '" tabindex="0" role="listbox" aria-label="' + t('Apps durchblättern, Pfeiltasten benutzen', 'Browse apps, use the arrow keys') + '"><div class="fv-aura"></div><div class="fv-slot">' +
+      box.innerHTML = '<div class="fv-stagewrap"><div class="fv-stage stage-on st-' + v + ' cs-' + S.cover + '" tabindex="0" role="listbox" aria-label="' + (o.words && o.words.browse || t('Apps durchblättern, Pfeiltasten benutzen', 'Browse apps, use the arrow keys')) + '"><div class="fv-aura"></div><div class="fv-slot">' +
         apps.map(function (a, i) { return '<div class="fv-si" data-i="' + i + '" data-id="' + a.id + '" style="' + tones(a.color) + '">' + cover(a, S.cover, i < 16) + '</div>'; }).join('') +
         '</div><button class="fv-nav l" type="button" aria-label="' + t('Zurück', 'Previous') + '">' + ICO.l + '</button><button class="fv-nav r" type="button" aria-label="' + t('Weiter', 'Next') + '">' + ICO.r + '</button></div>' +
         '<div class="fv-info"><div class="fv-title" aria-live="polite"></div><input type="range" min="0" max="' + (n - 1) + '" aria-label="Position"><span class="fv-pos"></span></div></div>';
@@ -290,7 +292,7 @@
       var M = cols(v), out = [], open = null;
       groups.forEach(function (g) { var n = g.apps.length; if (v !== 'liste' && n <= M / 2) { if (!open || open.n + n > M) { open = { n: 0, g: [] }; out.push(open); } open.n += n; open.g.push(g); } else { open = null; out.push({ n: n, g: [g] }); } });
       box.innerHTML = out.map(function (o) { return '<div class="fv-rowset">' + o.g.map(function (g) {
-        return '<section class="fv-sec" style="--w:' + (o.g.length > 1 ? g.apps.length : 1) + '" data-n="' + g.apps.length + '">' + (g.title ? '<div class="fv-h"><h2>' + esc(g.title) + '</h2><p>' + esc(g.sub || '') + '</p></div>' : '') + '<div class="fv-grid fv-g-' + v + ' cs-' + S.cover + '">' + g.apps.map(tile[v]).join('') + '</div></section>';
+        return '<section class="fv-sec"' + (g.id ? ' id="' + g.id + '"' : '') + ' style="--w:' + (o.g.length > 1 ? g.apps.length : 1) + '" data-n="' + g.apps.length + '">' + (g.title ? '<div class="fv-h"><h2>' + esc(g.title) + '</h2><p>' + esc(g.sub || '') + '</p></div>' : '') + '<div class="fv-grid fv-g-' + v + ' cs-' + S.cover + '">' + g.apps.map(tile[v]).join('') + '</div></section>';
       }).join('') + '</div>'; }).join('');
       fit(); watch(box);
     }
@@ -323,13 +325,13 @@
       if (d.v) { S.view[page] = d.v; save(); drawBar(); render(); }
       else if (d.c) { S.cover = d.c; save(); drawBar(); render(); }
       else if (d.z) { var z = S.size[v] || 100, i = SIZES.indexOf(z); if (i < 0) i = 4; S.size[v] = d.z === '0' ? 100 : SIZES[Math.max(0, Math.min(8, i + (+d.z)))]; save(); drawBar(); render(); }
-      else if (d.k) { S.card = d.k; delete root.dataset.slow; save(); look(); drawBar(); }
-      else if ('fxsw' in d) { S.fx = !S.fx; save(); look(); delete root.dataset.slow; FX.sync(); drawBar(); }
+      else if (d.k) { S.card = d.k; delete root.dataset.slow; save(); look(); BARS.forEach(function (f) { f(); }); }
+      else if ('fxsw' in d) { S.fx = !S.fx; save(); look(); delete root.dataset.slow; FX.sync(); BARS.forEach(function (f) { f(); }); }
       var q = d.v ? '[data-v="' + d.v + '"]' : d.k ? '[data-k="' + d.k + '"]' : d.c ? '[data-c="' + d.c + '"]' : d.z ? '[data-z="' + d.z + '"]' : '[data-fxsw]', f = bar.querySelector(q); if (f) f.focus({ preventScroll: true });
     });
     box.addEventListener('click', function (e) {
       if (e.target.closest('a')) return; var s = e.target.closest('[data-sort]');
-      if (s) { if (sort.c === s.dataset.sort) sort.up = !sort.up; else sort = { c: s.dataset.sort, up: s.dataset.sort !== 'upd' }; render(); return; }
+      if (s) { if (sort.c === s.dataset.sort) sort.up = !sort.up; else sort = { c: s.dataset.sort, up: ['upd'].concat(o.desc || []).indexOf(s.dataset.sort) < 0 }; render(); return; }
       var b = e.target.closest('[data-open]'); if (b) open(b.dataset.open);
     });
 
@@ -341,24 +343,24 @@
       dlg.style.cssText = tones(a.color);
       dlg.innerHTML = '<div class="fv-dg"><div class="fv-dp"><div class="fv-tilt fv-poster">' + cover(a, has2 ? 'poster' : 'poster', true) + '</div></div><div class="fv-db"><button class="fv-x" type="button" data-close aria-label="' + t('Schließen', 'Close') + '">×</button>' +
         '<span class="fv-k">' + kind(a) + ' · ' + esc(cat(a)) + badge(a) + '</span><h2 id="fv-dn"><img src="' + iconOf(a) + '" alt="" width="64" height="64">' + esc(a.full || a.name) + '</h2><p class="fv-dt">' + esc(tx(a, 'tagline')) + '</p>' +
-        '<div class="fv-pills big">' + pills(a) + (a.landing ? '<a class="fv-pill ghost" href="' + esc(a.landing) + '" target="_blank" rel="noopener">' + t('Website ansehen', 'Visit website') + '</a>' : '') + '</div>' +
-        '<p>' + esc(tx(a, 'about')) + '</p><h3>' + (a.type === 'game' ? t('Das kann das Spiel', 'What the game offers') : t('Das kann die App', 'What the app offers')) + '</h3><ul>' + ((tx(a, 'features') || a.features || []).map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('')) + '</ul>' +
+        '<div class="fv-pills big">' + pills(a) + (a.landing && !o.detail ? '<a class="fv-pill ghost" href="' + esc(a.landing) + '" target="_blank" rel="noopener">' + t('Website ansehen', 'Visit website') + '</a>' : '') + '</div>' +
+        (o.detail ? o.detail(a) + '</div></div>' : '<p>' + esc(tx(a, 'about')) + '</p><h3>' + (a.type === 'game' ? t('Das kann das Spiel', 'What the game offers') : t('Das kann die App', 'What the app offers')) + '</h3><ul>' + ((tx(a, 'features') || a.features || []).map(function (f) { return '<li>' + esc(f) + '</li>'; }).join('')) + '</ul>' +
         (tx(a, 'note') ? '<p class="fv-note">' + esc(tx(a, 'note')) + '</p>' : '') +
-        '<div class="fv-dl">' + (a.privacy ? '<a href="' + esc(a.privacy) + '" target="_blank" rel="noopener">' + t('Datenschutz', 'Privacy') + '</a>' : '') + '<a href="mailto:flondy.dev@gmail.com?subject=' + encodeURIComponent(a.full || a.name) + '">Support</a><a href="#app=' + a.id + '" data-share>' + t('Link kopieren', 'Copy link') + '</a></div></div></div>';
-      if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; if (!quiet) history.replaceState(null, '', '#app=' + a.id);
+        '<div class="fv-dl">' + (a.privacy ? '<a href="' + esc(a.privacy) + '" target="_blank" rel="noopener">' + t('Datenschutz', 'Privacy') + '</a>' : '') + '<a href="mailto:flondy.dev@gmail.com?subject=' + encodeURIComponent(a.full || a.name) + '">Support</a><a href="#app=' + a.id + '" data-share>' + t('Link kopieren', 'Copy link') + '</a></div></div></div>');
+      if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; if (!quiet && !o.detail) history.replaceState(null, '', '#app=' + a.id); if (o.onOpen) o.onOpen(a);
     }
     dlg.addEventListener('close', function () { if (location.hash.indexOf('#app=') === 0) history.replaceState(null, '', location.pathname + location.search); });
     dlg.addEventListener('click', function (e) {
       if (e.target === dlg || e.target.closest('[data-close]')) return dlg.close(); var s = e.target.closest('[data-share]');
       if (s) { e.preventDefault(); var u = location.href.split('#')[0] + s.getAttribute('href'); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () { s.textContent = t('Link kopiert', 'Link copied'); }, function () { s.textContent = u; }); }
     });
-    var hash = function () { var m = location.hash.match(/^#app=([\w-]+)/); if (m) open(m[1], true); };
+    var hash = function () { if (o.detail) return; var m = location.hash.match(/^#app=([\w-]+)/); if (m) open(m[1], true); };
     addEventListener('hashchange', hash);
 
-    drawBar();
+    drawBar(); BARS.push(drawBar);
     return {
       set: function (g) { groups = g.filter(function (x) { return x.apps.length; }); render(); },
-      open: open, hash: hash,
+      open: open, hash: hash, close: function () { if (dlg.open) dlg.close(); }, view: view, render: render,
       // springt zu einer App in der aktuellen Ansicht
       focus: function (id) {
         if (stage) { stage.go(id); box.scrollIntoView({ block: 'center', behavior: CALM ? 'auto' : 'smooth' }); return; }

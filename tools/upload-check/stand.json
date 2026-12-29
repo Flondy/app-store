@@ -1,5 +1,5 @@
 {
- "stand": "28.12.2026, 22:40",
+ "stand": "29.12.2026, 14:30",
  "quelle": "Partner Center und Google Play direkt geprüft, Pakete auf dem PC gezählt",
  "zuerst": [
   {
@@ -78,10 +78,8 @@
    "i": "live-wallpapers",
    "ms": {
     "id": "9NL454V88VHW",
-    "st": "pruefung",
-    "live": "1.6.0",
-    "pc": "1.6.1",
-    "tun": "am 28.12. eingereicht, Microsoft prüft (Stunden bis 3 Werktage)"
+    "st": "live",
+    "live": "1.6.1"
    },
    "gp": {
     "p": "dev.flondy.wallpapers",

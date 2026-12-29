@@ -1,6 +1,6 @@
 {
- "version": 14,
- "updated": "2026-12-28",
+ "version": 15,
+ "updated": "2026-12-29",
  "base": "https://flondy.github.io/app-store/",
  "items": [
   {
@@ -10180,6 +10180,90 @@
    "h": 1280,
    "dur": 8.0,
    "bytes": 1702266,
+   "katze": "flow"
+  },
+  {
+   "app": "drop-it",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-drop-it-2ab958cb.mp4",
+   "thumb": "werbung/mimi/mimi-drop-it-2ab958cb.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1756891,
+   "katze": "flow"
+  },
+  {
+   "app": "geburtstage",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-geburtstage-a5810f58.mp4",
+   "thumb": "werbung/mimi/mimi-geburtstage-a5810f58.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 2371834,
+   "katze": "flow"
+  },
+  {
+   "app": "gx-launcher",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-gx-launcher-843ee334.mp4",
+   "thumb": "werbung/mimi/mimi-gx-launcher-843ee334.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1680386,
+   "katze": "flow"
+  },
+  {
+   "app": "flondy",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-flondy-20019b98.mp4",
+   "thumb": "werbung/mimi/mimi-flondy-20019b98.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1581516,
+   "katze": "flow"
+  },
+  {
+   "app": "pumpkin-hollow",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-pumpkin-hollow-19bbafd4.mp4",
+   "thumb": "werbung/mimi/mimi-pumpkin-hollow-19bbafd4.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 2002109,
+   "katze": "flow"
+  },
+  {
+   "app": "trainora",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-trainora-5df54054.mp4",
+   "thumb": "werbung/mimi/mimi-trainora-5df54054.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1719429,
+   "katze": "flow"
+  },
+  {
+   "app": "snap-chronik",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-snap-chronik-786647b4.mp4",
+   "thumb": "werbung/mimi/mimi-snap-chronik-786647b4.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1714694,
    "katze": "flow"
   }
  ]

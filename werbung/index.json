@@ -1,5 +1,5 @@
 {
- "version": 20,
+ "version": 21,
  "updated": "2026-12-30",
  "base": "https://flondy.github.io/app-store/",
  "apps": [
@@ -15587,6 +15587,66 @@
    "h": 1350,
    "bytes": 384877,
    "stand": "bald"
+  },
+  {
+   "app": "ai-trade-lab",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-ai-trade-lab-e980064d.mp4",
+   "thumb": "werbung/mimi/mimi-ai-trade-lab-e980064d.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1968450,
+   "katze": "flow"
+  },
+  {
+   "app": "app-vault",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-app-vault-cfab0f04.mp4",
+   "thumb": "werbung/mimi/mimi-app-vault-cfab0f04.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1638468,
+   "katze": "flow"
+  },
+  {
+   "app": "cinewave",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-cinewave-ebf4d121.mp4",
+   "thumb": "werbung/mimi/mimi-cinewave-ebf4d121.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1733570,
+   "katze": "flow"
+  },
+  {
+   "app": "riff",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-riff-0d37daa4.mp4",
+   "thumb": "werbung/mimi/mimi-riff-0d37daa4.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1708511,
+   "katze": "flow"
+  },
+  {
+   "app": "sound-wave",
+   "type": "video",
+   "lang": "de",
+   "url": "werbung/mimi/mimi-sound-wave-0f403e99.mp4",
+   "thumb": "werbung/mimi/mimi-sound-wave-0f403e99.jpg",
+   "w": 720,
+   "h": 1280,
+   "dur": 8.0,
+   "bytes": 1271064,
+   "katze": "flow"
   }
  ]
 }

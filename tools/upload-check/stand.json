@@ -1,33 +1,14 @@
 {
- "stand": "29.12.2026, 14:30",
+ "stand": "30.12.2026, 17:15",
  "quelle": "Partner Center und Google Play direkt geprüft, Pakete auf dem PC gezählt",
  "zuerst": [
   {
-   "i": "deskforge",
-   "n": "Desk Forge: Paket 1.8.2 hineinziehen",
-   "w": "Microsoft Store",
-   "t": "Die Antworten für die Prüfer, die Begründungen und die Texte in 8 Sprachen sind eingetragen. Es fehlt nur das neue Paket, danach kann die App erneut abgesendet werden.",
-   "l": "https://partner.microsoft.com/de-de/dashboard/products/9NW0CJGS0V7D/submissions/1152921505702610203/packages",
-   "ln": "Pakete öffnen",
-   "p": "Google Play Console\\Desk Forge\\Microsoft Store\\V1.8.2\\Desk Forge 1.8.2 Store.msix"
-  },
-  {
    "i": "flondy-hub",
-   "n": "Flondy Hub 2.1.0 einreichen",
+   "n": "Flondy Hub 2.1.0: Altersfreigabe bestätigen",
    "w": "Microsoft Store",
-   "t": "Texte, Bilder, Preis und Eigenschaften sind eingetragen. Es fehlen drei Handgriffe: Paket hineinziehen, bei den Altersfreigaben den Haken setzen und speichern, dann „Zur Zertifizierung übermitteln“.",
-   "l": "https://partner.microsoft.com/de-de/dashboard/products/9N8FTS9MMPFJ/submissions/1152921505702856521/packages",
-   "ln": "Pakete öffnen",
-   "p": "Google Play Console\\Flondy Hub\\Microsoft Store\\V2.1.0\\Flondy-Hub-2.1.0.msix"
-  },
-  {
-   "i": "tresor-pro",
-   "n": "Tresor Pro: Paket 1.2.0 hineinziehen",
-   "w": "Microsoft Store",
-   "t": "Der Entwurf enthält noch 1.1.0, die Texte beschreiben aber 1.2.0 (2FA-Codes, Papierkorb, eigene Felder). Zieh das neue Paket hinein und speichere, dann kann die App abgesendet werden.",
-   "l": "https://partner.microsoft.com/de-de/dashboard/products/9N05Q7V4TV9Z/submissions/1152921505702609880/packages",
-   "ln": "Pakete öffnen",
-   "p": "Google Play Console\\Tresor Pro\\Microsoft Store\\V1.2.0\\TresorPro_1.2.0.0_x64.msix"
+   "t": "Paket, Texte, Bilder, Preis und Eigenschaften sind fertig. Es fehlt nur ein Haken bei den Altersfreigaben: ankreuzen und „Speichern“ klicken. Danach wird die App abgesendet.",
+   "l": "https://partner.microsoft.com/de-de/dashboard/products/9N8FTS9MMPFJ/submissions/1152921505702856521/ageratings/summary",
+   "ln": "Altersfreigaben öffnen"
   },
   {
    "i": "mimis-welt",
@@ -45,9 +26,9 @@
    "i": "flondy-hub",
    "ms": {
     "id": "9N8FTS9MMPFJ",
-    "st": "entwurf",
+    "st": "senden",
     "pc": "2.1.0",
-    "tun": "Paket, Altersfreigabe, absenden",
+    "tun": "Haken bei den Altersfreigaben setzen und speichern, dann absenden. Paket 2.1.0 ist geprüft",
     "pfad": "Google Play Console\\Flondy Hub\\Microsoft Store\\V2.1.0\\Flondy-Hub-2.1.0.msix"
    },
    "gp": {
@@ -110,9 +91,9 @@
    "i": "tresor-pro",
    "ms": {
     "id": "9N05Q7V4TV9Z",
-    "st": "senden",
+    "st": "pruefung",
     "pc": "1.2.0",
-    "tun": "Paket 1.2.0 hineinziehen, dann absenden (im Entwurf liegt noch 1.1.0)",
+    "tun": "1.2.0 am 30.12. um 17:15 Uhr abgesendet. Wird nach bestandener Prüfung von selbst veröffentlicht",
     "pfad": "Google Play Console\\Tresor Pro\\Microsoft Store\\V1.2.0\\TresorPro_1.2.0.0_x64.msix"
    },
    "gp": {
@@ -128,9 +109,9 @@
    "i": "deskforge",
    "ms": {
     "id": "9NW0CJGS0V7D",
-    "st": "senden",
+    "st": "pruefung",
     "pc": "1.8.2",
-    "tun": "Alle Fragen der Prüfer sind beantwortet und eingetragen (Freigabe auf 23 Registry-Schlüssel verkleinert). Paket 1.8.2 hineinziehen, dann absenden (im Entwurf liegt noch 1.3.0)",
+    "tun": "1.8.2 am 30.12. um 17:09 Uhr abgesendet. Wird nach bestandener Prüfung von selbst veröffentlicht",
     "pfad": "Google Play Console\\Desk Forge\\Microsoft Store\\V1.8.2\\Desk Forge 1.8.2 Store.msix"
    },
    "gp": {

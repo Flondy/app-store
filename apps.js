@@ -468,7 +468,8 @@ window.FLONDY = {
       features: ['AES-256-GCM, Schlüssel aus deinem Master-Passwort', 'Entsperren per Fingerabdruck, automatische Sperre', 'Import aus Google Passwortmanager, Chrome, Edge, Firefox und Bitwarden', 'Sicherheits-Check für schwache und doppelte Passwörter', 'Generator für Passwörter und Passphrasen', 'Verschlüsselte Sicherung als Datei'],
       play: 'https://play.google.com/store/apps/details?id=dev.flondy.tresor',
       privacy: 'https://marcel-2025.github.io/datenschutz.html',
-      updated: '2026-12-05'
+      updated: '2026-12-31',
+      ms: 'https://apps.microsoft.com/detail/9n05q7v4tv9z?hl=de-DE&gl=DE'
     },
     {
       id: 'webstudio-pro', name: 'WebStudio Pro', full: 'WebStudio Pro: Foto & Design',

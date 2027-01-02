@@ -1,14 +1,32 @@
 {
- "stand": "30.12.2026, 17:15",
- "quelle": "Partner Center und Google Play direkt geprüft, Pakete auf dem PC gezählt",
+ "stand": "02.01.2027, 10:25",
+ "quelle": "Partner Center und öffentlicher Store-Katalog direkt geprüft, Pakete auf dem PC gezählt",
  "zuerst": [
   {
-   "i": "flondy-hub",
-   "n": "Flondy Hub 2.1.0: Altersfreigabe bestätigen",
+   "i": "werbe-studio",
+   "n": "Werbe-Studio 1.6.0 in den internen Test",
+   "w": "Google Play",
+   "t": "Die Android-App mit dem neuen Werbe-Feed ist gebaut und geprüft. Nur noch das Paket in den internen Test ziehen und freigeben.",
+   "l": "https://play.google.com/console/u/0/developers/6892475632884505831/app-list",
+   "ln": "Play Console öffnen",
+   "p": "Google Play Console\\Flondy Werbe-Studio\\Release Builds\\V1.6.0\\Flondy-Werbe-Studio-1.6.0-code11.aab"
+  },
+  {
+   "i": "tresor-pro",
+   "n": "Tresor Pro 1.5.0 hochladen",
+   "w": "Google Play und Microsoft Store",
+   "t": "Das Premium-Update ist gebaut und geprüft. AAB in Produktion und internen Test ziehen, MSIX in eine neue Übermittlung. Die Versionshinweise in neun Sprachen liegen daneben.",
+   "l": "https://partner.microsoft.com/de-de/dashboard/products/9N05Q7V4TV9Z/overview",
+   "ln": "Partner Center öffnen",
+   "p": "Google Play Console\\Tresor Pro\\Release Builds\\V1.5.0\\TresorPro-1.5.0.aab"
+  },
+  {
+   "i": "deskforge",
+   "n": "Desk Forge: Weg für den Microsoft Store wählen",
    "w": "Microsoft Store",
-   "t": "Paket, Texte, Bilder, Preis und Eigenschaften sind fertig. Es fehlt nur ein Haken bei den Altersfreigaben: ankreuzen und „Speichern“ klicken. Danach wird die App abgesendet.",
-   "l": "https://partner.microsoft.com/de-de/dashboard/products/9N8FTS9MMPFJ/submissions/1152921505702856521/ageratings/summary",
-   "ln": "Altersfreigaben öffnen"
+   "t": "1.8.2 wurde wegen der Registry-Berechtigung abgelehnt. Empfehlung: Store-Fassung ohne Registry-Tweaks (Widgets, Dock, Ordner-Symbole, Hintergründe), die volle Fassung weiter über die Website.",
+   "l": "https://partner.microsoft.com/de-de/dashboard/products/9NW0CJGS0V7D/overview",
+   "ln": "Partner Center öffnen"
   },
   {
    "i": "mimis-welt",
@@ -26,9 +44,9 @@
    "i": "flondy-hub",
    "ms": {
     "id": "9N8FTS9MMPFJ",
-    "st": "senden",
+    "st": "pruefung",
     "pc": "2.1.0",
-    "tun": "Haken bei den Altersfreigaben setzen und speichern, dann absenden. Paket 2.1.0 ist geprüft",
+    "tun": "2.1.0 ist abgesendet, die Zertifizierung läuft. Wird nach bestandener Prüfung von selbst veröffentlicht",
     "pfad": "Google Play Console\\Flondy Hub\\Microsoft Store\\V2.1.0\\Flondy-Hub-2.1.0.msix"
    },
    "gp": {
@@ -91,17 +109,19 @@
    "i": "tresor-pro",
    "ms": {
     "id": "9N05Q7V4TV9Z",
-    "st": "pruefung",
-    "pc": "1.2.0",
-    "tun": "1.2.0 am 30.12. um 17:15 Uhr abgesendet. Wird nach bestandener Prüfung von selbst veröffentlicht",
-    "pfad": "Google Play Console\\Tresor Pro\\Microsoft Store\\V1.2.0\\TresorPro_1.2.0.0_x64.msix"
+    "st": "update",
+    "pc": "1.5.0",
+    "tun": "1.2.0 ist seit 31.12. öffentlich. Neue Übermittlung anlegen, Paket 1.5.0 hineinziehen",
+    "pfad": "Google Play Console\\Tresor Pro\\Microsoft Store\\V1.5.0\\TresorPro_1.5.0.0_x64.msix",
+    "live": "1.2.0"
    },
    "gp": {
     "p": "dev.flondy.tresor",
     "st": "update",
     "live": "1.2.0",
-    "pc": "1.3.0",
-    "tun": "mit Releases_bauen.bat bauen"
+    "pc": "1.5.0",
+    "tun": "AAB 1.5.0 liegt signiert bereit, in Produktion und internen Test ziehen. Der Entwurf 1.4.0 entfällt",
+    "pfad": "Google Play Console\\Tresor Pro\\Release Builds\\V1.5.0\\TresorPro-1.5.0.aab"
    }
   },
   {
@@ -109,9 +129,9 @@
    "i": "deskforge",
    "ms": {
     "id": "9NW0CJGS0V7D",
-    "st": "pruefung",
+    "st": "abgelehnt",
     "pc": "1.8.2",
-    "tun": "1.8.2 am 30.12. um 17:09 Uhr abgesendet. Wird nach bestandener Prüfung von selbst veröffentlicht",
+    "tun": "1.8.2 am 31.12. abgelehnt (Regel 10.6.3): Microsoft erlaubt die Berechtigung „unvirtualizedResources“ nicht. Lösung: Store-Fassung ohne Registry-Tweaks, volle Fassung als Download auf der Website. Marcel entscheidet",
     "pfad": "Google Play Console\\Desk Forge\\Microsoft Store\\V1.8.2\\Desk Forge 1.8.2 Store.msix"
    },
    "gp": {
@@ -327,9 +347,9 @@
    "i": "gw2-rotation-trainer",
    "ms": {
     "id": "9P7ZLG0417JJ",
-    "st": "entwurf",
+    "st": "pruefung",
     "pc": "1.6.3",
-    "tun": "Store-Texte und Übermittlungsoptionen fehlen, Paket 1.6.3 ist schon drin"
+    "tun": "1.6.3 ist abgesendet, die Zertifizierung läuft"
    },
    "gp": {
     "p": "dev.flondy.gw2rotationtrainer",
@@ -378,7 +398,7 @@
     "id": "9P3VGRDP5010",
     "st": "entwurf",
     "pc": "1.5.0",
-    "tun": "Paket, Altersfreigabe und Texte fehlen. Vorher die Berechtigung „unvirtualizedResources“ so verkleinern wie bei Desk Forge 1.8.2",
+    "tun": "Paket, Altersfreigabe und Texte fehlen. Vorher die Berechtigung „unvirtualizedResources“ ganz entfernen, Microsoft hat sie bei Desk Forge dreimal abgelehnt",
     "pfad": "Google Play Console\\Chat Archiv\\Microsoft Store\\Chat-Archiv-1.5.0-Store.msix"
    },
    "gp": {
@@ -868,8 +888,9 @@
    "gp": {
     "p": "dev.flondy.werbestudio.mobile",
     "st": "intern",
-    "pc": "1.5.2",
-    "tun": "Store-Grafiken, dann Produktion"
+    "pc": "1.6.0",
+    "tun": "AAB 1.6.0 mit Feed liegt bereit, in den internen Test ziehen",
+    "pfad": "Google Play Console\\Flondy Werbe-Studio\\Release Builds\\V1.6.0\\Flondy-Werbe-Studio-1.6.0-code11.aab"
    }
   },
   {
